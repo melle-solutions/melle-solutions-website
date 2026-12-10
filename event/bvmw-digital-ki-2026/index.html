@@ -16,20 +16,19 @@ klasse: event-seite
 /* Hero */
 .ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden}
 .ev-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14;pointer-events:none}
-.ev-hero-text{position:relative;z-index:1}
-.ev-hero-media{position:relative;z-index:1;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/5;max-width:100%;box-shadow:0 10px 30px rgba(0,0,0,.18)}
-.ev-hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
 .ev-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
 .ev-hero h1{color:#fff;margin:.1rem 0 1rem;max-width:20ch;text-wrap:balance}
 .ev-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem;padding:0;list-style:none;font-weight:600}
 .ev-meta li{display:inline-flex;align-items:center;gap:.35rem;background:rgba(255,255,255,.1);border-radius:999px;padding:.34rem .85rem;font-size:.95rem}
 .ev-hero .ev-lede{max-width:58ch;margin:0;color:#dfe9e4;text-wrap:pretty}
 
-/* Impressionen */
-.ev-fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem;margin:0}
-.ev-fotos figure{margin:0;border:1px solid var(--line);border-radius:var(--ev-radius);overflow:hidden;background:#fff}
-.ev-fotos img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
-.ev-fotos figcaption{padding:.65rem .9rem;color:var(--muted);font-size:.9rem;text-wrap:pretty}
+/* Bilder */
+.ev-figur{margin:0}
+.ev-figur img{display:block;width:100%;height:auto;border-radius:var(--ev-radius);border:1px solid var(--line)}
+.ev-figur figcaption{margin:.55rem 0 0;color:var(--muted);font-size:.92rem;text-wrap:pretty}
+.ev-figur--mitte{max-width:560px;margin-inline:auto}
+.ev-gastgeber{display:grid;gap:1.2rem}
+@media(min-width:760px){.ev-gastgeber{grid-template-columns:1.5fr .9fr;align-items:start}}
 
 /* Abschnitte – ein Rhythmus (Site-Section-Padding neutralisiert, Abstand nur über Margin) */
 .ev-abschnitt{margin:var(--ev-space) 0 0;padding:0}
@@ -96,6 +95,13 @@ klasse: event-seite
 </div>
 
 <section class="ev-abschnitt">
+  <figure class="ev-figur" data-sc-in>
+    <img src="/event/bvmw-digital-ki-2026/fotos/saal.webp" width="1600" height="582" alt="Teilnehmende von hinten im vollen Saal des CJD Gera" loading="lazy" decoding="async">
+    <figcaption>Voller Saal im CJD Gera – ein Tag von Unternehmern für Unternehmer.</figcaption>
+  </figure>
+</section>
+
+<section class="ev-abschnitt">
   <h2>Das Format in sieben Regeln</h2>
   <ul class="ev-regeln" data-sc-in data-sc-stagger="70">
     <li><b>Anwender statt Anbieter</b><span>Von Unternehmern für Unternehmer.</span></li>
@@ -141,16 +147,28 @@ klasse: event-seite
     <h3>Zum Abschluss: erlaubt ist, was man weiß</h3>
     <p>„KI im Unternehmen: Was darf ich eigentlich?“ (Kevin Schulz · ad hoc datenschutz GmbH) brachte den Datenschutz auf den Punkt. Danach die Frage, die den ganzen Tag trug: Was mache ich morgen? Was am Montag danach?</p>
   </div>
+  <figure class="ev-figur ev-figur--mitte" data-sc-in style="margin-top:1rem">
+    <img src="/event/bvmw-digital-ki-2026/fotos/folie-hejstack.webp" width="726" height="752" alt="Projizierte Session-Folie: Feierabend statt Papierkram – drei KI-Beispiele bei Mittelständlern in Thüringen (hejstack)" loading="lazy" decoding="async">
+    <figcaption>Aus dem Fortgeschrittenen-Track: „Feierabend statt Papierkram“ – drei KI-Beispiele aus Thüringen (Thomas Dingler, hejstack).</figcaption>
+  </figure>
 </section>
 
 <section class="ev-abschnitt">
   <h2>Veranstalter &amp; Gastgeber</h2>
-  <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
-    <li><b>Gastgeber</b><br>BVMW – Bundesverband Mittelständische Wirtschaft</li>
-    <li><b>Haus</b><br>CJD Gera</li>
-    <li><b>Programm &amp; Moderation</b><br>Mario Melle, Melle Solutions GmbH</li>
-  </ul>
-  <p class="lede links" style="margin-top:1rem">Die Veranstaltung war anbieter- und herstellerneutral. Für das leibliche Wohl war den ganzen Tag gesorgt.</p>
+  <div class="ev-gastgeber">
+    <div>
+      <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
+        <li><b>Gastgeber</b><br>BVMW – Bundesverband Mittelständische Wirtschaft</li>
+        <li><b>Haus</b><br>CJD Gera</li>
+        <li><b>Programm &amp; Moderation</b><br>Mario Melle, Melle Solutions GmbH</li>
+      </ul>
+      <p class="lede links" style="margin-top:1rem">Die Veranstaltung war anbieter- und herstellerneutral. Für das leibliche Wohl war den ganzen Tag gesorgt.</p>
+    </div>
+    <figure class="ev-figur" data-sc-in>
+      <img src="/event/bvmw-digital-ki-2026/fotos/willkommen.webp" width="825" height="1100" alt="Begrüßungstafel: Herzlich willkommen, Ihr HOGA-Team" loading="lazy" decoding="async">
+      <figcaption>Gastgeber CJD Gera – die Begrüßung vom HOGA-Team.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section class="ev-abschnitt">
