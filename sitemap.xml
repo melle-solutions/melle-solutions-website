@@ -1,0 +1,25 @@
+---
+layout: null
+# Sitemap für Suchmaschinen. Feste Seiten von Hand gepflegt (nur indexierbare, keine
+# Weiterleitungen, keine noindex-Seiten); Blogbeiträge kommen automatisch dazu.
+# Neue öffentliche Seite? Hier in die Liste eintragen.
+seiten:
+  - /
+  - /ki-beirat/
+  - /bafa/
+  - /miete/
+  - /network/
+  - /posts/
+  - /vcard/
+  - /agb/
+  - /k94/
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for pfad in page.seiten %}
+  <url><loc>{{ site.url }}{{ pfad }}</loc></url>
+{%- endfor %}
+{%- for post in site.posts %}
+  <url><loc>{{ site.url }}{{ post.url }}</loc><lastmod>{{ post.date | date_to_xmlschema }}</lastmod></url>
+{%- endfor %}
+</urlset>

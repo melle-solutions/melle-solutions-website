@@ -1,0 +1,5 @@
+# robots.txt für www.melle.com.de
+User-agent: *
+Disallow:
+
+Sitemap: https://www.melle.com.de/sitemap.xml
