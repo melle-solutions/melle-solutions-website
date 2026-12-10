@@ -5,45 +5,72 @@ description: "Rückblick auf BVMW DIGITAL-KI 2026 am 18. November 2026 im CJD Ge
 breit: true
 klasse: event-seite
 ---
+<link rel="stylesheet" href="/assets/vendor/scrollcraft/scrollcraft-auszug.css?v=182">
 <style>
 /* Eventseite – Töne ausschließlich aus den Site-Tokens (--teal, --hero, --lime, --orange …) */
+.event-seite{--ev-space:clamp(1.9rem,4.5vw,2.6rem);--ev-radius:16px}
 .event-seite .wrap{max-width:var(--maxw)}
-.ev-zurueck{display:inline-block;margin:0 0 1.4rem;color:var(--muted);text-decoration:none;font-weight:600}
+.ev-zurueck{display:inline-block;margin:0 0 1.1rem;color:var(--muted);text-decoration:none;font-weight:600}
 .ev-zurueck:hover{color:var(--teal)}
-.ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:2.6rem 2.2rem;position:relative;overflow:hidden}
-.ev-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14}
-.ev-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .7rem}
-.ev-hero h1{color:#fff;margin:.1rem 0 .9rem;max-width:20ch;text-wrap:balance}
-.ev-meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;margin:0 0 1.1rem;padding:0;list-style:none;font-weight:600}
-.ev-meta li{background:rgba(255,255,255,.1);border-radius:999px;padding:.32rem .8rem;font-size:.95rem}
-.ev-hero .ev-lede{max-width:60ch;margin:0;color:#dfe9e4}
-.ev-abschnitt{margin:3rem 0 0}
-.ev-abschnitt h2{margin:0 0 1.1rem}
-.ev-regeln{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;padding:0;list-style:none;margin:0}
-.ev-regeln li{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
-.ev-regeln b{display:block;color:var(--teal);margin:0 0 .25rem}
-.ev-regeln span{color:var(--ink)}
+
+/* Hero */
+.ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden}
+.ev-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14;pointer-events:none}
+.ev-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
+.ev-hero h1{color:#fff;margin:.1rem 0 1rem;max-width:20ch;text-wrap:balance}
+.ev-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem;padding:0;list-style:none;font-weight:600}
+.ev-meta li{display:inline-flex;align-items:center;gap:.35rem;background:rgba(255,255,255,.1);border-radius:999px;padding:.34rem .85rem;font-size:.95rem}
+.ev-hero .ev-lede{max-width:58ch;margin:0;color:#dfe9e4;text-wrap:pretty}
+
+/* Abschnitte – ein Rhythmus (Site-Section-Padding neutralisiert, Abstand nur über Margin) */
+.ev-abschnitt{margin:var(--ev-space) 0 0;padding:0}
+.ev-abschnitt h2{margin:0 0 1rem;text-wrap:balance}
+.ev-abschnitt>.lede{margin:0 0 1.2rem;text-wrap:pretty}
+
+/* Sieben Regeln */
+.ev-regeln{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:.8rem;padding:0;list-style:none;margin:0;counter-reset:regel}
+.ev-regeln li{counter-increment:regel;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.05rem 1.15rem;transition:border-color .18s ease,transform .18s ease}
+.ev-regeln li:hover{border-color:var(--teal);transform:translateY(-2px)}
+.ev-regeln b{display:flex;align-items:center;gap:.55rem;color:var(--teal);margin:0 0 .35rem;text-wrap:balance}
+.ev-regeln b::before{content:counter(regel);flex:0 0 auto;width:1.6rem;height:1.6rem;display:grid;place-items:center;border-radius:999px;background:var(--lime);color:var(--teal);font-size:.8rem;font-weight:800;line-height:1}
+.ev-regeln span{color:var(--ink);text-wrap:pretty}
+
+/* Tracks */
 .ev-tracks{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.ev-track{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.3rem}
-.ev-track h3{margin:0 0 .3rem;color:var(--teal)}
+.ev-track{background:#fff;border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.4rem 1.3rem}
+.ev-track h3{margin:0 0 .3rem;color:var(--teal);text-wrap:balance}
 .ev-track .ev-track-sub{color:var(--muted);margin:0 0 .9rem;font-size:.95rem}
 .ev-track ul{margin:0;padding-left:1.1rem}
-.ev-track li{margin:0 0 .7rem}
-.ev-track .ev-wer{display:block;color:var(--muted);font-size:.88rem;margin-top:.12rem}
-.ev-band{background:var(--paper-2);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:14px;padding:1.3rem 1.4rem;margin:1.1rem 0 0}
-.ev-band h3{margin:0 0 .4rem;color:var(--teal)}
-.ev-band p{margin:0}
-.ev-rollen{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem}
-.ev-rollen li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.ev-track li{margin:0 0 .75rem;text-wrap:pretty}
+.ev-track li:last-child{margin-bottom:0}
+.ev-track .ev-wer{display:block;color:var(--muted);font-size:.88rem;margin-top:.14rem}
+
+/* Bänder */
+.ev-band{background:var(--paper-2);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:var(--ev-radius);padding:1.2rem 1.4rem;margin:1rem 0 0}
+.ev-band h3{margin:0 0 .4rem;color:var(--teal);text-wrap:balance}
+.ev-band p{margin:0;text-wrap:pretty}
+
+/* Veranstalter */
+.ev-rollen{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem}
+.ev-rollen li{background:#fff;border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.05rem 1.15rem}
 .ev-rollen b{color:var(--teal)}
-.ev-weiter{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0 0}
-.ev-weiter a{display:inline-block;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;text-decoration:none;color:var(--teal);font-weight:600}
+
+/* Reihe */
+.ev-weiter{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.1rem 0 0}
+.ev-weiter a{display:inline-block;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.05rem;text-decoration:none;color:var(--teal);font-weight:600;transition:border-color .18s ease}
 .ev-weiter a:hover{border-color:var(--teal)}
-.ev-cta{background:var(--hero);color:#fff;border-radius:20px;padding:2.2rem;margin:3rem 0 0;text-align:center}
-.ev-cta p{color:#dfe9e4;max-width:52ch;margin:0 auto 1.2rem}
-.ev-cta h2{color:#fff}
-@media(max-width:700px){.ev-tracks{grid-template-columns:1fr}.ev-hero{padding:2rem 1.3rem}}
+
+/* Abschluss-CTA */
+.ev-cta{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.4rem);margin:var(--ev-space) 0 0;text-align:center}
+.ev-cta h2{color:#fff;text-wrap:balance}
+.ev-cta p{color:#dfe9e4;max-width:52ch;margin:0 auto 1.2rem;text-wrap:pretty}
+
+@media(max-width:700px){.ev-tracks{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ev-regeln li,.ev-weiter a{transition:none}.ev-regeln li:hover{transform:none}}
 </style>
+<script>document.documentElement.classList.add("js")</script>
+<script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
+<script defer src="/js/scroll.js?v=182"></script>
 
 <a class="ev-zurueck" href="/event/">← Alle Veranstaltungen</a>
 
@@ -61,7 +88,7 @@ klasse: event-seite
 
 <section class="ev-abschnitt">
   <h2>Das Format in sieben Regeln</h2>
-  <ul class="ev-regeln">
+  <ul class="ev-regeln" data-sc-in data-sc-stagger="70">
     <li><b>Anwender statt Anbieter</b><span>Von Unternehmern für Unternehmer.</span></li>
     <li><b>Zeigen, nicht quatschen</b><span>Jeder Beitrag zeigt es live, statt nur davon zu erzählen.</span></li>
     <li><b>Hands-on</b><span>Im Workshop selbst Hand anlegen.</span></li>
@@ -75,7 +102,7 @@ klasse: event-seite
 <section class="ev-abschnitt">
   <h2>Wie der Tag lief</h2>
   <p class="lede links">Nach der Eröffnung mit einer kurzen Einführung ins Barcamp-Format liefen zwei Räume parallel – ein Einsteiger- und ein Fortgeschrittenen-Track. Jede Session dauerte 45 Minuten: rund 30 Minuten Inhalt, Fragen jederzeit.</p>
-  <div class="ev-tracks">
+  <div class="ev-tracks" data-sc-in data-sc-stagger="110">
     <div class="ev-track">
       <h3>Einsteiger-Track</h3>
       <p class="ev-track-sub">Für alle, die KI im Alltag starten wollen</p>
@@ -97,11 +124,11 @@ klasse: event-seite
       </ul>
     </div>
   </div>
-  <div class="ev-band">
+  <div class="ev-band" data-sc-in>
     <h3>Die Teilnehmer entschieden mit</h3>
     <p>Ab dem Einlass sammelte ein Board die eigenen Barcamp-Themen. In der Kaffeepause stellte jeder sein Thema in einer Minute vor, abgestimmt wurde bis zur Mittagspause – die beiden beliebtesten Themen bekamen am Nachmittag je einen eigenen Raum.</p>
   </div>
-  <div class="ev-band">
+  <div class="ev-band" data-sc-in>
     <h3>Zum Abschluss: erlaubt ist, was man weiß</h3>
     <p>„KI im Unternehmen: Was darf ich eigentlich?“ (Kevin Schulz · ad hoc datenschutz GmbH) brachte den Datenschutz auf den Punkt. Danach die Frage, die den ganzen Tag trug: Was mache ich morgen? Was am Montag danach?</p>
   </div>
@@ -109,7 +136,7 @@ klasse: event-seite
 
 <section class="ev-abschnitt">
   <h2>Veranstalter &amp; Gastgeber</h2>
-  <ul class="ev-rollen">
+  <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
     <li><b>Gastgeber</b><br>BVMW – Bundesverband Mittelständische Wirtschaft</li>
     <li><b>Haus</b><br>CJD Gera</li>
     <li><b>Programm &amp; Moderation</b><br>Mario Melle, Melle Solutions GmbH</li>
@@ -120,7 +147,7 @@ klasse: event-seite
 <section class="ev-abschnitt">
   <h2>Teil einer Reihe</h2>
   <p class="lede links">BVMW DIGITAL-KI 2026 ist eine von mehreren Veranstaltungen, mit denen Mario Melle KI im Mittelstand erfahrbar macht – von KI-Barcamps bis zu KI-Frühstücken in der Region.</p>
-  <div class="ev-weiter">
+  <div class="ev-weiter" data-sc-in>
     <a href="/event/">→ Alle Veranstaltungen im Überblick</a>
     <a href="/ki-barcamp-jena-2025/">→ KI-Barcamp Jena 2025</a>
   </div>
