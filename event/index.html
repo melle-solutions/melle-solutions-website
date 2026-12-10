@@ -1,0 +1,84 @@
+---
+layout: seite
+title: Veranstaltungen
+description: KI zum Anfassen – Barcamps, Workshops und KI-Frühstücke von Mario Melle für den Mittelstand. Rückblicke und kommende Termine im Überblick.
+breit: true
+klasse: event-hub
+---
+<style>
+.event-hub .wrap{max-width:var(--maxw)}
+.evh-hero{background:var(--hero);color:#fff;border-radius:20px;padding:2.6rem 2.2rem;position:relative;overflow:hidden;margin:0 0 2.4rem}
+.evh-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14}
+.evh-hero .kicker,.evh-hero h1{color:#fff}
+.evh-hero .evh-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
+.evh-hero h1{max-width:22ch;text-wrap:balance;margin:.1rem 0 .8rem}
+.evh-hero p{color:#dfe9e4;max-width:62ch;margin:0}
+.evh-h2{margin:2.4rem 0 1.1rem}
+.evh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.evh-karte{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
+.evh-karte .evh-datum{color:var(--muted);font-weight:600;font-size:.9rem;margin:0 0 .35rem}
+.evh-karte h3{margin:0 0 .4rem;color:var(--teal)}
+.evh-karte p{margin:0;color:var(--ink)}
+.evh-karte .evh-mehr{margin-top:auto;padding-top:.9rem;color:var(--accent);font-weight:700}
+.evh-tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.2rem .6rem;margin:0 0 .6rem}
+.evh-tag.live{background:var(--lime);color:var(--teal)}
+.evh-tag.folgt{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
+.evh-tag.bald{background:var(--teal);color:#fff}
+.evh-karte--kommend{border-left:4px solid var(--lime)}
+.evh-cta{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:2rem;text-align:center;margin:2.6rem 0 0}
+.evh-cta p{max-width:52ch;margin:0 auto 1.1rem}
+</style>
+
+<div class="evh-hero">
+  <span class="evh-kicker">Veranstaltungen</span>
+  <h1>KI zum Anfassen – von Unternehmern für Unternehmer</h1>
+  <p>Barcamps, Workshops und KI-Frühstücke in der Region: Formate, in denen KI nicht erklärt, sondern live gezeigt wird – neutral, praktisch und mit einem klaren nächsten Schritt. Hier finden Sie Rückblicke und kommende Termine.</p>
+</div>
+
+<h2 class="evh-h2">Kommende Termine</h2>
+<div class="evh-grid">
+  <div class="evh-karte evh-karte--kommend">
+    <span class="evh-tag bald">In Vorbereitung</span>
+    <h3>KI-Sprechstunde</h3>
+    <p>Ein neues, wiederkehrendes Format: Ein Gast bringt seinen Fall mit, der Saal stimmt ab, und die Lösung entsteht live. Termine folgen.</p>
+    <span class="evh-mehr">Bald mehr</span>
+  </div>
+</div>
+
+<h2 class="evh-h2">Rückblick</h2>
+<div class="evh-grid">
+  <a class="evh-karte" href="/event/bvmw-digital-ki-2026/">
+    <span class="evh-tag live">Seite online</span>
+    <p class="evh-datum">18. November 2026 · CJD Gera</p>
+    <h3>BVMW DIGITAL-KI 2026</h3>
+    <p>Ein ganzer KI-Tag mit BVMW: zwei Tracks, Live-Demos, Werkstätten und ein Mini-Barcamp.</p>
+    <span class="evh-mehr">Zum Rückblick →</span>
+  </a>
+  <a class="evh-karte" href="/ki-barcamp-jena-2025/">
+    <span class="evh-tag live">Seite online</span>
+    <p class="evh-datum">2025 · Jena</p>
+    <h3>KI-Barcamp Jena 2025</h3>
+    <p>Das KI-Barcamp in Jena – entstanden gemeinsam mit der Community Jena Digital.</p>
+    <span class="evh-mehr">Zum Beitrag →</span>
+  </a>
+  <div class="evh-karte">
+    <span class="evh-tag folgt">Seite folgt</span>
+    <p class="evh-datum">2026 · MACHN Festival, Leipzig</p>
+    <h3>KI-Barcamp auf dem MACHN</h3>
+    <p>Das KI-Barcamp auf dem MACHN-Festival in Leipzig – gemeinsam mit Kolleginnen und Kollegen.</p>
+    <span class="evh-mehr">In Arbeit</span>
+  </div>
+  <div class="evh-karte">
+    <span class="evh-tag folgt">Seite folgt</span>
+    <p class="evh-datum">19. August 2026 · Gera</p>
+    <h3>KI zum Frühstück, Gera</h3>
+    <p>KI-Frühstück mit der Digitalagentur Thüringen – ein Impuls zum Start in den Tag.</p>
+    <span class="evh-mehr">In Arbeit</span>
+  </div>
+</div>
+
+<div class="evh-cta">
+  <p><b>Sie planen eine Veranstaltung mit KI-Bezug?</b> Ob Impuls, Workshop oder ein ganzer KI-Tag – in 15 Minuten klären wir, was zu Ihnen passt.</p>
+  <a class="btn-cta" href="https://cal.melle.com.de" target="_blank" rel="noopener"><span class="chk">✓</span> 15-Min-Gespräch buchen</a>
+</div>
