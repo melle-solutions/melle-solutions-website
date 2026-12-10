@@ -14,12 +14,11 @@ klasse: event-seite
 .ev-zurueck:hover{color:var(--teal)}
 
 /* Hero */
-.ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden;display:grid;gap:clamp(1.4rem,3vw,2.2rem)}
+.ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden}
 .ev-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14;pointer-events:none}
 .ev-hero-text{position:relative;z-index:1}
 .ev-hero-media{position:relative;z-index:1;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/5;max-width:100%;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .ev-hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
-@media(min-width:760px){.ev-hero{grid-template-columns:1.35fr .85fr;align-items:center}}
 .ev-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
 .ev-hero h1{color:#fff;margin:.1rem 0 1rem;max-width:20ch;text-wrap:balance}
 .ev-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem;padding:0;list-style:none;font-weight:600}
@@ -85,20 +84,15 @@ klasse: event-seite
 <a class="ev-zurueck" href="/event/">← Alle Veranstaltungen</a>
 
 <div class="ev-hero">
-  <div class="ev-hero-text">
-    <span class="ev-kicker">Veranstaltungs-Rückblick</span>
-    <h1>BVMW DIGITAL-KI 2026</h1>
-    <ul class="ev-meta">
-      <li>📅 18. November 2026</li>
-      <li>🕗 8:30–16 Uhr</li>
-      <li>📍 CJD Gera</li>
-      <li>👥 Unternehmer &amp; Geschäftsführer</li>
-    </ul>
-    <p class="ev-lede">KI im Mittelstand – von Unternehmern für Unternehmer. Ein Tag, an dem Künstliche Intelligenz nicht erklärt, sondern gezeigt wurde: ehrlich, konkret und ohne Verkaufsfolien. Danach legten die Teilnehmer selbst Hand an – im Workshop, an Demo-Stationen und im Mini-Barcamp mit eigenem Thema.</p>
-  </div>
-  <figure class="ev-hero-media">
-    <img src="/event/bvmw-digital-ki-2026/fotos/mario-laptop.webp" width="1174" height="1500" alt="Mario Melle bei einer Live-Demo am Laptop" loading="eager" decoding="async">
-  </figure>
+  <span class="ev-kicker">Veranstaltungs-Rückblick</span>
+  <h1>BVMW DIGITAL-KI 2026</h1>
+  <ul class="ev-meta">
+    <li>📅 18. November 2026</li>
+    <li>🕗 8:30–16 Uhr</li>
+    <li>📍 CJD Gera</li>
+    <li>👥 Unternehmer &amp; Geschäftsführer</li>
+  </ul>
+  <p class="ev-lede">KI im Mittelstand – von Unternehmern für Unternehmer. Ein Tag, an dem Künstliche Intelligenz nicht erklärt, sondern gezeigt wurde: ehrlich, konkret und ohne Verkaufsfolien. Danach legten die Teilnehmer selbst Hand an – im Workshop, an Demo-Stationen und im Mini-Barcamp mit eigenem Thema.</p>
 </div>
 
 <section class="ev-abschnitt">
@@ -146,24 +140,6 @@ klasse: event-seite
   <div class="ev-band" data-sc-in>
     <h3>Zum Abschluss: erlaubt ist, was man weiß</h3>
     <p>„KI im Unternehmen: Was darf ich eigentlich?“ (Kevin Schulz · ad hoc datenschutz GmbH) brachte den Datenschutz auf den Punkt. Danach die Frage, die den ganzen Tag trug: Was mache ich morgen? Was am Montag danach?</p>
-  </div>
-</section>
-
-<section class="ev-abschnitt">
-  <h2>Impressionen vom Tag</h2>
-  <div class="ev-fotos" data-sc-in data-sc-stagger="90">
-    <figure>
-      <img src="/event/bvmw-digital-ki-2026/fotos/willkommen.webp" width="975" height="1300" alt="Begrüßungstafel im CJD Gera: Herzlich willkommen, Ihr HOGA-Team" loading="lazy" decoding="async">
-      <figcaption>Ankommen im CJD Gera – die Begrüßung vom HOGA-Team.</figcaption>
-    </figure>
-    <figure>
-      <img src="/event/bvmw-digital-ki-2026/fotos/mario-vortrag.webp" width="975" height="1300" alt="Mario Melle bei einer Live-Session am Rednerpult" loading="lazy" decoding="async">
-      <figcaption>Live statt Folien – eine Session am Rednerpult.</figcaption>
-    </figure>
-    <figure>
-      <img src="/event/bvmw-digital-ki-2026/fotos/ambiente.webp" width="975" height="1300" alt="Winterliches Tischgesteck mit Kerze und Zapfen" loading="lazy" decoding="async">
-      <figcaption>November-Ambiente – Raum für Gespräche zwischen den Sessions.</figcaption>
-    </figure>
   </div>
 </section>
 
