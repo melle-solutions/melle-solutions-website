@@ -37,6 +37,9 @@ klasse: event-seite
 .ev-abschnitt{margin:var(--ev-space) 0 0;padding:0}
 .ev-abschnitt h2{margin:0 0 1rem;text-wrap:balance}
 .ev-abschnitt>.lede{margin:0 0 1.2rem;text-wrap:pretty}
+/* Fließtext soll die volle Blockbreite nutzen (vererbte Lesebreiten-Kappe aufheben) */
+.event-seite .ev-abschnitt>p,
+.event-seite .ev-band p{max-width:none}
 
 /* Sieben Regeln */
 .ev-regeln{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:.8rem;padding:0;list-style:none;margin:0;counter-reset:regel}
