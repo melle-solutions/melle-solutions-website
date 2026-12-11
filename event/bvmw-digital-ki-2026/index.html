@@ -27,8 +27,11 @@ klasse: event-seite
 .ev-figur img{display:block;width:100%;height:auto;border-radius:var(--ev-radius);border:1px solid var(--line)}
 .ev-figur figcaption{margin:.55rem 0 0;color:var(--muted);font-size:.92rem;text-wrap:pretty}
 .ev-figur--mitte{max-width:560px;margin-inline:auto}
-.ev-gastgeber{display:grid;gap:1.2rem}
-@media(min-width:760px){.ev-gastgeber{grid-template-columns:1.5fr .9fr;align-items:start}}
+.ev-galerie{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:640px){.ev-galerie{grid-template-columns:1fr 1fr}}
+.ev-galerie figure{margin:0}
+.ev-galerie img{display:block;width:100%;height:auto;border-radius:var(--ev-radius);border:1px solid var(--line)}
+.ev-galerie figcaption{margin:.5rem 0 0;color:var(--muted);font-size:.9rem;text-wrap:pretty}
 
 /* Abschnitte – ein Rhythmus (Site-Section-Padding neutralisiert, Abstand nur über Margin) */
 .ev-abschnitt{margin:var(--ev-space) 0 0;padding:0}
@@ -148,27 +151,41 @@ klasse: event-seite
     <p>„KI im Unternehmen: Was darf ich eigentlich?“ (Kevin Schulz · ad hoc datenschutz GmbH) brachte den Datenschutz auf den Punkt. Danach die Frage, die den ganzen Tag trug: Was mache ich morgen? Was am Montag danach?</p>
   </div>
   <figure class="ev-figur ev-figur--mitte" data-sc-in style="margin-top:1rem">
-    <img src="/event/bvmw-digital-ki-2026/fotos/folie-hejstack.webp" width="726" height="752" alt="Projizierte Session-Folie: Feierabend statt Papierkram – drei KI-Beispiele bei Mittelständlern in Thüringen (hejstack)" loading="lazy" decoding="async">
+    <img src="/event/bvmw-digital-ki-2026/fotos/folie-hejstack.webp" width="975" height="1300" alt="Thomas Dingler präsentiert die hejstack-Session-Folie: Feierabend statt Papierkram – drei KI-Beispiele bei Mittelständlern in Thüringen" loading="lazy" decoding="async">
     <figcaption>Aus dem Fortgeschrittenen-Track: „Feierabend statt Papierkram“ – drei KI-Beispiele aus Thüringen (Thomas Dingler, hejstack).</figcaption>
   </figure>
 </section>
 
 <section class="ev-abschnitt">
-  <h2>Veranstalter &amp; Gastgeber</h2>
-  <div class="ev-gastgeber">
-    <div>
-      <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
-        <li><b>Gastgeber</b><br>BVMW – Bundesverband Mittelständische Wirtschaft</li>
-        <li><b>Haus</b><br>CJD Gera</li>
-        <li><b>Programm &amp; Moderation</b><br>Mario Melle, Melle Solutions GmbH</li>
-      </ul>
-      <p class="lede links" style="margin-top:1rem">Die Veranstaltung war anbieter- und herstellerneutral. Für das leibliche Wohl war den ganzen Tag gesorgt.</p>
-    </div>
-    <figure class="ev-figur" data-sc-in>
-      <img src="/event/bvmw-digital-ki-2026/fotos/willkommen.webp" width="825" height="1100" alt="Begrüßungstafel: Herzlich willkommen, Ihr HOGA-Team" loading="lazy" decoding="async">
-      <figcaption>Gastgeber CJD Gera – die Begrüßung vom HOGA-Team.</figcaption>
+  <h2>Impressionen vom Tag</h2>
+  <div class="ev-galerie" data-sc-in data-sc-stagger="90">
+    <figure>
+      <img src="/event/bvmw-digital-ki-2026/fotos/foto-ueberblick.webp" width="1200" height="900" alt="Blick in den Saal zum Tagesüberblick zu Beginn der Veranstaltung" loading="lazy" decoding="async">
+      <figcaption>Auftakt: der Tag im Überblick, bevor die Sessions starten.</figcaption>
+    </figure>
+    <figure>
+      <img src="/event/bvmw-digital-ki-2026/fotos/foto-abstimmung.webp" width="1200" height="900" alt="Teilnehmende stimmen mit erhobener Hand über die Barcamp-Themen ab" loading="lazy" decoding="async">
+      <figcaption>Mini-Barcamp: die Teilnehmer stimmen über die Nachmittags-Themen ab.</figcaption>
+    </figure>
+    <figure>
+      <img src="/event/bvmw-digital-ki-2026/fotos/foto-session.webp" width="1200" height="900" alt="Kleingruppe verfolgt in einer Session einen KI-Praxisfall" loading="lazy" decoding="async">
+      <figcaption>In den Sessions: ein KI-Praxisfall aus dem regionalen Mittelstand.</figcaption>
+    </figure>
+    <figure>
+      <img src="/event/bvmw-digital-ki-2026/fotos/foto-netzwerken.webp" width="1200" height="900" alt="Teilnehmende beim gemeinsamen Mittagessen im Saal des CJD Gera" loading="lazy" decoding="async">
+      <figcaption>Zeit zum Netzwerken – die Mittagspause im CJD Gera.</figcaption>
     </figure>
   </div>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Veranstalter &amp; Gastgeber</h2>
+  <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
+    <li><b>Gastgeber</b><br>BVMW – Bundesverband Mittelständische Wirtschaft</li>
+    <li><b>Haus</b><br>CJD Gera</li>
+    <li><b>Programm &amp; Moderation</b><br>Mario Melle, Melle Solutions GmbH</li>
+  </ul>
+  <p class="lede links" style="margin-top:1rem">Die Veranstaltung war anbieter- und herstellerneutral. Für das leibliche Wohl war den ganzen Tag gesorgt.</p>
 </section>
 
 <section class="ev-abschnitt">
