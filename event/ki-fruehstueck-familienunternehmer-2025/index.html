@@ -1,0 +1,284 @@
+---
+layout: seite
+title: KI-Unternehmerfrühstück der Familienunternehmer – Rückblick
+description: "Rückblick auf das KI-Unternehmerfrühstück der Familienunternehmer Ostthüringen am 14. August 2025 bei constancy in Jena – KI-Automatisierung für den Mittelstand in der Praxis."
+breit: true
+klasse: event-seite
+---
+<link rel="stylesheet" href="/assets/vendor/scrollcraft/scrollcraft-auszug.css?v=182">
+<style>
+/* Rückblick als animiertes Dokument. Farben nur aus den Site-Tokens, Bewegung nur aus den Tokens unten. */
+.event-seite{
+  --ev-space:clamp(3.5rem,8vw,5.5rem);--ev-radius:16px;
+  --dauer-rueckmeldung:140ms;--dauer-ui:240ms;--dauer-auftritt:600ms;
+  --kurve-aus:cubic-bezier(0.23,1,0.32,1);--kurve-ruhig:cubic-bezier(0.2,0,0,1);
+}
+.event-seite .wrap{max-width:var(--maxw)}
+.ev-abschnitt>p{max-width:62ch}
+.ev-zurueck{display:inline-flex;align-items:center;min-height:44px;margin:0 0 .6rem;color:var(--muted);text-decoration:none;font-weight:600}
+.ev-zurueck:hover{color:var(--teal)}
+.ev-zurueck::before{content:"←\00a0";content:"←\00a0"/"";}
+.ev-weiter a::before{content:"→\00a0";content:"→\00a0"/"";}
+
+/* Kopf */
+.ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(2rem,5vw,3.4rem) clamp(1.3rem,4vw,3rem);position:relative;overflow:hidden}
+.ev-hero>*{position:relative;z-index:1}
+.ev-datum{display:block;font-weight:700;color:var(--lime);margin:0 0 .8rem;font-size:1rem}
+.ev-hero h1{color:#fff;margin:0 0 1.8rem;max-width:none;font-size:clamp(28px,4.6vw,60px);line-height:1.05}
+.ev-hero-raster{display:grid;gap:1.6rem 3rem;position:relative;z-index:1}
+@media(min-width:1000px){.ev-hero-raster{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}.ev-hero-raster .ev-zitat{padding-left:1.8rem;border-left:1px solid rgba(255,255,255,.18)}}
+.ev-hero h1 .wort{display:inline-block}
+@media(max-width:599px){.ev-hero h1{margin-bottom:1.2rem}.ev-hero h1 .wort{display:inline}.ev-fakten div:nth-child(2){grid-column:1/-1;order:1}.ev-fakten div:last-child{order:2}}
+.ev-fakten{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.9rem 1.6rem;margin:0}
+.ev-fakten div:last-child{grid-column:1/-1}
+.ev-fakten dt{font-size:.82rem;font-weight:700;color:var(--lime);margin:0 0 .15rem}
+.ev-fakten dd{margin:0;color:#fff;font-weight:600}
+.ev-zitat blockquote{margin:0;padding:0;border:0}
+.ev-zitat{margin:0;padding:0;border:0;color:#fff;font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.5;max-width:46ch;font-weight:600}
+.ev-zitat-quelle{display:block;margin-top:.6rem;color:#dfe9e4;opacity:.82;font-size:.95rem;font-weight:500;max-width:60ch}
+
+/* Saalfoto mit Tiefe */
+.ev-buehne{margin:var(--ev-space) 0 0}
+.ev-buehne-rahmen{position:relative;overflow:hidden;border-radius:var(--ev-radius);aspect-ratio:4/3;max-height:78vh;width:100%;background:var(--paper-2)}
+@media(min-width:900px){.ev-buehne-rahmen{aspect-ratio:16/9}}
+.ev-buehne-ebene{position:absolute;inset:-10% 0}
+.ev-buehne-ebene img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.ev-buehne figcaption,.ev-schritt figcaption{margin:.6rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* Abschnitte */
+.ev-abschnitt{margin:var(--ev-space) 0 0;padding:0}
+.ev-abschnitt>h2{margin:0 0 .7rem}
+#ev-mit{margin-bottom:1.4rem}
+.ev-einleitung{margin:0 0 2rem;font-size:1.1rem;color:var(--ink)}
+
+/* Zeitleiste */
+.ev-zeit{position:relative;list-style:none;margin:0;padding:0 0 0 2.4rem;view-timeline:--zeit}
+.ev-zeit::before,.ev-zeit::after{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:3px;border-radius:3px}
+.ev-zeit::before{background:var(--line)}
+.ev-zeit::after{background:var(--lime);transform-origin:top;transform:scaleY(0)}
+.ev-schritt{position:relative;display:grid;gap:1rem 2.4rem;padding:0 0 clamp(2.2rem,5vw,3.4rem)}
+.ev-schritt:last-child{padding-bottom:0}
+@media(max-width:859px){.ev-schritt:last-child::before{content:"";position:absolute;left:-2.4rem;top:1.45rem;bottom:0;width:1.4rem;background:var(--paper);z-index:1}}
+@media(min-width:860px){.ev-schritt{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.ev-zeit::before,.ev-zeit::after{z-index:0}
+.ev-schritt-text{position:relative}
+@media(min-width:860px){.ev-schritt-text{position:sticky;top:6.5rem}}
+.ev-schritt-text::before,.ev-schritt-text::after{content:"";position:absolute;z-index:1;left:-2.4rem;top:.2rem;width:1.25rem;height:1.25rem;margin-left:.07rem;border-radius:50%;box-sizing:border-box}
+.ev-schritt-text::before{background:#fff;border:3px solid var(--line)}
+.ev-schritt-text::after{background:var(--lime);border:4px solid var(--teal)}
+.ev-uhr{display:block;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;margin:0 0 .25rem}
+.ev-schritt h3{margin:0 0 .5rem;font-size:clamp(1.3rem,2.2vw,1.6rem)}
+.ev-schritt p{margin:0}
+.ev-schritt figure{margin:0}
+.ev-schritt img{display:block;width:100%;height:auto;border-radius:var(--ev-radius)}
+
+/* Redner */
+.ev-redner{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+@media(min-width:700px){.ev-redner{grid-template-columns:1fr 1fr;column-gap:2.4rem}}
+.ev-redner li{padding:1.05rem 0;border-bottom:1px solid var(--line)}
+.ev-redner b{display:block;color:var(--teal);font-size:1.2rem;font-weight:800}
+.ev-redner span{color:var(--muted)}
+.ev-rolle{margin:1.4rem 0 0;font-size:1.08rem}
+
+/* Mitnahmen */
+.ev-mitnahmen{list-style:none;margin:0;padding:0}
+.ev-mitnahmen li{padding:clamp(1.3rem,3vw,2rem) 0;border-bottom:1px solid var(--line)}
+@media(min-width:860px){.ev-mitnahmen li{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2.4rem;align-items:baseline}}
+.ev-mitnahmen li:first-child{border-top:1px solid var(--line)}
+.ev-satz{display:block;color:var(--teal);font-weight:800;font-size:clamp(1.35rem,2.5vw,1.85rem);line-height:1.22;letter-spacing:-.012em;text-wrap:balance}
+.ev-satz-text{display:block;margin:.55rem 0 0;max-width:62ch;color:var(--ink);font-size:1.05rem}
+@media(min-width:860px){.ev-satz-text{margin:0}}
+.ev-marker{position:relative;z-index:0;background:none;color:inherit;padding:0 .08em}
+.ev-marker::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:.06em;height:.42em;border-radius:3px;background:var(--lime);opacity:.75;transform-origin:left}
+
+
+/* Reihe */
+.ev-weiter{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.1rem 0 0}
+.ev-weiter a{display:inline-flex;align-items:center;min-height:44px;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.45rem 1.1rem;text-decoration:none;color:var(--teal);font-weight:600;transition:border-color var(--dauer-rueckmeldung) var(--kurve-aus)}
+@media(hover:hover) and (pointer:fine){.ev-weiter a:hover{border-color:var(--teal)}}
+
+/* Abschluss */
+.ev-cta{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.6rem);margin:var(--ev-space) 0 0;text-align:center}
+.ev-cta h2{color:#fff}
+.ev-cta :focus-visible{outline-color:var(--lime)}
+.ev-cta p{color:#dfe9e4;max-width:52ch;margin:.8rem auto 1.3rem}
+
+/* ---------- Bewegung ----------
+   Ohne Skript und bei reduzierter Bewegung ist alles im fertigen Zustand sichtbar.
+   Der unsichtbare Ausgangszustand gilt nur unter html.js. */
+@media (prefers-reduced-motion: no-preference){
+  /* Kopf: Titelwörter steigen beim Laden einmal auf (Signaturmoment) */
+  html.js .ev-hero h1 .wort{opacity:0;transform:translateY(.45em);animation:ev-auf var(--dauer-auftritt) var(--kurve-aus) forwards;animation-delay:calc(min(var(--schritt,0),5) * 60ms + 80ms)}
+  html.js .ev-hero .ev-nach{opacity:0;animation:ev-blende var(--dauer-auftritt) var(--kurve-aus) forwards;animation-delay:360ms}
+  html.js .ev-hero figure.ev-nach{animation-delay:420ms}
+  @keyframes ev-auf{to{opacity:1;transform:none}}
+  @keyframes ev-blende{to{opacity:1}}
+
+  /* Zeitleiste: Punkt füllt sich, sobald die Linie ihn erreicht; Foto wird seitlich aufgedeckt */
+  html.js .ev-schritt-text::after{opacity:0;transform:scale(.6);transition:opacity var(--dauer-ui) var(--kurve-aus),transform var(--dauer-ui) var(--kurve-aus)}
+  html.js .ev-schritt.ist-da .ev-schritt-text::after{opacity:1;transform:none}
+  html.js .ev-schritt figure{clip-path:inset(0 100% 0 0 round var(--ev-radius));transition:clip-path var(--dauer-auftritt) var(--kurve-ruhig) 120ms}
+  html.js .ev-schritt.ist-da figure{clip-path:inset(0 0 0 0 round var(--ev-radius))}
+
+  /* Mitnahmen: der Marker zieht unter die Kernaussage */
+  html.js .ev-marker::before{transform:scaleX(0);transition:transform var(--dauer-auftritt) var(--kurve-ruhig) 220ms}
+  html.js .ev-mitnahmen li.ist-da .ev-marker::before{transform:none}
+}
+/* Linie der Zeitleiste zeichnet sich mit dem Scrollen; ohne Unterstützung steht sie voll da */
+.ev-zeit::after{transform:none}
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion: no-preference){
+    .ev-zeit::after{transform:scaleY(0);animation:ev-linie linear both;animation-timeline:--zeit;animation-range:cover 18vh cover calc(100% - 82vh)}
+    @keyframes ev-linie{to{transform:scaleY(1)}}
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  html.js .ev-hero h1 .wort,html.js .ev-hero .ev-nach{animation:ev-nur-blende var(--dauer-ui) linear forwards;opacity:0;transform:none}
+  @keyframes ev-nur-blende{to{opacity:1}}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+<script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
+<script defer src="/js/scroll.js?v=182"></script>
+
+<a class="ev-zurueck" href="/event/">Alle Veranstaltungen</a>
+
+<header class="ev-hero">
+  <span class="ev-datum">Rückblick · 14. August 2025</span>
+  <h1 aria-label="KI-Unternehmerfrühstück der Familienunternehmer"><span class="wort" aria-hidden="true" style="--schritt:0">KI-Unternehmer&shy;frühstück</span> <span class="wort" aria-hidden="true" style="--schritt:1">der</span> <span class="wort" aria-hidden="true" style="--schritt:2">Familien&shy;unternehmer</span></h1>
+  <div class="ev-hero-raster">
+      <dl class="ev-fakten ev-nach">
+        <div><dt>Zeit</dt><dd><time datetime="2025-08-14T09:00">9</time>–<time datetime="2025-08-14T11:00">11 Uhr</time></dd></div>
+        <div><dt>Ort</dt><dd>constancy GmbH, Jena</dd></div>
+        <div><dt>Teilnehmer</dt><dd>rund 20 Unternehmer</dd></div>
+        <div><dt>Veranstalter</dt><dd>DIE FAMILIENUNTERNEHMER und DIE JUNGEN UNTERNEHMER, Regionalkreis Ostthüringen</dd></div>
+      </dl>
+    <figure class="ev-zitat ev-nach"><blockquote>„KI-Automatisierung für mittelständische Unternehmen in der Praxis: Keine Prompts. Keine Ausreden. Nur Lösungen.“</blockquote><figcaption class="ev-zitat-quelle">Titel der Einladung</figcaption></figure>
+  </div>
+</header>
+
+<figure class="ev-buehne" data-sc-act="flow">
+  <div class="ev-buehne-rahmen">
+    <div class="ev-buehne-ebene" data-sc-parallax="-0.5">
+      <img src="/event/ki-fruehstueck-familienunternehmer-2025/fotos/saal.webp" width="1600" height="1200" alt="Unternehmer stehen im Showroom der constancy GmbH vor einem Bildschirm mit der Folie KI.Strategie.Lab" decoding="async" fetchpriority="high">
+    </div>
+  </div>
+  <figcaption>Frühstück im Stehen: Der Showroom der constancy GmbH in Jena war gut gefüllt.</figcaption>
+</figure>
+
+<section class="ev-abschnitt" aria-labelledby="ev-ablauf">
+  <h2 id="ev-ablauf">Zwei Stunden, vier Etappen</h2>
+  <p class="ev-einleitung">Erst die Grundlagen, dann Beispiele aus Unternehmen, zum Schluss das Gespräch untereinander.</p>
+  <ol class="ev-zeit">
+    <li class="ev-schritt ev-beobachtet">
+      <div class="ev-schritt-text">
+        <span class="ev-uhr"><time datetime="2025-08-14T09:00">9:00</time></span>
+        <h3>Ankommen und Begrüßung</h3>
+        <p>Beim Frühstück kommen die Unternehmer an, die Familienunternehmer begrüßen und führen in das Thema ein.</p>
+      </div>
+      <figure>
+        <img src="/event/ki-fruehstueck-familienunternehmer-2025/fotos/foto-begruessung.webp" width="1200" height="900" alt="Eine Rednerin spricht mit einem Blatt in der Hand vor dem Bildschirm, im Hintergrund stehen Referenten" loading="lazy" decoding="async">
+        <figcaption>Zum Auftakt: Begrüßung und Einstieg in das Thema.</figcaption>
+      </figure>
+    </li>
+    <li class="ev-schritt ev-beobachtet">
+      <div class="ev-schritt-text">
+        <span class="ev-uhr"><time datetime="2025-08-14T09:15">9:15</time></span>
+        <h3>Grundlagen für KI in KMU</h3>
+        <p>Was KI in kleinen und mittleren Unternehmen heute leisten kann und was sie für Geschäftsmodelle bedeutet.</p>
+      </div>
+      <figure>
+        <img src="/event/ki-fruehstueck-familienunternehmer-2025/fotos/foto-vortrag.webp" width="1200" height="900" alt="Ein Referent erläutert eine Folie mit dem Titel Neue Geschäftsmodelle" loading="lazy" decoding="async">
+        <figcaption>Was KI für neue Geschäftsmodelle bedeuten kann.</figcaption>
+      </figure>
+    </li>
+    <li class="ev-schritt ev-beobachtet">
+      <div class="ev-schritt-text">
+        <span class="ev-uhr">Danach</span>
+        <h3>Praxisbeispiele aus Unternehmen</h3>
+        <p>In mehreren Beiträgen zeigten Dienstleister an konkreten Fällen, wie KI-Automatisierung im Mittelstand aussieht.</p>
+      </div>
+      <figure>
+        <img src="/event/ki-fruehstueck-familienunternehmer-2025/fotos/foto-praxis.webp" width="1200" height="900" alt="Ein Referent stellt die constancy GmbH vor, die Folie trägt den Titel Wer sind wir? Wo kommen wir her?" loading="lazy" decoding="async">
+        <figcaption>Aus der Praxis: Der Gastgeber constancy stellt sich vor.</figcaption>
+      </figure>
+    </li>
+    <li class="ev-schritt ev-beobachtet">
+      <div class="ev-schritt-text">
+        <span class="ev-uhr">bis <time datetime="2025-08-14T11:00">11:00</time></span>
+        <h3>Diskussion und Austausch</h3>
+        <p>Fragen, eigene Erfahrungen und Gespräche der Teilnehmer untereinander.</p>
+      </div>
+      <figure>
+        <img src="/event/ki-fruehstueck-familienunternehmer-2025/fotos/foto-austausch.webp" width="1200" height="900" alt="Teilnehmer hören stehend und sitzend zu und stellen Fragen" loading="lazy" decoding="async">
+        <figcaption>Fragen und Austausch unter Unternehmern.</figcaption>
+      </figure>
+    </li>
+  </ol>
+</section>
+
+<section class="ev-abschnitt" aria-labelledby="ev-wer">
+  <h2 id="ev-wer">Wer gesprochen hat</h2>
+  <ul class="ev-redner">
+    <li><b>Antje Blumentritt</b><span>DIE FAMILIENUNTERNEHMER, Regionalkreis Ostthüringen</span></li>
+    <li><b>Prof. Dr. Dirk Schmalzried</b><span>KI.Strategie.Lab</span></li>
+    <li><b>Tobias Reich</b><span>Geschäftsführer der constancy GmbH</span></li>
+    <li><b>Dominik Demuth</b></li>
+  </ul>
+  <p class="ev-rolle">Gastgeber war die constancy GmbH in Jena. Durch den Vormittag führte Mario Melle als KI-Strategieberater. Er setzte den inhaltlichen Rahmen und sorgte dafür, dass die Teilnehmer miteinander ins Gespräch kamen.</p>
+</section>
+
+<section class="ev-abschnitt" aria-labelledby="ev-mit">
+  <h2 id="ev-mit">Was die Teilnehmer mitgenommen haben</h2>
+  <ul class="ev-mitnahmen">
+    <li class="ev-beobachtet"><span class="ev-satz">Der Anfang mit KI ist leicht. <mark class="ev-marker">Dranbleiben</mark> ist die eigentliche Aufgabe.</span><span class="ev-satz-text">Eigene Erfolge entstehen schnell. Schwieriger ist es, das Erreichte dauerhaft im Unternehmen zu verankern.</span></li>
+    <li class="ev-beobachtet"><span class="ev-satz">Andere im Raum sind <mark class="ev-marker">schon unterwegs</mark>.</span><span class="ev-satz-text">Auch andere Unternehmer arbeiten bereits mit KI und haben erste Erfolge vorzuweisen.</span></li>
+    <li class="ev-beobachtet"><span class="ev-satz">Es gibt <mark class="ev-marker">konkrete Beispiele</mark>, nicht nur Versprechen.</span><span class="ev-satz-text">In den Vorträgen zeigten Dienstleister an echten Fällen, wie KI-Automatisierung im Mittelstand aussehen kann.</span></li>
+  </ul>
+</section>
+
+
+<section class="ev-abschnitt" aria-labelledby="ev-reihe">
+  <h2 id="ev-reihe">Teil einer Reihe</h2>
+  <p>Das KI-Unternehmerfrühstück ist eine von mehreren Veranstaltungen, mit denen Mario Melle KI im Mittelstand erfahrbar macht – von KI-Barcamps bis zu ganzen KI-Tagen in der Region.</p>
+  <div class="ev-weiter">
+    <a href="/event/">Alle Veranstaltungen im Überblick</a>
+    <a href="/event/bvmw-digital-ki-2026/">BVMW DIGITAL-KI 2026</a>
+    <a href="/ki-barcamp-jena-2025/">KI-Barcamp Jena 2025</a>
+  </div>
+</section>
+
+<div class="ev-cta">
+  <h2>So etwas für Ihr Netzwerk oder Ihr Haus?</h2>
+  <p>Ob Frühstück, Impuls oder ein ganzer KI-Tag – in 15 Minuten klären wir, was zu Ihnen passt.</p>
+  <a class="btn-cta" href="https://cal.melle.com.de" target="_blank" rel="noopener"><span class="chk">✓</span> 15-Min-Gespräch buchen</a>
+</div>
+
+<script>
+// Auftritte beim Erreichen: einmal, per IntersectionObserver. Ohne Beobachter ist sofort alles da.
+(function () {
+  var ziele = document.querySelectorAll(".ev-beobachtet");
+  function da(el) { el.classList.add("ist-da"); }
+  if (!("IntersectionObserver" in window)) { ziele.forEach(da); return; }
+  var b = new IntersectionObserver(function (eintraege) {
+    eintraege.forEach(function (e) { if (e.isIntersecting) { da(e.target); b.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -18% 0px", threshold: 0 });
+  ziele.forEach(function (el) { b.observe(el); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BusinessEvent",
+  "name":"KI-Unternehmerfrühstück der Familienunternehmer",
+  "startDate":"2025-08-14T09:00",
+  "endDate":"2025-08-14T11:00",
+  "eventStatus":"https://schema.org/EventScheduled",
+  "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+  "location":{"@type":"Place","name":"constancy GmbH","address":{"@type":"PostalAddress","streetAddress":"August-Bebel-Str. 27b","postalCode":"07743","addressLocality":"Jena","addressCountry":"DE"}},
+  "description":"KI-Automatisierung für mittelständische Unternehmen in der Praxis: Grundlagen, Praxisbeispiele und Austausch beim Unternehmerfrühstück.",
+  "organizer":{"@type":"Organization","name":"DIE FAMILIENUNTERNEHMER – Regionalkreis Ostthüringen"},
+  "performer":{"@type":"Person","name":"Mario Melle"}
+}
+</script>
