@@ -1,0 +1,210 @@
+---
+layout: seite
+title: KI zum Frühstück in Gera 2026 – Rückblick
+description: "Rückblick auf KI zum Frühstück am 19. August 2026 in der Getzner Textil Weberei Gera: Betriebsrundgang, Frühstück und zwei Impulse zu KI im eigenen Betrieb und zum rechtssicheren Einsatz. Ausgebucht."
+breit: true
+klasse: event-seite
+---
+<link rel="stylesheet" href="/assets/vendor/scrollcraft/scrollcraft-auszug.css?v=182">
+<style>
+/* Eventseite – Töne ausschließlich aus den Site-Tokens (--teal, --hero, --lime, --orange …) */
+.event-seite{--ev-space:clamp(1.9rem,4.5vw,2.6rem);--ev-radius:16px}
+.event-seite .wrap{max-width:var(--maxw)}
+.ev-zurueck{display:inline-block;margin:0 0 1.1rem;color:var(--muted);text-decoration:none;font-weight:600}
+.ev-zurueck:hover{color:var(--teal)}
+
+/* Hero */
+.ev-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden}
+.ev-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14;pointer-events:none}
+.ev-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
+.ev-hero h1{color:#fff;margin:.1rem 0 1rem;max-width:20ch;text-wrap:balance}
+.ev-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem;padding:0;list-style:none;font-weight:600}
+.ev-meta li{display:inline-flex;align-items:center;gap:.35rem;background:rgba(255,255,255,.1);border-radius:999px;padding:.34rem .85rem;font-size:.95rem}
+.ev-hero .ev-lede{max-width:none;margin:0;color:#dfe9e4;text-wrap:pretty}
+
+/* Bilder */
+.ev-figur{margin:0}
+.ev-figur img{display:block;width:100%;height:auto;border-radius:var(--ev-radius);border:1px solid var(--line)}
+.ev-figur figcaption{margin:.55rem 0 0;color:var(--muted);font-size:.92rem;text-wrap:pretty}
+.ev-figur--mitte{max-width:560px;margin-inline:auto}
+.ev-galerie{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:640px){.ev-galerie{grid-template-columns:1fr 1fr}}
+.ev-galerie figure{margin:0}
+.ev-galerie img{display:block;width:100%;height:auto;border-radius:var(--ev-radius);border:1px solid var(--line)}
+.ev-galerie figcaption{margin:.5rem 0 0;color:var(--muted);font-size:.9rem;text-wrap:pretty}
+
+/* Abschnitte – ein Rhythmus (Site-Section-Padding neutralisiert, Abstand nur über Margin) */
+.ev-abschnitt{margin:var(--ev-space) 0 0;padding:0}
+.ev-abschnitt h2{margin:0 0 1rem;text-wrap:balance}
+.ev-abschnitt>.lede{margin:0 0 1.2rem;text-wrap:pretty}
+/* Fließtext soll die volle Blockbreite nutzen (vererbte Lesebreiten-Kappe aufheben) */
+.event-seite .ev-abschnitt>p,
+.event-seite .ev-band p{max-width:none}
+
+/* Sieben Regeln */
+.ev-regeln{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:.8rem;padding:0;list-style:none;margin:0;counter-reset:regel}
+.ev-regeln li{counter-increment:regel;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.05rem 1.15rem;transition:border-color .18s ease,transform .18s ease}
+.ev-regeln li:hover{border-color:var(--teal);transform:translateY(-2px)}
+.ev-regeln b{display:flex;align-items:center;gap:.55rem;color:var(--teal);margin:0 0 .35rem;text-wrap:balance}
+.ev-regeln b::before{content:counter(regel);flex:0 0 auto;width:1.6rem;height:1.6rem;display:grid;place-items:center;border-radius:999px;background:var(--lime);color:var(--teal);font-size:.8rem;font-weight:800;line-height:1}
+.ev-regeln span{color:var(--ink);text-wrap:pretty}
+
+/* Tracks */
+.ev-tracks{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ev-track{background:#fff;border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.4rem 1.3rem}
+.ev-track h3{margin:0 0 .3rem;color:var(--teal);text-wrap:balance}
+.ev-track .ev-track-sub{color:var(--muted);margin:0 0 .9rem;font-size:.95rem}
+.ev-track ul{margin:0;padding-left:1.1rem}
+.ev-track li{margin:0 0 .75rem;text-wrap:pretty}
+.ev-track li:last-child{margin-bottom:0}
+.ev-track .ev-wer{display:block;color:var(--muted);font-size:.88rem;margin-top:.14rem}
+
+/* Bänder */
+.ev-band{background:var(--paper-2);border:1px solid var(--line);border-left:4px solid var(--lime);border-radius:var(--ev-radius);padding:1.2rem 1.4rem;margin:1rem 0 0}
+.ev-band h3{margin:0 0 .4rem;color:var(--teal);text-wrap:balance}
+.ev-band p{margin:0;text-wrap:pretty}
+
+/* Veranstalter */
+.ev-rollen{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem}
+.ev-rollen li{background:#fff;border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.05rem 1.15rem}
+.ev-rollen b{color:var(--teal)}
+
+/* Reihe */
+.ev-weiter{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.1rem 0 0}
+.ev-weiter a{display:inline-block;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.05rem;text-decoration:none;color:var(--teal);font-weight:600;transition:border-color .18s ease}
+.ev-weiter a:hover{border-color:var(--teal)}
+
+/* Abschluss-CTA */
+.ev-cta{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.4rem);margin:var(--ev-space) 0 0;text-align:center}
+.ev-cta h2{color:#fff;text-wrap:balance}
+.ev-cta p{color:#dfe9e4;max-width:52ch;margin:0 auto 1.2rem;text-wrap:pretty}
+
+.ev-bildnachweis{margin:.8rem 0 0;color:var(--muted);font-size:.85rem}
+@media(max-width:700px){.ev-tracks{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ev-regeln li,.ev-weiter a{transition:none}.ev-regeln li:hover{transform:none}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+<script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
+<script defer src="/js/scroll.js?v=182"></script>
+
+<a class="ev-zurueck" href="/event/">← Alle Veranstaltungen</a>
+
+<div class="ev-hero">
+  <span class="ev-kicker">Veranstaltungs-Rückblick</span>
+  <h1>KI zum Frühstück in Gera</h1>
+  <ul class="ev-meta">
+    <li>📅 19. August 2026</li>
+    <li>🕤 9:30–12:30 Uhr</li>
+    <li>📍 Getzner Textil Weberei, Gera</li>
+    <li>✅ Ausgebucht</li>
+  </ul>
+  <p class="ev-lede">Ein Vormittag für kleine und mittlere Unternehmen aus Ostthüringen: erst ein Rundgang durch eine laufende Weberei, dann Frühstück und zwei Impulse. Der eine zeigte, wo KI im eigenen Betrieb echten Nutzen bringt und wie man anfängt. Der andere, wie man sie rechtssicher einsetzt. Alle Plätze waren vergeben.</p>
+</div>
+
+<section class="ev-abschnitt">
+  <figure class="ev-figur" data-sc-in>
+    <img src="/event/ki-fruehstueck-gera-2026/fotos/saal.webp" width="1600" height="700" alt="Voller Showroom der Getzner Textil Weberei: Teilnehmende an langen Tischen, vorne ein Vortrag auf der Leinwand" loading="lazy" decoding="async">
+    <figcaption>Voller Showroom: Nach dem Rundgang ging es mit Frühstück und Impulsen weiter.</figcaption>
+  </figure>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>So lief der Vormittag</h2>
+  <p class="lede links">KI zum Frühstück ist ein kompaktes Morgenformat von ThEx Wirtschaft 4.0. Es verbindet einen Blick in einen produzierenden Betrieb mit praxisnahen Impulsen, damit alle mit klaren nächsten Schritten nach Hause gehen.</p>
+  <ul class="ev-regeln" data-sc-in data-sc-stagger="70">
+    <li><b>9:30 Betriebsrundgang</b><span>Zwei Gruppen gehen parallel durch die Produktion der Weberei.</span></li>
+    <li><b>10:15 Frühstück</b><span>Zurück im Showroom, Zeit für erste Gespräche.</span></li>
+    <li><b>10:30 Eröffnung</b><span>Grußworte von Oberbürgermeister Kurt Dannenberg und der Geschäftsführung von Getzner.</span></li>
+    <li><b>10:45 Zwei Impulse</b><span>Erst KI im eigenen Betrieb, dann der rechtssichere Einsatz, jeweils mit Fragerunde.</span></li>
+    <li><b>12:30 Netzwerken</b><span>Schlusswort, Ausblick auf weitere Termine und Austausch.</span></li>
+  </ul>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Die beiden Impulse</h2>
+  <div class="ev-tracks" data-sc-in data-sc-stagger="110">
+    <div class="ev-track">
+      <h3>KI im eigenen Betrieb: Vom Hype zum Handeln</h3>
+      <p>Mario Melle, Melle Solutions</p>
+      <ul>
+        <li>Was KI heute mit Text, Bild und Video kann – an Beispielen aus der Region</li>
+        <li>Fachwissen, das mitwächst: Wissen so ablegen, dass Mensch und KI es nutzen</li>
+        <li>Wie ein Unternehmen aus einem eigenen Anwendungsfall ein Geschäftsmodell machte</li>
+        <li>KI souverän nutzen: lokal und in der Cloud, ohne Abhängigkeit von einem Anbieter</li>
+      </ul>
+    </div>
+    <div class="ev-track">
+      <h3>KI nutzen ohne Risiko? So geht’s (wirklich)</h3>
+      <p>Sebastian Becher, KI-Effekt</p>
+      <ul>
+        <li>DSGVO und EU AI Act verständlich eingeordnet</li>
+        <li>Wer gilt als Betreiber, wer als Nutzer von KI?</li>
+        <li>Schulungspflicht und der Einsatz kostenloser und kostenpflichtiger Werkzeuge</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Impressionen vom Vormittag</h2>
+  <div class="ev-galerie" data-sc-in data-sc-stagger="90">
+    <figure>
+      <img src="/event/ki-fruehstueck-gera-2026/fotos/foto-impuls.webp" width="1200" height="900" alt="Mario Melle spricht vor einer Leinwand, das Publikum sitzt an langen Tischen" loading="lazy" decoding="async">
+      <figcaption>Impuls 1: KI im eigenen Betrieb, mit Beispielen aus der Region.</figcaption>
+    </figure>
+    <figure>
+      <img src="/event/ki-fruehstueck-gera-2026/fotos/foto-generation.webp" width="1200" height="900" alt="Mario Melle zeigt auf der Leinwand ein KI-erzeugtes Bild" loading="lazy" decoding="async">
+      <figcaption>Was KI heute mit Bild und Video kann.</figcaption>
+    </figure>
+    <figure>
+      <img src="/event/ki-fruehstueck-gera-2026/fotos/foto-recht.webp" width="1200" height="900" alt="Sebastian Becher spricht vor einer Folie, davor das Publikum" loading="lazy" decoding="async">
+      <figcaption>Impuls 2: KI rechtssicher einsetzen.</figcaption>
+    </figure>
+    <figure>
+      <img src="/event/ki-fruehstueck-gera-2026/fotos/foto-fruehstueck.webp" width="1200" height="900" alt="Belegte Brötchen auf Platten und ein Korb mit Besteck" loading="lazy" decoding="async">
+      <figcaption>Der Name ist Programm.</figcaption>
+    </figure>
+  </div>
+  <p class="ev-bildnachweis">Fotos: ThEx Wirtschaft 4.0 / Digitalagentur Thüringen</p>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Veranstalter &amp; Gastgeber</h2>
+  <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
+    <li><b>Veranstalter</b><br>ThEx Wirtschaft 4.0 (Digitalagentur Thüringen) gemeinsam mit der Stadt Gera, der Gesellschaft für Wirtschaft und Tourismus Gera und der Handwerkskammer für Ostthüringen</li>
+    <li><b>Gastgeber</b><br>Getzner Textil Weberei GmbH, Gera</li>
+    <li><b>Impulse</b><br>Mario Melle (Melle Solutions) und Sebastian Becher (KI-Effekt)</li>
+  </ul>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Teil einer Reihe</h2>
+  <p class="lede links">KI-Frühstücke gehören zu den Formaten, mit denen KI im Mittelstand erfahrbar wird – kurz, praxisnah und in der Region. Dazu kommen Barcamps und ganze KI-Tage.</p>
+  <div class="ev-weiter" data-sc-in>
+    <a href="/event/">→ Alle Veranstaltungen im Überblick</a>
+    <a href="https://thueringen40.de/veranstaltungen/ki-zum-fruehstueck-in-gera" target="_blank" rel="noopener">→ Ausschreibung bei ThEx Wirtschaft 4.0 ↗</a>
+  </div>
+</section>
+
+<div class="ev-cta">
+  <h2>Ein KI-Impuls für Ihr Netzwerk oder Ihren Betrieb?</h2>
+  <p>Ob Frühstück, Vortrag oder ein ganzer KI-Tag – in 15 Minuten klären wir, was zu Ihnen passt.</p>
+  <a class="btn-cta" href="https://cal.melle.com.de" target="_blank" rel="noopener"><span class="chk">✓</span> 15-Min-Gespräch buchen</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BusinessEvent",
+  "name":"KI zum Frühstück in Gera",
+  "startDate":"2026-08-19T09:30",
+  "endDate":"2026-08-19T12:30",
+  "eventStatus":"https://schema.org/EventScheduled",
+  "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+  "location":{"@type":"Place","name":"Getzner Textil Weberei GmbH","address":{"@type":"PostalAddress","streetAddress":"Am Flugplatz 1","postalCode":"07546","addressLocality":"Gera","addressCountry":"DE"}},
+  "description":"Morgenformat für kleine und mittlere Unternehmen: Betriebsrundgang, Frühstück und zwei Impulse zu KI im eigenen Betrieb und zum rechtssicheren Einsatz.",
+  "organizer":{"@type":"Organization","name":"ThEx Wirtschaft 4.0 / Digitalagentur Thüringen","url":"https://thueringen40.de"},
+  "performer":[{"@type":"Person","name":"Mario Melle"},{"@type":"Person","name":"Sebastian Becher"}],
+  "url":"https://www.melle.com.de/event/ki-fruehstueck-gera-2026/"
+}
+</script>
