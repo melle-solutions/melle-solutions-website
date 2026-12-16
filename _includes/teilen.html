@@ -4,8 +4,20 @@
   <meta property="og:type" content="{{ include.typ | default: 'website' }}">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Melle Solutions">
-  <meta property="og:title" content="{{ page.title }} – Melle Solutions">
+  <meta property="og:title" content="{{ page.title }}{% if page.title.size < 45 %} – Melle Solutions{% endif %}">
   <meta property="og:description" content="{{ t_desc }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}{{ t_bild }}">
   <meta name="twitter:card" content="summary_large_image">
+{%- if page.layout == "post" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","description":{{ t_desc | jsonify }},"image":"{{ site.url }}{{ t_bild }}","inLanguage":"de","mainEntityOfPage":"{{ site.url }}{{ page.url }}","author":{"@type":"Person","name":"Mario Melle","url":"https://www.melle.com.de/","sameAs":["https://www.linkedin.com/in/mario-melle-jena/"]},"publisher":{"@type":"Organization","name":"Melle Solutions GmbH","logo":{"@type":"ImageObject","url":"https://www.melle.com.de/assets/logo-melle-512.png"}}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.melle.com.de/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.melle.com.de/posts/"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ site.url }}{{ page.url }}"}]}
+  </script>
+{%- elsif page.url contains "/event/" and page.url != "/event/" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.melle.com.de/"},{"@type":"ListItem","position":2,"name":"Veranstaltungen","item":"https://www.melle.com.de/event/"},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ site.url }}{{ page.url }}"}]}
+  </script>
+{%- endif %}

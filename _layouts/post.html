@@ -2,8 +2,8 @@
 <html lang="de">
 <head>
 {% include kopfdaten.html %}
-  <title>{{ page.title }} – Melle Solutions</title>
-  <meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}">
+  <title>{{ page.title }}{% if page.title.size < 45 %} – Melle Solutions{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 }}">
 {% include teilen.html typ="article" %}
 </head>
 <body>
@@ -12,7 +12,7 @@
   <div class="wrap narrow">
     <p class="beitrag-meta"><a href="/posts/">← Alle Beiträge</a> · {{ page.date | date: "%d.%m.%Y" }}</p>
     <h1>{{ page.title }}</h1>
-    {% if page.image and page.kein_titelbild != true %}<img class="beitrag-bild" src="{{ page.image }}" alt="">{% endif %}
+    {% if page.image and page.kein_titelbild != true %}<img class="beitrag-bild" src="{{ page.image }}" alt="{{ page.title | escape }}">{% endif %}
     <div class="beitrag-text">
 {{ content }}
     </div>

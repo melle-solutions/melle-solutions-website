@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Mario Melle im Gespräch mit Matthias Luge, Geschäftsführer der Marketingagentur Art-Kon-Tor: über Marketing, Netzwerke und den Weg in die Geschäftsführung."
 title: "Im Gespräch mit Matthias Luge"
 date: 2021-09-09 11:02:51
 permalink: "/im-gespraech-mit-matthias-luge/"

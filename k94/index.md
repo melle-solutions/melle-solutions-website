@@ -1,7 +1,7 @@
 ---
 layout: seite
 title: Halle in Jena zu vermieten (K94)
-description: Große Halle mit Küche und Bad in Jena-Kunitz, 132,4 m², zum Wohnen oder gewerblich.
+description: "Große Halle mit Küche und Bad in Jena-Kunitz zu vermieten: 132,4 m², 5 m Raumhöhe, Stabparkett, Parkplätze – zum Wohnen oder gewerblich nutzbar."
 ---
 # Vermietung einer großen Halle mit Küche und Bad in Jena
 

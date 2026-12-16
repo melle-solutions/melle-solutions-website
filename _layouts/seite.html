@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 {% include kopfdaten.html %}
-  <title>{{ page.title }} – Melle Solutions</title>
+  <title>{{ page.title }}{% if page.title.size < 45 %} – Melle Solutions{% endif %}</title>
   {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
 {% unless page.noindex %}{% include teilen.html %}{% endunless %}
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}

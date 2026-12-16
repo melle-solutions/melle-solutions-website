@@ -28,6 +28,10 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
 .evh-tag.folgt{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
 .evh-tag.bald{background:var(--teal);color:#fff}
 .evh-karte--kommend{border-left:4px solid var(--lime)}
+.evh-aktion{margin-top:auto;padding-top:.9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.evh-kalender{display:inline-flex;align-items:center;gap:.4rem;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.55rem 1rem;min-height:44px;transition:background .15s ease}
+.evh-kalender:hover,.evh-kalender:focus-visible{background:var(--accent)}
+.evh-hinweis{color:var(--muted);font-weight:600;font-size:.9rem}
 .evh-cta{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:clamp(1.6rem,3.5vw,2rem);text-align:center;margin:var(--ev-space) 0 0}
 .evh-cta p{max-width:52ch;margin:0 auto 1.1rem;text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){.evh-karte{transition:none}a.evh-karte:hover{transform:none}}
@@ -49,7 +53,10 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
     <p class="evh-datum">10. November 2027 · Tridelta Campus Hermsdorf</p>
     <h3>5. KI-Workshop mit dem BVMW</h3>
     <p>Der nächste KI-Tag der Reihe nach BVMW DIGITAL-KI 2026: von 9 bis 16 Uhr, mit Praxis, Werkstätten und Zeit zum Netzwerken. Jetzt schon vormerken.</p>
-    <span class="evh-mehr">Anmeldung folgt</span>
+    <div class="evh-aktion">
+      <a class="evh-kalender" href="/event/kalender/ki-workshop-bvmw-2027.ics" download="ki-workshop-bvmw-2027.ics">📅 In den Kalender eintragen</a>
+      <span class="evh-hinweis">Anmeldung folgt</span>
+    </div>
   </div>
   <div class="evh-karte evh-karte--kommend">
     <span class="evh-tag bald">In Vorbereitung</span>
@@ -96,6 +103,12 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
     <p>Das KI-Barcamp eine Nummer größer: 70 Teilnehmende und 21 Sessions im Garten der Baumwollspinnerei – gemeinsam organisiert mit Kollegen.</p>
     <span class="evh-mehr">Zum Rückblick →</span>
   </a>
+  <div class="evh-karte">
+    <span class="evh-tag folgt">Online</span>
+    <p class="evh-datum">27. März 2026 · online</p>
+    <h3>KI-Unternehmerfrühstück online</h3>
+    <p>Das KI-Unternehmerfrühstück der Familienunternehmer einmal digital: 90 Minuten zum Start in den Tag, mit Fragen aus der Praxis der Teilnehmenden.</p>
+  </div>
   <a class="evh-karte" href="/ki-barcamp-jena-2025/">
     <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">14.–15. November 2025 · Jena</p>

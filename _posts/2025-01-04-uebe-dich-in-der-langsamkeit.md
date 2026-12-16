@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Es gibt einen Neuen in der Firma: die Künstliche Intelligenz. Warum gerade jetzt Langsamkeit eine Stärke ist – ein Essay von Mario Melle."
 title: "Übe dich in der Langsamkeit"
 date: 2025-01-04 15:02:38
 permalink: "/uebe-dich-in-der-langsamkeit/"

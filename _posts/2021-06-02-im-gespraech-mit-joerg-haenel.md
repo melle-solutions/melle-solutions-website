@@ -1,5 +1,6 @@
 ---
 layout: post
+description: "Mario Melle im Gespräch mit Jörg Hänel, Gründer und Geschäftsführer der PAKETIN GmbH aus Jena: über Paketkästen, Software und Unternehmertum."
 title: "Im Gespräch mit Jörg Hänel"
 date: 2021-06-02 17:16:44
 permalink: "/im-gespraech-mit-joerg-haenel/"

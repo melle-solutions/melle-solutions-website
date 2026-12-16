@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Melle Solutions//Veranstaltungen//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ki-workshop-bvmw-20271110@melle.com.de
+DTSTAMP:20261216T120000Z
+DTSTART:20271110T080000Z
+DTEND:20271110T150000Z
+SUMMARY:5. KI-Workshop mit dem BVMW
+LOCATION:Tridelta Campus Hermsdorf\, Hermsdorf
+DESCRIPTION:KI-Tag mit Praxis\, Werkstätten und Zeit zum Netzwerken. Infos und Anmeldung: https://www.melle.com.de/event/
+URL:https://www.melle.com.de/event/
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:5. KI-Workshop mit dem BVMW
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
