@@ -1,5 +1,5 @@
 # Jekyll-Konfiguration für melle.com.de (GitHub Pages baut die Seite daraus).
-# Statische Seiten (index.html, impressum.html …) haben keinen Vorspann und werden unverändert übernommen.
+# Statische Seiten (index.html, impressum.html, datenschutz.html) haben nur einen leeren Vorspann, damit der gemeinsame Footer _includes/fuss-inhalt.html eingesetzt wird.
 # Neue Blogbeiträge: eine Datei _posts/JJJJ-MM-TT-titel.md mit Vorspann (siehe BLOG-ANLEITUNG.md).
 title: Melle Solutions
 description: KI-Begleitung für den Mittelstand – Mario Melle
@@ -18,6 +18,8 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
 exclude:
+  - raw/
+  - results/
   - server/
   - iterationen/
   - archiv/

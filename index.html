@@ -1,3 +1,6 @@
+---
+# Statische Seite: Vorspann nur, damit der gemeinsame Footer (_includes/fuss-inhalt.html) eingesetzt wird.
+---
 <!doctype html>
 <html lang="de">
 <head>
@@ -20,7 +23,7 @@
   <meta name="theme-color" content="#11322c">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=219">
+  <link rel="stylesheet" href="css/style.css?v=236">
   <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="assets/vendor/scrollcraft/scrollcraft-auszug.css?v=182">
   <script defer src="assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
@@ -590,38 +593,7 @@
   </div>
 </section>
 
-<footer>
-  <div class="wrap fuss-raster">
-    <div class="fuss-marke">
-      <img class="mark" src="/assets/logo-melle-white.svg" alt="" width="44" height="44">
-      <p><b>Melle Solutions GmbH</b><br>KI-Beratung aus der Praxis, Jena</p>
-      <p class="fuss-claim">„Im Dialog mit Menschen zu wachsen ist das, was mich antreibt.“</p>
-      <p class="fuss-netzwerk"><a href="/network/">Netzwerk →</a></p>
-    </div>
-    <div>
-      <p class="fuss-titel">Kontakt</p>
-      <ul class="fuss-liste">
-        <li><a href="mailto:mario@melle.com.de">mario@melle.com.de</a></li>
-        <li><a href="tel:+491777885505">+49 177 788 5505</a></li>
-        <li>August-Bebel-Straße 27b, 07743 Jena</li>
-        <li><a href="https://vcard.melle.com.de">Digitale Visitenkarte →</a></li>
-        <li><a href="https://cal.melle.com.de" target="_blank" rel="noopener">Termin im Kalender wählen →</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="fuss-titel">Angebote</p>
-      <ul class="fuss-liste">
-        <li><a href="/ki-beirat/">KI-Beirat</a></li>
-        <li><a href="/bafa/">BAFA-Förderung</a></li>
-        <li><a href="/miete/">Miete deine App</a></li>
-        <li><a href="/posts/">Blog</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="fuss-unten">
-    <div class="wrap"><span>© 2026 Melle Solutions GmbH · HRB 519349</span><nav class="fuss-nav" aria-label="Rechtliches"><a href="/agb/">AGB</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="#" data-einwilligung-oeffnen>Cookie-Einstellungen</a></nav></div>
-  </div>
-</footer>
+{% include fuss-inhalt.html %}
 
 <script src="js/form.js?v=182"></script>
 <script src="js/karussell.js?v=182"></script>

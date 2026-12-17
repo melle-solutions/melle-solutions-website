@@ -7,160 +7,218 @@ klasse: event-hub
 ---
 <link rel="stylesheet" href="/assets/vendor/scrollcraft/scrollcraft-auszug.css?v=182">
 <style>
-.event-hub{--ev-space:clamp(1.9rem,4.5vw,2.6rem)}
+.event-hub{--ev-space:clamp(2.4rem,5.5vw,3.6rem)}
 .event-hub .wrap{max-width:var(--maxw)}
-.evh-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden;margin:0 0 var(--ev-space)}
-.evh-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14;pointer-events:none}
-.evh-hero .kicker,.evh-hero h1{color:#fff}
-.evh-hero .evh-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
-.evh-hero h1{max-width:22ch;text-wrap:balance;margin:.1rem 0 .8rem}
-.evh-hero p{color:#dfe9e4;max-width:none;margin:0;text-wrap:pretty}
-.evh-h2{margin:var(--ev-space) 0 1rem;text-wrap:balance}
-.evh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:1rem}
-.evh-karte{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
-a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
-.evh-karte .evh-datum{color:var(--muted);font-weight:600;font-size:.9rem;margin:0 0 .35rem}
-.evh-karte :is(h3,h4){font-size:1.125rem;line-height:1.18;margin:0 0 .4rem;color:var(--teal);text-wrap:balance}
-.evh-karte p{margin:0;color:var(--ink);text-wrap:pretty;max-width:none}
-.evh-karte .evh-mehr{margin-top:auto;padding-top:.9rem;color:var(--accent);font-weight:700}
-.evh-tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.2rem .6rem;margin:0 0 .6rem}
-.evh-tag.live{background:var(--lime);color:var(--teal)}
-.evh-tag.folgt{background:var(--paper-2);color:var(--muted);border:1px solid var(--line)}
-.evh-tag.bald{background:var(--teal);color:#fff}
-.evh-karte--kommend{border-left:4px solid var(--lime)}
-.evh-aktion{margin-top:auto;padding-top:.9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
-.evh-kalender{display:inline-flex;align-items:center;gap:.4rem;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.55rem 1rem;min-height:44px;transition:background .15s ease}
-.evh-kalender:hover,.evh-kalender:focus-visible{background:var(--accent)}
-.evh-hinweis{color:var(--muted);font-weight:600;font-size:.9rem}
-.evh-cta{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:clamp(1.6rem,3.5vw,2rem);text-align:center;margin:var(--ev-space) 0 0}
-.evh-cta p{max-width:52ch;margin:0 auto 1.1rem;text-wrap:pretty}
-.evh-angebot{background:var(--hero);color:#fff;border-radius:18px;padding:clamp(1.5rem,3.5vw,2.2rem);margin:var(--ev-space) 0 0}
-.evh-angebot h2{color:#fff;margin:0 0 .5rem;text-wrap:balance}
-.evh-angebot>p{color:#dfe9e4;max-width:none;margin:0 0 1.2rem;text-wrap:pretty}
-.evh-rollen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:1rem;margin:0 0 1.2rem}
-.evh-rolle{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1.1rem 1.2rem}
-.evh-rolle h3{color:var(--lime);margin:0 0 .35rem;font-size:1.1rem}
-.evh-rolle p{color:#dfe9e4;margin:0;max-width:none;text-wrap:pretty}
-.evh-angebot .evh-weiter{color:var(--lime);font-weight:700;text-decoration:none}
-.evh-angebot .evh-weiter:hover,.evh-angebot .evh-weiter:focus-visible{text-decoration:underline}
-.evh-jahr{margin:1.6rem 0 .8rem;font-size:1.15rem;color:var(--muted);letter-spacing:.04em}
-.evh-h2+.evh-jahr{margin-top:0}
+.evh-hero{display:grid;grid-template-columns:1fr;background:var(--hero);color:#fff;border-radius:20px;overflow:hidden;margin:0 0 var(--ev-space)}
+.evh-hero-text{padding:clamp(1.8rem,4vw,3rem) clamp(1.3rem,3.5vw,2.6rem);align-self:center}
+.evh-hero h1{color:#fff;max-width:none;text-wrap:balance;margin:0 0 .9rem}
+.evh-hero p{color:#dfe9e4;max-width:38ch;margin:0 0 1.3rem;text-wrap:pretty;font-size:1.08rem}
+.evh-sprung{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0;padding:0;list-style:none}
+.evh-sprung a{display:inline-flex;align-items:center;min-height:44px;color:var(--lime);font-weight:700;text-decoration:none}
+.evh-sprung a:hover,.evh-sprung a:focus-visible{text-decoration:underline}
+.evh-hero img{display:block;width:100%;height:100%;min-height:240px;max-height:420px;object-fit:cover}
+@media(min-width:900px){.evh-hero{grid-template-columns:1fr 1fr}.evh-hero img{max-height:none}}
+.evh-h2{margin:var(--ev-space) 0 1rem;text-wrap:balance;scroll-margin-top:90px}
+.evh-hero+.evh-h2{margin-top:0}
+.evh-jahr{display:flex;align-items:center;gap:.8rem;margin:2.2rem 0 .7rem;font-size:1.1rem;font-weight:800;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums}
+.evh-jahr::after{content:"";flex:1;height:1px;background:var(--line)}
+.evh-h2+.evh-jahr{margin-top:1.2rem}
+.evh-jahr+.evh-zeit{border-top:0}
 .evh-zeit{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.evh-zeit li{display:grid;grid-template-columns:10.5rem 1fr 11rem;gap:.3rem 1.4rem;align-items:baseline;padding:1rem 0;border-bottom:1px solid var(--line);max-width:none}
-.evh-z-datum{color:var(--muted);font-weight:600;font-size:.92rem}
-.evh-z-text h4{display:inline;margin:0;font-size:1.05rem;color:var(--teal)}
-.evh-z-ort{color:var(--muted);font-size:.92rem;margin-left:.5rem}
-.evh-z-ort::before{content:"· ";}
-.evh-z-text p{margin:.25rem 0 0;max-width:none;text-wrap:pretty}
-.evh-z-link{color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap;justify-self:end}
-.evh-z-link:hover,.evh-z-link:focus-visible{text-decoration:underline}
-@media(max-width:700px){.evh-zeit li{grid-template-columns:1fr}.evh-z-link{justify-self:start}.evh-z-ort{display:block;margin:.1rem 0 0}.evh-z-ort::before{content:none}}
-@media(prefers-reduced-motion:reduce){.evh-karte{transition:none}a.evh-karte:hover{transform:none}}
+.evh-zeile{position:relative;display:grid;grid-template-columns:88px 1fr;gap:.6rem 1rem;align-items:start;padding:1rem .5rem;border-bottom:1px solid var(--line);max-width:none;transition:background-color .15s ease}
+.evh-zeile--link:hover,.evh-zeile--link:focus-within{background:var(--paper-2)}
+.evh-z-bild{display:block;width:88px;height:66px;border-radius:10px;object-fit:cover}
+.evh-z-format{display:flex;align-items:center;justify-content:center;background:var(--paper-2);color:var(--teal);border:1px solid var(--line);font-weight:800;font-size:.78rem;letter-spacing:.02em;text-align:center;padding:.4rem}
+.evh-zeile--kommt .evh-z-format{background:var(--teal);color:var(--lime);border:0}
+.evh-z-text{min-width:0}
+.event-hub :is(.evh-z-datum,.evh-hinweis,.evh-nachweis,.evh-jahr){color:color-mix(in srgb,var(--muted) 75%,var(--teal))}
+.event-hub p.evh-nachweis{max-width:none}
+.evh-z-datum{margin:0 0 .15rem;color:var(--muted);font-weight:600;font-size:.9rem;font-variant-numeric:tabular-nums;max-width:none}
+.evh-zeile :is(h3,h4){margin:0;font-size:1.12rem;line-height:1.25;color:var(--teal);text-wrap:balance}
+.evh-z-text>p:last-child{margin:.2rem 0 0;max-width:none;text-wrap:pretty}
+.evh-z-ziel{color:inherit;text-decoration:none}
+.evh-z-ziel::after{content:"";position:absolute;inset:0}
+.evh-z-ziel:focus-visible{outline:none}
+.evh-zeile--link:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+.evh-z-mehr{display:none;color:var(--accent);font-weight:700;white-space:nowrap}
+.evh-kommt{display:inline-block;background:var(--lime);color:var(--teal);font-weight:800;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.1rem .55rem;margin-right:.55rem;vertical-align:1px}
+.evh-z-aktion{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;grid-column:2}
+.evh-kalender{display:inline-flex;align-items:center;gap:.45rem;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.55rem 1rem;min-height:44px;transition:background-color .15s ease}
+.evh-kalender:hover,.evh-kalender:focus-visible{background:var(--accent)}
+.evh-ico{flex:none}
+.evh-hinweis{color:var(--muted);font-weight:600;font-size:.9rem}
+.evh-nachweis{margin:.9rem 0 0;color:var(--muted);font-size:.85rem;max-width:none}
+@media(min-width:760px){
+  .evh-zeile{grid-template-columns:168px 1fr auto;gap:1rem 1.4rem;align-items:center;padding:1rem .75rem}
+  .evh-z-format{font-size:.95rem}
+  .evh-z-bild{width:168px;height:126px}
+  .evh-z-mehr{display:block}
+  .evh-z-aktion{grid-column:auto;justify-content:flex-end}
+}
+.evh-schluss{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(2rem,5vw,3.2rem) clamp(1.3rem,4vw,3rem);margin:var(--ev-space) 0 0;text-align:center}
+.evh-schluss h2{color:#fff;margin:0 0 .5rem;text-wrap:balance}
+.evh-schluss>p{color:#dfe9e4;margin:0 auto 1.8rem;max-width:60ch;text-wrap:balance}
+.evh-rollen{display:grid;grid-template-columns:1fr;gap:1.2rem;margin:0 auto 2rem;max-width:820px;text-align:left}
+@media(min-width:700px){.evh-rollen{grid-template-columns:1fr 1fr;gap:0}.evh-rolle+.evh-rolle{border-left:1px solid rgba(255,255,255,.22)}}
+.evh-rolle{padding:0 clamp(0rem,3vw,2rem)}
+.evh-rolle h3{color:var(--lime);margin:0 0 .35rem;font-size:1.15rem}
+.evh-rolle p{color:#dfe9e4;margin:0;max-width:none;text-wrap:pretty}
+.evh-schluss .evh-klein{display:block;margin:.8rem 0 0;color:#dfe9e4;font-size:.9rem}
+@media(max-width:699px){.evh-schluss{text-align:left}.evh-schluss>p{text-wrap:pretty;max-width:none}.evh-rolle{padding:0}.evh-rollen{margin-bottom:1.6rem}}
+@media(prefers-reduced-motion:reduce){.evh-zeile,.evh-kalender{transition:none}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 <script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
 <script defer src="/js/scroll.js?v=182"></script>
 
 <div class="evh-hero">
-  <span class="evh-kicker">Veranstaltungen</span>
-  <h1>KI zum Anfassen – aus der Praxis, für die Praxis</h1>
-  <p>Barcamps, Workshops, KI-Frühstücke und Gastvorlesungen in der Region: Formate, in denen KI nicht erklärt, sondern live gezeigt wird – neutral, praktisch und mit einem klaren nächsten Schritt. Hier finden Sie Rückblicke und kommende Termine.</p>
+  <div class="evh-hero-text">
+    <h1>KI zum Anfassen&nbsp;–<br> aus der Praxis, für&nbsp;die&nbsp;Praxis</h1>
+    <p>Barcamps, KI-Frühstücke, Workshops und Gastvorlesungen: KI wird nicht erklärt, sondern live gezeigt.</p>
+    <ul class="evh-sprung">
+      <li><a href="#termine">Kommende Termine ↓</a></li>
+      <li><a href="#rueckblick">Rückblick ↓</a></li>
+    </ul>
+  </div>
+  <img src="/event/ki-barcamp-machn-2026/fotos/foto-garten.webp" width="1200" height="900" alt="Viele Teilnehmende auf Sitzpaletten im grünen Innenhof der Baumwollspinnerei" fetchpriority="high" decoding="async">
 </div>
 
-<h2 class="evh-h2">Kommende Termine</h2>
-<div class="evh-grid" data-sc-in data-sc-stagger="90">
-  <div class="evh-karte evh-karte--kommend">
-    <span class="evh-tag bald">Termin steht</span>
-    <p class="evh-datum">10. November 2027 · Tridelta Campus Hermsdorf</p>
-    <h3>5. KI-Workshop mit dem BVMW</h3>
-    <p>Der nächste KI-Tag der Reihe nach BVMW DIGITAL-KI 2026: von 9 bis 16 Uhr, mit Praxis, Werkstätten und Zeit zum Netzwerken. Jetzt schon vormerken.</p>
-    <div class="evh-aktion">
-      <a class="evh-kalender" href="/event/kalender/ki-workshop-bvmw-2027.ics" download="ki-workshop-bvmw-2027.ics">📅 In den Kalender eintragen</a>
-      <span class="evh-hinweis">Anmeldung folgt</span>
+<h2 class="evh-h2" id="termine">Kommende Termine</h2>
+<ol class="evh-zeit">
+  <li class="evh-zeile evh-zeile--kommt" data-kommend>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">KI-Tag</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><span class="evh-kommt">kommt</span><time datetime="2027-11-10">10. November 2027</time> · Tridelta Campus Hermsdorf</p>
+      <h3>5. KI-Workshop mit dem BVMW</h3>
+      <p>Der nächste KI-Tag der Reihe, 9 bis 16 Uhr: Praxis, Werkstätten, Netzwerken.</p>
     </div>
-  </div>
-  <div class="evh-karte evh-karte--kommend">
-    <span class="evh-tag bald">In Vorbereitung</span>
-    <h3>KI-Sprechstunde</h3>
-    <p>Ein neues, wiederkehrendes Format: Ein Gast bringt seinen Fall mit, der Saal stimmt ab, und die Lösung entsteht live. Termine folgen.</p>
-    <span class="evh-mehr">Bald mehr</span>
-  </div>
-</div>
+    <div class="evh-z-aktion"><a class="evh-kalender" href="/event/kalender/ki-workshop-bvmw-2027.ics" download="ki-workshop-bvmw-2027.ics"><svg class="evh-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 9.5h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>In den Kalender</a><span class="evh-hinweis">Anmeldung folgt</span></div>
+  </li>
+  <li class="evh-zeile evh-zeile--kommt" data-kommend>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Sprechstunde</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><span class="evh-kommt">kommt</span>Termine folgen · neues Format</p>
+      <h3>KI-Sprechstunde</h3>
+      <p>Ein Gast bringt seinen Fall mit, der Saal stimmt ab, die Lösung entsteht live.</p>
+    </div>
+    
+  </li>
+</ol>
 
-<section class="evh-angebot" aria-labelledby="evh-angebot-titel">
-  <h2 id="evh-angebot-titel">Auch in Ihrer Region</h2>
-  <p>Für Unternehmen und für alle, die Menschen rund um KI zusammenbringen: Verbände und Kammern, Wirtschaftsförderungen und Landesinitiativen, Hochschulen, Netzwerke und Vereine. Sie möchten KI für Ihre Mitglieder, Ihre Studierenden oder Ihr Team greifbar machen? Ich komme dazu – in der Rolle, die Sie brauchen.</p>
-  <div class="evh-rollen">
-    <div class="evh-rolle">
-      <h3>Als Impulsgeber</h3>
-      <p>Ein Vortrag oder eine Live-Demo für Ihr Frühstück, Ihren Mitgliederabend, Ihre Konferenz oder Ihre Vorlesung: KI an Beispielen aus der Praxis, verständlich und ohne Verkaufsshow.</p>
-    </div>
-    <div class="evh-rolle">
-      <h3>Als Organisator</h3>
-      <p>Ich plane die Veranstaltung mit Ihnen von der Idee bis zum Tag: Format, Programm, Sprecher und Ablauf – vom KI-Frühstück bis zum ganzen KI-Tag, gern auch gemeinsam mit mehreren Partnern.</p>
-    </div>
-  </div>
-  <a class="evh-weiter" href="#anfrage">Veranstaltung anfragen ↓</a>
-</section>
-
-<h2 class="evh-h2">Rückblick</h2>
+<h2 class="evh-h2" id="rueckblick">Rückblick</h2>
 
 <h3 class="evh-jahr">2026</h3>
-<ol class="evh-zeit" data-sc-in>
-  <li>
-    <span class="evh-z-datum">14. Dezember</span>
-    <div class="evh-z-text"><h4>Geschäftsmodelle in Zeiten von KI</h4><span class="evh-z-ort">Universität Jena</span><p>Gastvorlesung im Fach Entrepreneurship bei Prof. Dr. Matthias Menter über Geschäftsmodellinnovation mit KI.</p></div>
+<ol class="evh-zeit" data-sc-in data-sc-stagger="60">
+  <li class="evh-zeile">
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Vorlesung</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-12-14">14. Dezember 2026</time> · Universität Jena</p>
+      <h4>Geschäftsmodelle in Zeiten von KI</h4>
+      <p>Gastvorlesung Entrepreneurship bei Prof. Dr. Matthias Menter.</p>
+    </div>
+    
   </li>
-  <li>
-    <span class="evh-z-datum">18. November</span>
-    <div class="evh-z-text"><h4>BVMW DIGITAL-KI 2026</h4><span class="evh-z-ort">CJD Gera</span><p>Ein ganzer KI-Tag mit dem BVMW: zwei Tracks, Live-Demos, Werkstätten und ein Mini-Barcamp.</p></div>
-    <a class="evh-z-link" href="/event/bvmw-digital-ki-2026/" aria-label="BVMW DIGITAL-KI 2026: Zum Rückblick">Zum Rückblick →</a>
+  <li class="evh-zeile evh-zeile--link">
+    <img class="evh-z-bild" src="/event/vorschau/bvmw-2026.webp" width="480" height="360" alt="Teilnehmende stimmen mit erhobener Hand über die Barcamp-Themen ab" loading="lazy" decoding="async">
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-11-18">18. November 2026</time> · CJD Gera</p>
+      <h4><a class="evh-z-ziel" href="/event/bvmw-digital-ki-2026/">BVMW DIGITAL-KI 2026</a></h4>
+      <p>Ein ganzer KI-Tag: zwei Tracks, Live-Demos, Werkstätten, Mini-Barcamp.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
-  <li>
-    <span class="evh-z-datum">25.–26. September</span>
-    <div class="evh-z-text"><h4>KI-Barcamp Jena 2026</h4><span class="evh-z-ort">UniverSaale, Jena</span><p>Die zweite Ausgabe im Jenaer Paradies, veranstaltet vom JENA DIGITAL e. V.: Keynotes, bis zu 40 Sessions und ein Business Hub.</p></div>
-    <a class="evh-z-link" href="/event/ki-barcamp-jena-2026/" aria-label="KI-Barcamp Jena 2026: Zum Rückblick">Zum Rückblick →</a>
+  <li class="evh-zeile evh-zeile--link">
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Barcamp</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-09-25">25.–26. September 2026</time> · UniverSaale, Jena</p>
+      <h4><a class="evh-z-ziel" href="/event/ki-barcamp-jena-2026/">KI-Barcamp Jena 2026</a></h4>
+      <p>Zweite Ausgabe mit JENA DIGITAL e. V.: Keynotes, bis zu 40 Sessions, Business Hub.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
-  <li>
-    <span class="evh-z-datum">19. August</span>
-    <div class="evh-z-text"><h4>KI zum Frühstück, Gera</h4><span class="evh-z-ort">Getzner Textil Weberei, Gera</span><p>Ausgebucht: Rundgang durch die Weberei, Frühstück und zwei Impulse – KI im eigenen Betrieb und KI ohne Risiko.</p></div>
-    <a class="evh-z-link" href="/event/ki-fruehstueck-gera-2026/" aria-label="KI zum Frühstück, Gera: Zum Rückblick">Zum Rückblick →</a>
+  <li class="evh-zeile evh-zeile--link">
+    <img class="evh-z-bild" src="/event/vorschau/gera-2026.webp" width="480" height="360" alt="Mario Melle zeigt auf der Leinwand ein KI-erzeugtes Bild" loading="lazy" decoding="async">
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-08-19">19. August 2026</time> · Getzner Textil Weberei</p>
+      <h4><a class="evh-z-ziel" href="/event/ki-fruehstueck-gera-2026/">KI zum Frühstück, Gera</a></h4>
+      <p>Ausgebucht: Rundgang, Frühstück und zwei Impulse.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
-  <li>
-    <span class="evh-z-datum">23. Juni</span>
-    <div class="evh-z-text"><h4>KI-Unternehmerfrühstück bei KOMOS</h4><span class="evh-z-ort">KOMOS, Bürgel</span><p>Familienunternehmer Ostthüringen: erst KI im Einsatz bei KOMOS, dann der Überblick zum strategischen Einsatz von KI.</p></div>
-    <a class="evh-z-link" href="/event/ki-unternehmerfruehstueck-komos-2026/" aria-label="KI-Unternehmerfrühstück bei KOMOS: Zum Rückblick">Zum Rückblick →</a>
+  <li class="evh-zeile evh-zeile--link">
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Frühstück</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-06-23">23. Juni 2026</time> · KOMOS, Bürgel</p>
+      <h4><a class="evh-z-ziel" href="/event/ki-unternehmerfruehstueck-komos-2026/">KI-Unternehmerfrühstück bei KOMOS</a></h4>
+      <p>Erst KI im Einsatz bei KOMOS, dann der strategische Überblick.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
-  <li>
-    <span class="evh-z-datum">4. Juni</span>
-    <div class="evh-z-text"><h4>KI-Barcamp auf dem MACHN</h4><span class="evh-z-ort">MACHN Festival, Leipzig</span><p>70 Teilnehmende und 21 Sessions im Garten der Baumwollspinnerei – gemeinsam organisiert mit Kollegen.</p></div>
-    <a class="evh-z-link" href="/event/ki-barcamp-machn-2026/" aria-label="KI-Barcamp auf dem MACHN: Zum Rückblick">Zum Rückblick →</a>
+  <li class="evh-zeile evh-zeile--link">
+    <img class="evh-z-bild" src="/event/vorschau/machn-2026.webp" width="480" height="360" alt="Lachende Teilnehmende im Publikum des Barcamps" loading="lazy" decoding="async">
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-06-04">4. Juni 2026</time> · MACHN Festival, Leipzig</p>
+      <h4><a class="evh-z-ziel" href="/event/ki-barcamp-machn-2026/">KI-Barcamp auf dem MACHN</a></h4>
+      <p>70 Teilnehmende, 21 Sessions im Garten der Baumwollspinnerei.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
-  <li>
-    <span class="evh-z-datum">27. März</span>
-    <div class="evh-z-text"><h4>KI-Unternehmerfrühstück online</h4><span class="evh-z-ort">online</span><p>Die Fortsetzung des Frühstücks bei addON: zum Mitmachen, KI direkt am eigenen Rechner ausprobieren.</p></div>
+  <li class="evh-zeile">
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Online</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-03-27">27. März 2026</time> · online</p>
+      <h4>KI-Unternehmerfrühstück online</h4>
+      <p>Fortsetzung des addON-Frühstücks: KI am eigenen Rechner ausprobieren.</p>
+    </div>
+    
   </li>
-  <li>
-    <span class="evh-z-datum">10. März</span>
-    <div class="evh-z-text"><h4>KI-Unternehmerfrühstück bei addON</h4><span class="evh-z-ort">addON solution, Jena</span><p>Familienunternehmer aus Ostthüringen zu Gast: Impulse zum Einsatz von KI, viel Austausch und als nächster Schritt ein gemeinsamer Workshop.</p></div>
+  <li class="evh-zeile">
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Frühstück</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2026-03-10">10. März 2026</time> · addON solution, Jena</p>
+      <h4>KI-Unternehmerfrühstück bei addON</h4>
+      <p>Impulse, Austausch und als nächster Schritt ein gemeinsamer Workshop.</p>
+    </div>
+    
   </li>
 </ol>
 
 <h3 class="evh-jahr">2025</h3>
-<ol class="evh-zeit" data-sc-in>
-  <li>
-    <span class="evh-z-datum">14.–15. November</span>
-    <div class="evh-z-text"><h4>KI-Barcamp Jena 2025</h4><span class="evh-z-ort">Jena</span><p>Das KI-Barcamp in Jena – entstanden gemeinsam mit der Community Jena Digital.</p></div>
-    <a class="evh-z-link" href="/ki-barcamp-jena-2025/" aria-label="KI-Barcamp Jena 2025: Zum Beitrag">Zum Beitrag →</a>
+<ol class="evh-zeit" data-sc-in data-sc-stagger="60">
+  <li class="evh-zeile evh-zeile--link">
+    <span class="evh-z-bild evh-z-format" aria-hidden="true">Barcamp</span>
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2025-11-14">14.–15. November 2025</time> · Jena</p>
+      <h4><a class="evh-z-ziel" href="/ki-barcamp-jena-2025/">KI-Barcamp Jena 2025</a></h4>
+      <p>Entstanden gemeinsam mit der Community Jena Digital.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
-  <li>
-    <span class="evh-z-datum">14. August</span>
-    <div class="evh-z-text"><h4>KI-Unternehmerfrühstück der Familienunternehmer</h4><span class="evh-z-ort">constancy, Jena</span><p>Zwei Stunden KI-Automatisierung in der Praxis: Grundlagen, Beispiele aus Unternehmen und Austausch beim Frühstück.</p></div>
-    <a class="evh-z-link" href="/event/ki-fruehstueck-familienunternehmer-2025/" aria-label="KI-Unternehmerfrühstück der Familienunternehmer: Zum Rückblick">Zum Rückblick →</a>
+  <li class="evh-zeile evh-zeile--link">
+    <img class="evh-z-bild" src="/event/vorschau/familienunternehmer-2025.webp" width="480" height="360" alt="Unternehmer im Showroom der constancy GmbH vor einem Bildschirm" loading="lazy" decoding="async">
+    <div class="evh-z-text">
+      <p class="evh-z-datum"><time datetime="2025-08-14">14. August 2025</time> · constancy, Jena</p>
+      <h4><a class="evh-z-ziel" href="/event/ki-fruehstueck-familienunternehmer-2025/">KI-Unternehmerfrühstück der Familienunternehmer</a></h4>
+      <p>Zwei Stunden KI-Automatisierung in der Praxis.</p>
+    </div>
+    <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
 </ol>
+<p class="evh-nachweis">Fotos: Ralph Walter (BVMW DIGITAL-KI) · ThEx Wirtschaft 4.0 / Digitalagentur Thüringen (Gera) · Anne Schwerin / MACHN Festival (MACHN) · Mario Melle (Familienunternehmer 2025)</p>
 
-<div class="evh-cta" id="anfrage">
-  <p><b>Sie planen eine Veranstaltung mit KI-Bezug?</b> Ob Impuls, Workshop oder ein ganzer KI-Tag, ob ich mitwirke oder organisiere – in 15 Minuten klären wir, was zu Ihnen passt.</p>
+<section class="evh-schluss" id="anfrage" aria-labelledby="evh-schluss-titel">
+  <h2 id="evh-schluss-titel">Ihre Veranstaltung mit KI</h2>
+  <p>Für Verbände, Kammern, Wirtschaftsförderungen, Landesinitiativen, Hochschulen, Netzwerke und Unternehmen – in Ihrer Region.</p>
+  <div class="evh-rollen">
+    <div class="evh-rolle">
+      <h3>Als Impulsgeber</h3>
+      <p>Vortrag oder Live-Demo: KI an Beispielen aus der Praxis, ohne Verkaufsshow.</p>
+    </div>
+    <div class="evh-rolle">
+      <h3>Als Organisator</h3>
+      <p>Von der Idee bis zum Tag: Format, Programm, Sprecher, Ablauf – gern mit mehreren Partnern.</p>
+    </div>
+  </div>
   <a class="btn-cta" href="https://cal.melle.com.de" target="_blank" rel="noopener"><span class="chk">✓</span> 15-Min-Gespräch buchen</a>
-</div>
+  <span class="evh-klein">In 15 Minuten klären wir, was zu Ihnen passt.</span>
+</section>

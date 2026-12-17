@@ -631,7 +631,8 @@ section.band::before{content:""; position:absolute; left:0; right:0; top:0; heig
 
 /* 97 · Fuß: drei Spalten (Marke, Kontakt, Angebote) und eine Rechtsleiste */
 footer{background:#0f2a26; color:#c7d6d2; font-size:14.5px; border-top:4px solid var(--lime)}
-footer .wrap.fuss-raster{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:32px 48px; align-items:start; padding-block:52px 40px}
+footer .wrap.fuss-raster{display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr; gap:32px 40px; align-items:start; padding-block:52px 40px}
+@media(max-width:1000px){ footer .wrap.fuss-raster{grid-template-columns:1fr 1fr 1fr} footer .fuss-marke{grid-column:1 / -1} }
 @media(max-width:760px){ footer .wrap.fuss-raster{grid-template-columns:1fr; gap:28px} }
 .fuss-marke .mark{width:44px; height:44px; margin-bottom:14px}
 .fuss-marke p{margin:0 0 10px; line-height:1.55}
