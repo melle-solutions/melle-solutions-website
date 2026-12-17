@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Melle Solutions//KI-Sprechstunde//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KI-Sprechstunde (Melle Solutions)
+X-WR-CALDESC:Alle Termine der Reihe KI-Sprechstunde – Bring Your Own Use Case. Infos: https://www.melle.com.de/event/ki-sprechstunde/
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+END:VCALENDAR

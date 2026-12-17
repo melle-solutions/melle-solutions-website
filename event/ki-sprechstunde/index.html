@@ -1,7 +1,8 @@
 ---
 layout: seite
 title: "KI-Sprechstunde: Ihr Fall, live gebaut"
-description: "KI-Sprechstunde in Jena, Pilot im Januar 2027: Sie bringen eine Aufgabe aus Ihrem Arbeitsalltag mit, der Saal wählt einen Fall, die KI-Lösung entsteht live."
+description: "Veranstaltungsreihe KI-Sprechstunde aus Jena: Sie bringen eine Aufgabe aus Ihrem Alltag mit, der Saal wählt, die KI-Lösung entsteht live. Pilot Januar 2027."
+image: /event/ki-sprechstunde/bild/titel.jpg
 breit: true
 klasse: event-seite
 ---
@@ -83,6 +84,38 @@ klasse: event-seite
 @media(max-width:700px){.ev-tracks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.ev-regeln li,.ev-weiter a{transition:none}.ev-regeln li:hover{transform:none}}
 .ev-quelle{margin:.8rem 0 0;color:var(--muted);font-size:.85rem}
+/* Serie: Titelbild, Ausgaben, Kalender-Abo, Fall-Formular */
+.event-seite form.ev-formular{background:none;padding:0;border-radius:0}
+.ev-hero--serie{display:grid;gap:1.6rem;align-items:center}
+@media(min-width:1000px){.ev-hero--serie{grid-template-columns:1fr 1.05fr}}
+.ev-hero--serie>*{position:relative;z-index:1}
+.ev-titelbild{margin:0}
+.ev-titelbild img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.ev-ausgaben{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.ev-ausgabe{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.05rem 1.2rem}
+.ev-ausgabe--naechste{border:2px solid var(--teal)}
+.ev-nr{width:3.4rem;height:3.4rem;border-radius:14px;display:grid;place-items:center;background:var(--paper-2);color:var(--teal);font-weight:900;font-size:1.25rem}
+.ev-ausgabe--naechste .ev-nr{background:var(--teal);color:var(--lime)}
+.ev-ausgabe h3{margin:0;color:var(--teal);font-size:1.1rem}
+.ev-ausgabe p{margin:.2rem 0 0;color:var(--ink);max-width:none}
+.ev-status{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--lime);color:var(--teal);border-radius:999px;padding:.15rem .6rem;margin:0 0 .3rem}
+.ev-status--leise{background:var(--paper-2)}
+.ev-abo{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:1.1rem 0 0}
+.ev-abo a.ev-abo-knopf{display:inline-flex;align-items:center;gap:.5rem;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.6rem 1.1rem;text-decoration:none;color:var(--teal);font-weight:700;transition:border-color .18s ease}
+.ev-abo a.ev-abo-knopf:hover{border-color:var(--teal)}
+.ev-abo small{color:var(--muted);font-size:.9rem}
+.ev-formular{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1rem;text-align:left;max-width:760px;margin:1.4rem auto 0}
+.ev-formular label{display:flex;flex-direction:column;gap:.35rem;font-weight:700;color:#fff;font-size:.95rem}
+.ev-formular label span{font-weight:600;color:#dfe9e4;font-size:.85rem}
+.ev-formular .breit{grid-column:1/-1}
+.ev-formular input,.ev-formular textarea{font:inherit;font-weight:500;color:var(--ink);background:#fff;border:2px solid transparent;border-radius:12px;padding:.7rem .85rem;width:100%}
+.ev-formular textarea{min-height:8.5rem;resize:vertical}
+.ev-formular input:focus,.ev-formular textarea:focus{outline:none;border-color:var(--lime)}
+.ev-formular .ev-senden{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:.7rem;margin-top:.3rem}
+.ev-formular button.btn-cta{border:0;cursor:pointer;font:inherit;font-weight:800}
+.ev-cta .ev-hinweis-form{font-size:.88rem;color:#dfe9e4;max-width:60ch;margin:0 auto;text-align:center}
+@media(max-width:700px){.ev-formular{grid-template-columns:1fr}.ev-ausgabe{grid-template-columns:1fr}.ev-cta{text-align:left}}
+@media(prefers-reduced-motion:reduce){.ev-abo a.ev-abo-knopf{transition:none}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 <script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
@@ -90,16 +123,49 @@ klasse: event-seite
 
 <a class="ev-zurueck" href="/event/">← Alle Veranstaltungen</a>
 
-<div class="ev-hero">
-  <span class="ev-kicker">Neues Format · Bring Your Own Use Case</span>
+<div class="ev-hero ev-hero--serie">
+ <div>
+  <span class="ev-kicker">Veranstaltungsreihe · Bring Your Own Use Case</span>
   <h1>KI-Sprechstunde</h1>
   <ul class="ev-meta">
-    <li>📅 Pilot im Januar 2027 – Datum und Ort folgen</li>
+    <li>📅 Ausgabe 1: Pilot im Januar 2027 – Datum und Ort folgen</li>
     <li>⏱ 2 Stunden vor Ort, danach Zeit für Austausch</li>
     <li>👥 Kleine Runde, rund 20 bis 40 Gäste</li>
   </ul>
   <p class="ev-lede">Ihr Arbeitsalltag. Unsere Lösung. Live gebaut. Sie kennen Ihren Arbeitsalltag, wir kennen die Werkzeuge. Fragen Sie am Montag Ihr Team, was es diese Woche am meisten Zeit kostet – und bringen Sie es mit. Wir zeigen live, wie KI diese Arbeit abnimmt.</p>
+ </div>
+ <figure class="ev-titelbild">
+  <img src="/event/ki-sprechstunde/bild/titel.webp" width="1200" height="630" alt="KI-Sprechstunde – Bring Your Own Use Case: drei mitgebrachte Fälle, der Saal hat „Angebote vorbereiten“ gewählt, die Lösung wird live gebaut" fetchpriority="high" decoding="async">
+</figure>
 </div>
+
+
+<section class="ev-abschnitt" id="ausgaben">
+  <h2>Termine der Reihe</h2>
+  <ol class="ev-ausgaben" data-sc-in data-sc-stagger="70">
+    <li class="ev-ausgabe ev-ausgabe--naechste">
+      <span class="ev-nr" aria-hidden="true">#1</span>
+      <div>
+        <span class="ev-status">Nächste Ausgabe</span>
+        <h3>Pilot · Januar 2027 · Jena</h3>
+        <p>Datum, Ort und Anmeldung folgen in Kürze. Fälle können Sie schon jetzt einreichen.</p>
+      </div>
+    </li>
+    <li class="ev-ausgabe">
+      <span class="ev-nr" aria-hidden="true">#2</span>
+      <div>
+        <span class="ev-status ev-status--leise">In Planung</span>
+        <h3>Weitere Ausgaben</h3>
+        <p>Nach dem Pilot geht es weiter – mit wechselnden Gastgebern und Orten in der Region. Mit dem Kalender-Abo verpassen Sie keinen Termin.</p>
+      </div>
+    </li>
+  </ol>
+  <div class="ev-abo">
+    <a class="ev-abo-knopf" href="webcal://www.melle.com.de/event/kalender/abo/ki-sprechstunde.ics"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"/></svg>Kalender abonnieren</a>
+    <small>Neue Termine erscheinen automatisch in Ihrem Kalender. Ohne Abo-Funktion: <a href="/event/kalender/abo/ki-sprechstunde.ics">Kalenderadresse</a> kopieren und dort hinzufügen.</small>
+  </div>
+  <p class="ev-quelle">Rückblicke auf die einzelnen Ausgaben erscheinen hier nach jedem Termin.</p>
+</section>
 
 <section class="ev-abschnitt">
   <h2>So läuft die Sprechstunde</h2>
@@ -125,11 +191,32 @@ klasse: event-seite
   </ul>
 </section>
 
-<div class="ev-cta">
-  <h2>Fall schon jetzt vormerken</h2>
-  <p>Beschreiben Sie in zwei, drei Sätzen, was Ihr Team Zeit kostet. Sobald Datum und Ort feststehen, laden wir Sie ein.</p>
-  <a class="btn-cta" href="mailto:mario@melle.com.de?subject=KI-Sprechstunde%3A%20mein%20Fall"><span class="chk">✓</span> Fall per E-Mail vormerken</a>
-</div>
+<section class="ev-cta" id="fall">
+  <h2>Ihren Fall einreichen</h2>
+  <p>Beschreiben Sie in zwei, drei Sätzen, was Ihr Team Zeit kostet. Die Einreichung ist jederzeit offen – wir melden uns zu jedem Fall.</p>
+  <form class="ev-formular" id="fall-formular" action="mailto:mario@melle.com.de?subject=KI-Sprechstunde%3A%20mein%20Fall" method="post" enctype="text/plain">
+    <label>Ihr Name<input name="Name" autocomplete="name" required></label>
+    <label>Unternehmen <span>optional</span><input name="Unternehmen" autocomplete="organization"></label>
+    <label>Bereich <span>z. B. Vertrieb, Buchhaltung, Personal</span><input name="Bereich"></label>
+    <label>Wie oft fällt die Aufgabe an? <span>optional</span><input name="Häufigkeit" placeholder="z. B. täglich, jede Woche"></label>
+    <label class="breit">Ihr Fall <span>Was kostet Zeit, wie läuft es heute, was wäre ein gutes Ergebnis? Bitte ohne vertrauliche Daten.</span><textarea name="Fall" required></textarea></label>
+    <div class="ev-senden">
+      <button class="btn-cta" type="submit"><span class="chk">✓</span> Fall per E-Mail senden</button>
+      <p class="ev-hinweis-form">Der Knopf öffnet Ihr E-Mail-Programm mit dem ausgefüllten Text – Sie senden selbst. Die Website speichert nichts. Bevor ein Fall vorgestellt oder aufgenommen wird, fragen wir Sie gesondert.</p>
+    </div>
+  </form>
+</section>
+
+<script>
+document.getElementById("fall-formular").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=e.target, z=[];
+  ["Name","Unternehmen","Bereich","Häufigkeit"].forEach(function(n){var v=f.elements[n].value.trim(); if(v) z.push(n+": "+v);});
+  var text="Guten Tag,\n\nich möchte einen Fall für die KI-Sprechstunde einreichen.\n\n"+z.join("\n")+"\n\nMein Fall:\n"+f.elements["Fall"].value.trim()+"\n";
+  var bereich=f.elements["Bereich"].value.trim();
+  location.href="mailto:mario@melle.com.de?subject="+encodeURIComponent("KI-Sprechstunde: mein Fall"+(bereich?" ("+bereich+")":""))+"&body="+encodeURIComponent(text);
+});
+</script>
 
 <script type="application/ld+json">
 {
@@ -140,8 +227,10 @@ klasse: event-seite
   "eventStatus":"https://schema.org/EventScheduled",
   "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
   "location":{"@type":"Place","name":"Ort folgt","address":{"@type":"PostalAddress","addressLocality":"Jena","addressCountry":"DE"}},
+  "image":"https://www.melle.com.de/event/ki-sprechstunde/bild/titel.jpg",
   "description":"Gäste bringen eine Aufgabe aus ihrem Arbeitsalltag mit, das Publikum wählt einen Fall, die KI-Lösung entsteht live und gemeinsam.",
   "organizer":{"@type":"Organization","name":"Melle Solutions GmbH","url":"https://www.melle.com.de/"},
+  "superEvent":{"@type":"EventSeries","name":"KI-Sprechstunde – Bring Your Own Use Case","url":"https://www.melle.com.de/event/ki-sprechstunde/"},
   "url":"https://www.melle.com.de/event/ki-sprechstunde/"
 }
 </script>
