@@ -28,8 +28,10 @@ klasse: event-hub
 .evh-zeile{position:relative;display:grid;grid-template-columns:88px 1fr;gap:.6rem 1rem;align-items:start;padding:1rem .5rem;border-bottom:1px solid var(--line);max-width:none;transition:background-color .15s ease}
 .evh-zeile--link:hover,.evh-zeile--link:focus-within{background:var(--paper-2)}
 .evh-z-bild{display:block;width:88px;height:66px;border-radius:10px;object-fit:cover}
-.evh-z-format{display:flex;align-items:center;justify-content:center;background:var(--paper-2);color:var(--teal);border:1px solid var(--line);font-weight:800;font-size:.78rem;letter-spacing:.02em;text-align:center;padding:.4rem}
-.evh-zeile--kommt .evh-z-format{background:var(--teal);color:var(--lime);border:0}
+.evh-z-format{display:flex;flex-direction:column;gap:.3rem;align-items:center;justify-content:center;background-color:var(--paper-2);background-image:radial-gradient(color-mix(in srgb,var(--teal) 13%,transparent) 1px,transparent 1.3px),linear-gradient(135deg,color-mix(in srgb,var(--lime) 22%,var(--paper-2)),var(--paper-2) 70%);background-size:10px 10px,100% 100%;color:var(--teal);border:1px solid var(--line);font-weight:800;font-size:.72rem;letter-spacing:.02em;text-align:center;padding:.4rem}
+.evh-zeile--kommt .evh-z-format{background-color:var(--teal);background-image:radial-gradient(color-mix(in srgb,var(--lime) 22%,transparent) 1px,transparent 1.3px);background-size:10px 10px;color:var(--lime);border:0}
+.evh-z-format svg{width:28px;height:28px}
+@media(min-width:760px){.evh-z-format svg{width:40px;height:40px}}
 .evh-z-text{min-width:0}
 .event-hub :is(.evh-z-datum,.evh-hinweis,.evh-nachweis,.evh-jahr){color:color-mix(in srgb,var(--muted) 75%,var(--teal))}
 .event-hub p.evh-nachweis{max-width:none}
@@ -50,7 +52,7 @@ klasse: event-hub
 .evh-nachweis{margin:.9rem 0 0;color:var(--muted);font-size:.85rem;max-width:none}
 @media(min-width:760px){
   .evh-zeile{grid-template-columns:168px 1fr auto;gap:1rem 1.4rem;align-items:center;padding:1rem .75rem}
-  .evh-z-format{font-size:.95rem}
+  .evh-z-format{font-size:.82rem}
   .evh-z-bild{width:168px;height:126px}
   .evh-z-mehr{display:block}
   .evh-z-aktion{grid-column:auto;justify-content:flex-end}
@@ -86,7 +88,7 @@ klasse: event-hub
 <h2 class="evh-h2" id="termine">Kommende Termine</h2>
 <ol class="evh-zeit">
   <li class="evh-zeile evh-zeile--kommt" data-kommend>
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">KI-Tag</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 12.5v6M9 15.5h6"/></svg><span>KI-Tag</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><span class="evh-kommt">kommt</span><time datetime="2027-11-10">10. November 2027</time> · Tridelta Campus Hermsdorf</p>
       <h3>5. KI-Workshop mit dem BVMW</h3>
@@ -94,14 +96,14 @@ klasse: event-hub
     </div>
     <div class="evh-z-aktion"><a class="evh-kalender" href="/event/kalender/ki-workshop-bvmw-2027.ics" download="ki-workshop-bvmw-2027.ics"><svg class="evh-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 9.5h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>In den Kalender</a><span class="evh-hinweis">Anmeldung folgt</span></div>
   </li>
-  <li class="evh-zeile evh-zeile--kommt" data-kommend>
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Sprechstunde</span>
+  <li class="evh-zeile evh-zeile--kommt evh-zeile--link" data-kommend>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4.5h16v11H10l-4.5 4v-4H4z"/><path d="M8.5 10h.01M12 10h.01M15.5 10h.01" stroke-width="2.6"/></svg><span>Sprechstunde</span></span>
     <div class="evh-z-text">
-      <p class="evh-z-datum"><span class="evh-kommt">kommt</span>Termine folgen · „Bring Your Own Use Case“ · neues Format</p>
-      <h3>KI-Sprechstunde</h3>
+      <p class="evh-z-datum"><span class="evh-kommt">kommt</span>Pilot im Januar 2027 · Datum folgt · „Bring Your Own Use Case“</p>
+      <h3><a class="evh-z-ziel" href="/event/ki-sprechstunde/">KI-Sprechstunde</a></h3>
       <p>Ein Gast bringt seinen Fall mit, der Saal stimmt ab, die Lösung entsteht live.</p>
     </div>
-    
+    <span class="evh-z-mehr" aria-hidden="true">Mehr zum Format →</span>
   </li>
 </ol>
 
@@ -110,7 +112,7 @@ klasse: event-hub
 <h3 class="evh-jahr">2026</h3>
 <ol class="evh-zeit" data-sc-in data-sc-stagger="60">
   <li class="evh-zeile">
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Vorlesung</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 9.5 12 4.5l10 5-10 5z"/><path d="M6.5 11.8v4.4c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8v-4.4"/><path d="M22 9.5v5.5"/></svg><span>Vorlesung</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><time datetime="2026-12-14">14. Dezember 2026</time> · Universität Jena</p>
       <h4>Geschäftsmodelle in Zeiten von KI</h4>
@@ -128,7 +130,7 @@ klasse: event-hub
     <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
   <li class="evh-zeile evh-zeile--link">
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Barcamp</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 20h20"/><path d="M4 20 12 5l8 15"/><path d="M9.5 20 12 14.5l2.5 5.5"/><path d="M12 5 10.5 2.5M12 5l1.5-2.5"/></svg><span>Barcamp</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><time datetime="2026-09-25">25.–26. September 2026</time> · UniverSaale, Jena</p>
       <h4><a class="evh-z-ziel" href="/event/ki-barcamp-jena-2026/">KI-Barcamp Jena 2026</a></h4>
@@ -146,7 +148,7 @@ klasse: event-hub
     <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
   <li class="evh-zeile evh-zeile--link">
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Frühstück</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 9.5h12v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3"/><path d="M3 21.5h14"/></svg><span>Frühstück</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><time datetime="2026-06-23">23. Juni 2026</time> · KOMOS, Bürgel</p>
       <h4><a class="evh-z-ziel" href="/event/ki-unternehmerfruehstueck-komos-2026/">KI-Unternehmerfrühstück bei KOMOS</a></h4>
@@ -164,7 +166,7 @@ klasse: event-hub
     <span class="evh-z-mehr" aria-hidden="true">Zum Rückblick →</span>
   </li>
   <li class="evh-zeile">
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Online</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20"/><path d="m10.5 8.5 3 1.5-3 1.5z"/></svg><span>Online</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><time datetime="2026-03-27">27. März 2026</time> · online</p>
       <h4>KI-Unternehmerfrühstück online</h4>
@@ -173,7 +175,7 @@ klasse: event-hub
     
   </li>
   <li class="evh-zeile">
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Frühstück</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 9.5h12v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3"/><path d="M3 21.5h14"/></svg><span>Frühstück</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><time datetime="2026-03-10">10. März 2026</time> · addON solution, Jena</p>
       <h4>KI-Unternehmerfrühstück bei addON</h4>
@@ -186,7 +188,7 @@ klasse: event-hub
 <h3 class="evh-jahr">2025</h3>
 <ol class="evh-zeit" data-sc-in data-sc-stagger="60">
   <li class="evh-zeile evh-zeile--link">
-    <span class="evh-z-bild evh-z-format" aria-hidden="true">Barcamp</span>
+    <span class="evh-z-bild evh-z-format" aria-hidden="true"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M2 20h20"/><path d="M4 20 12 5l8 15"/><path d="M9.5 20 12 14.5l2.5 5.5"/><path d="M12 5 10.5 2.5M12 5l1.5-2.5"/></svg><span>Barcamp</span></span>
     <div class="evh-z-text">
       <p class="evh-z-datum"><time datetime="2025-11-14">14.–15. November 2025</time> · Jena</p>
       <h4><a class="evh-z-ziel" href="/ki-barcamp-jena-2025/">KI-Barcamp Jena 2025</a></h4>
