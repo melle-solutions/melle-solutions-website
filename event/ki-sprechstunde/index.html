@@ -116,6 +116,10 @@ klasse: event-seite
 .ev-cta .ev-hinweis-form{font-size:.88rem;color:#dfe9e4;max-width:60ch;margin:0 auto;text-align:center}
 @media(max-width:700px){.ev-formular{grid-template-columns:1fr}.ev-ausgabe{grid-template-columns:1fr}.ev-cta{text-align:left}}
 @media(prefers-reduced-motion:reduce){.ev-abo a.ev-abo-knopf{transition:none}}
+/* Sechs Schritte gleichmäßig: 3 + 3, darunter 2 + 2 + 2, mobil einspaltig */
+.ev-regeln{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.ev-regeln{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ev-regeln{grid-template-columns:1fr}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 <script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
