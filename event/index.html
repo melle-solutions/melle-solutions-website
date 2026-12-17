@@ -1,7 +1,7 @@
 ---
 layout: seite
 title: Veranstaltungen
-description: KI zum Anfassen – Barcamps, Workshops, KI-Frühstücke und Gastvorlesungen von Mario Melle für den Mittelstand. Rückblicke und kommende Termine.
+description: "KI zum Anfassen: Barcamps, Workshops, KI-Frühstücke, Gastvorlesungen für den Mittelstand – Termine, Rückblicke und Mario Melle als Impulsgeber oder Organisator."
 breit: true
 klasse: event-hub
 ---
@@ -34,6 +34,15 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
 .evh-hinweis{color:var(--muted);font-weight:600;font-size:.9rem}
 .evh-cta{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:clamp(1.6rem,3.5vw,2rem);text-align:center;margin:var(--ev-space) 0 0}
 .evh-cta p{max-width:52ch;margin:0 auto 1.1rem;text-wrap:pretty}
+.evh-angebot{background:var(--hero);color:#fff;border-radius:18px;padding:clamp(1.5rem,3.5vw,2.2rem);margin:var(--ev-space) 0 0}
+.evh-angebot h2{color:#fff;margin:0 0 .5rem;text-wrap:balance}
+.evh-angebot>p{color:#dfe9e4;max-width:60ch;margin:0 0 1.2rem;text-wrap:pretty}
+.evh-rollen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:1rem;margin:0 0 1.2rem}
+.evh-rolle{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1.1rem 1.2rem}
+.evh-rolle h3{color:var(--lime);margin:0 0 .35rem;font-size:1.1rem}
+.evh-rolle p{color:#dfe9e4;margin:0;max-width:none;text-wrap:pretty}
+.evh-angebot .evh-weiter{color:var(--lime);font-weight:700;text-decoration:none}
+.evh-angebot .evh-weiter:hover,.evh-angebot .evh-weiter:focus-visible{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){.evh-karte{transition:none}a.evh-karte:hover{transform:none}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
@@ -65,6 +74,22 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
     <span class="evh-mehr">Bald mehr</span>
   </div>
 </div>
+
+<section class="evh-angebot" aria-labelledby="evh-angebot-titel">
+  <h2 id="evh-angebot-titel">Auch in Ihrer Region</h2>
+  <p>Sie möchten KI bei Ihren Unternehmern vor Ort greifbar machen – im Verband, in der Kammer, an der Hochschule oder im eigenen Unternehmen? Ich komme dazu, in der Rolle, die Sie brauchen.</p>
+  <div class="evh-rollen">
+    <div class="evh-rolle">
+      <h3>Als Impulsgeber</h3>
+      <p>Ein Vortrag oder eine Live-Demo für Ihr Unternehmerfrühstück, Ihren Verbandsabend oder Ihre Vorlesung: KI an Beispielen aus dem Mittelstand, verständlich und ohne Verkaufsshow.</p>
+    </div>
+    <div class="evh-rolle">
+      <h3>Als Organisator</h3>
+      <p>Ich plane die Veranstaltung mit Ihnen von der Idee bis zum Tag: Format, Programm, Sprecher und Ablauf – vom KI-Frühstück bis zum ganzen KI-Tag.</p>
+    </div>
+  </div>
+  <a class="evh-weiter" href="#anfrage">Veranstaltung anfragen ↓</a>
+</section>
 
 <h2 class="evh-h2">Rückblick</h2>
 <div class="evh-grid" data-sc-in data-sc-stagger="90">
@@ -137,7 +162,7 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
   </a>
 </div>
 
-<div class="evh-cta">
-  <p><b>Sie planen eine Veranstaltung mit KI-Bezug?</b> Ob Impuls, Workshop oder ein ganzer KI-Tag – in 15 Minuten klären wir, was zu Ihnen passt.</p>
+<div class="evh-cta" id="anfrage">
+  <p><b>Sie planen eine Veranstaltung mit KI-Bezug?</b> Ob Impuls, Workshop oder ein ganzer KI-Tag, ob ich mitwirke oder organisiere – in 15 Minuten klären wir, was zu Ihnen passt.</p>
   <a class="btn-cta" href="https://cal.melle.com.de" target="_blank" rel="noopener"><span class="chk">✓</span> 15-Min-Gespräch buchen</a>
 </div>
