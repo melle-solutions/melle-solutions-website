@@ -104,16 +104,18 @@ klasse: event-seite
 .ev-abo a.ev-abo-knopf{display:inline-flex;align-items:center;gap:.5rem;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:.6rem 1.1rem;text-decoration:none;color:var(--teal);font-weight:700;transition:border-color .18s ease}
 .ev-abo a.ev-abo-knopf:hover{border-color:var(--teal)}
 .ev-abo small{color:var(--muted);font-size:.9rem}
-.ev-formular{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1rem;text-align:left;max-width:760px;margin:1.4rem auto 0}
-.ev-formular label{display:flex;flex-direction:column;gap:.35rem;font-weight:700;color:#fff;font-size:.95rem}
-.ev-formular label span{font-weight:600;color:#dfe9e4;font-size:.85rem}
+.ev-formular{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1rem;text-align:left;max-width:760px;margin:1.4rem auto 0}
+.ev-formular label{display:block;font-weight:700;color:#fff;font-size:.95rem;line-height:1.3}
+.ev-formular label small{font-weight:600;color:#dfe9e4;opacity:.75;font-size:.8rem;margin-left:.3rem}
+.ev-formular input,.ev-formular textarea{display:block;margin-top:.45rem}
+.ev-formular ::placeholder{color:var(--muted);opacity:1}
 .ev-formular .breit{grid-column:1/-1}
-.ev-formular input,.ev-formular textarea{font:inherit;font-weight:500;color:var(--ink);background:#fff;border:2px solid transparent;border-radius:12px;padding:.7rem .85rem;width:100%}
-.ev-formular textarea{min-height:8.5rem;resize:vertical}
+.ev-formular input,.ev-formular textarea{font:inherit;font-weight:500;color:var(--ink);background:#fff;border:2px solid transparent;border-radius:12px;padding:.6rem .85rem;width:100%;line-height:1.4}
+.ev-formular textarea{min-height:7.5rem;resize:vertical}
 .ev-formular input:focus,.ev-formular textarea:focus{outline:none;border-color:var(--lime)}
 .ev-formular .ev-senden{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:.7rem;margin-top:.3rem}
 .ev-formular button.btn-cta{border:0;cursor:pointer;font:inherit;font-weight:800}
-.ev-cta .ev-hinweis-form{font-size:.88rem;color:#dfe9e4;max-width:60ch;margin:0 auto;text-align:center}
+.ev-cta .ev-hinweis-form{font-size:.88rem;color:#dfe9e4;max-width:none;margin:0 auto;text-align:center}
 @media(max-width:700px){.ev-formular{grid-template-columns:1fr}.ev-ausgabe{grid-template-columns:1fr}.ev-cta{text-align:left}}
 @media(prefers-reduced-motion:reduce){.ev-abo a.ev-abo-knopf{transition:none}}
 /* Sechs Schritte gleichmäßig: 3 + 3, darunter 2 + 2 + 2, mobil einspaltig */
@@ -189,7 +191,7 @@ klasse: event-seite
   <p class="lede links">Gesucht sind Aufgaben aus dem Alltag, die Zeit kosten und sich ständig wiederholen.</p>
   <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
     <li><b>Was passt</b><br>Angebote vorbereiten, Mails sortieren, Berichte zusammenstellen, Daten von A nach B übertragen.</li>
-    <li><b>Ohne Firmendaten</b><br>Für die Vorstellung reicht eine Beschreibung. Vertrauliches bleibt bei Ihnen.</li>
+    <li><b>Echte Daten, anonymisiert</b><br>Echte Beispiele machen die Lösung besser. Schicken Sie sie bis drei Arbeitstage vor dem Termin – schon anonymisiert, oder wir anonymisieren sie für Sie.</li>
     <li><b>Jeder Fall bekommt eine Antwort</b><br>Auch wenn Ihr Fall an diesem Abend nicht gewählt wird.</li>
     <li><b>Gern zu zweit</b><br>Bringen Sie jemanden mit, der die Aufgabe täglich erledigt.</li>
   </ul>
@@ -200,13 +202,13 @@ klasse: event-seite
   <p>Beschreiben Sie in zwei, drei Sätzen, was Ihr Team Zeit kostet. Die Einreichung ist jederzeit offen – wir melden uns zu jedem Fall.</p>
   <form class="ev-formular" id="fall-formular" action="mailto:mario@melle.com.de?subject=KI-Sprechstunde%3A%20mein%20Fall" method="post" enctype="text/plain">
     <label>Ihr Name<input name="Name" autocomplete="name" required></label>
-    <label>Unternehmen <span>optional</span><input name="Unternehmen" autocomplete="organization"></label>
-    <label>Bereich <span>z. B. Vertrieb, Buchhaltung, Personal</span><input name="Bereich"></label>
-    <label>Wie oft fällt die Aufgabe an? <span>optional</span><input name="Häufigkeit" placeholder="z. B. täglich, jede Woche"></label>
-    <label class="breit">Ihr Fall <span>Was kostet Zeit, wie läuft es heute, was wäre ein gutes Ergebnis? Bitte ohne vertrauliche Daten.</span><textarea name="Fall" required></textarea></label>
+    <label>Unternehmen <small>optional</small><input name="Unternehmen" autocomplete="organization"></label>
+    <label>Bereich<input name="Bereich" placeholder="z. B. Vertrieb, Buchhaltung, Personal"></label>
+    <label>Wie oft fällt sie an? <small>optional</small><input name="Häufigkeit" placeholder="z. B. täglich, jede Woche"></label>
+    <label class="breit">Ihr Fall<textarea name="Fall" required placeholder="Was kostet Zeit, wie läuft es heute, was wäre ein gutes Ergebnis?"></textarea></label>
     <div class="ev-senden">
       <button class="btn-cta" type="submit"><span class="chk">✓</span> Fall per E-Mail senden</button>
-      <p class="ev-hinweis-form">Der Knopf öffnet Ihr E-Mail-Programm mit dem ausgefüllten Text – Sie senden selbst. Die Website speichert nichts. Bevor ein Fall vorgestellt oder aufgenommen wird, fragen wir Sie gesondert.</p>
+      <p class="ev-hinweis-form">Öffnet Ihr E-Mail-Programm, die Website speichert nichts. Beispieldaten folgen nach Absprache, anonymisiert bis drei Arbeitstage vor dem Termin. Vor einer Vorstellung fragen wir Sie gesondert.</p>
     </div>
   </form>
 </section>
