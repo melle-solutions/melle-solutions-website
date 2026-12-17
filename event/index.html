@@ -20,7 +20,7 @@ klasse: event-hub
 .evh-karte{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}
 a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
 .evh-karte .evh-datum{color:var(--muted);font-weight:600;font-size:.9rem;margin:0 0 .35rem}
-.evh-karte h3{margin:0 0 .4rem;color:var(--teal);text-wrap:balance}
+.evh-karte :is(h3,h4){font-size:1.125rem;line-height:1.18;margin:0 0 .4rem;color:var(--teal);text-wrap:balance}
 .evh-karte p{margin:0;color:var(--ink);text-wrap:pretty;max-width:none}
 .evh-karte .evh-mehr{margin-top:auto;padding-top:.9rem;color:var(--accent);font-weight:700}
 .evh-tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.2rem .6rem;margin:0 0 .6rem}
@@ -43,6 +43,15 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
 .evh-rolle p{color:#dfe9e4;margin:0;max-width:none;text-wrap:pretty}
 .evh-angebot .evh-weiter{color:var(--lime);font-weight:700;text-decoration:none}
 .evh-angebot .evh-weiter:hover,.evh-angebot .evh-weiter:focus-visible{text-decoration:underline}
+.evh-jahr{margin:1.6rem 0 .8rem;font-size:1.15rem;color:var(--muted);letter-spacing:.04em}
+.evh-h2+.evh-jahr{margin-top:0}
+.evh-liste-titel{margin:1.4rem 0 .5rem;font-size:1rem;color:var(--teal)}
+.evh-liste{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.evh-liste li{display:grid;grid-template-columns:11rem 1fr;gap:.2rem 1rem;padding:.7rem 0;border-bottom:1px solid var(--line);max-width:none}
+.evh-l-datum{color:var(--muted);font-weight:600;font-size:.92rem}
+.evh-l-text{text-wrap:pretty}
+.evh-l-text a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+@media(max-width:560px){.evh-liste li{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.evh-karte{transition:none}a.evh-karte:hover{transform:none}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
@@ -92,71 +101,53 @@ a.evh-karte:hover{border-color:var(--teal);transform:translateY(-2px)}
 </section>
 
 <h2 class="evh-h2">Rückblick</h2>
+
+<h3 class="evh-jahr">2026</h3>
 <div class="evh-grid" data-sc-in data-sc-stagger="90">
-  <div class="evh-karte">
-    <span class="evh-tag folgt">Gastvorlesung</span>
-    <p class="evh-datum">14. Dezember 2026 · Universität Jena</p>
-    <h3>Geschäftsmodelle in Zeiten von KI</h3>
-    <p>Gastvorlesung im Fach Entrepreneurship bei Prof. Dr. Matthias Menter an der Friedrich-Schiller-Universität Jena über Geschäftsmodellinnovation mit KI.</p>
-  </div>
   <a class="evh-karte" href="/event/bvmw-digital-ki-2026/">
-    <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">18. November 2026 · CJD Gera</p>
-    <h3>BVMW DIGITAL-KI 2026</h3>
+    <h4>BVMW DIGITAL-KI 2026</h4>
     <p>Ein ganzer KI-Tag mit BVMW: zwei Tracks, Live-Demos, Werkstätten und ein Mini-Barcamp.</p>
     <span class="evh-mehr">Zum Rückblick →</span>
   </a>
-  <a class="evh-karte" href="https://www.ki-barcamp.de/" target="_blank" rel="noopener">
-    <span class="evh-tag folgt">Externe Seite</span>
-    <p class="evh-datum">25.–26. September 2026 · Jena</p>
-    <h3>KI-Barcamp Jena 2026</h3>
-    <p>Die zweite Ausgabe im Jenaer Paradies – diesmal ganz in den Händen der Community Jena Digital.</p>
-    <span class="evh-mehr">Zur Barcamp-Seite ↗</span>
-  </a>
   <a class="evh-karte" href="/event/ki-fruehstueck-gera-2026/">
-    <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">19. August 2026 · Getzner Textil Weberei, Gera</p>
-    <h3>KI zum Frühstück, Gera</h3>
+    <h4>KI zum Frühstück, Gera</h4>
     <p>Ausgebucht: Rundgang durch die Weberei, Frühstück und zwei Impulse – KI im eigenen Betrieb und KI ohne Risiko.</p>
     <span class="evh-mehr">Zum Rückblick →</span>
   </a>
   <a class="evh-karte" href="/event/ki-unternehmerfruehstueck-komos-2026/">
-    <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">23. Juni 2026 · KOMOS, Bürgel</p>
-    <h3>KI-Unternehmerfrühstück bei KOMOS</h3>
+    <h4>KI-Unternehmerfrühstück bei KOMOS</h4>
     <p>Familienunternehmer Ostthüringen: erst KI im Einsatz bei KOMOS, dann der Überblick zum strategischen Einsatz von KI.</p>
     <span class="evh-mehr">Zum Rückblick →</span>
   </a>
   <a class="evh-karte" href="/event/ki-barcamp-machn-2026/">
-    <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">4. Juni 2026 · MACHN Festival, Leipzig</p>
-    <h3>KI-Barcamp auf dem MACHN</h3>
+    <h4>KI-Barcamp auf dem MACHN</h4>
     <p>Das KI-Barcamp eine Nummer größer: 70 Teilnehmende und 21 Sessions im Garten der Baumwollspinnerei – gemeinsam organisiert mit Kollegen.</p>
     <span class="evh-mehr">Zum Rückblick →</span>
   </a>
-  <div class="evh-karte">
-    <span class="evh-tag folgt">Online</span>
-    <p class="evh-datum">27. März 2026 · online</p>
-    <h3>KI-Unternehmerfrühstück online</h3>
-    <p>Die Fortsetzung des Frühstücks bei addON: online und zum Mitmachen. Die Teilnehmenden probieren KI direkt am eigenen Rechner aus, mit Fragen aus ihrer Praxis.</p>
-  </div>
-  <div class="evh-karte">
-    <span class="evh-tag folgt">Rückblick</span>
-    <p class="evh-datum">10. März 2026 · addON solution, Jena</p>
-    <h3>KI-Unternehmerfrühstück bei addON</h3>
-    <p>Familienunternehmer aus Ostthüringen zu Gast bei addON solution in Jena: Impulse zum Einsatz von KI, viel Austausch und als nächster Schritt ein gemeinsamer Workshop zum Mitmachen.</p>
-  </div>
+</div>
+<h4 class="evh-liste-titel">Weitere Auftritte 2026</h4>
+<ul class="evh-liste">
+  <li><span class="evh-l-datum">14. Dezember</span><span class="evh-l-text"><b>Geschäftsmodelle in Zeiten von KI</b> – Gastvorlesung Entrepreneurship bei Prof. Dr. Matthias Menter, Universität Jena</span></li>
+  <li><span class="evh-l-datum">25.–26. September</span><span class="evh-l-text"><a href="https://www.ki-barcamp.de/" target="_blank" rel="noopener"><b>KI-Barcamp Jena 2026</b> ↗</a> – die zweite Ausgabe, getragen von der Community Jena Digital</span></li>
+  <li><span class="evh-l-datum">27. März</span><span class="evh-l-text"><b>KI-Unternehmerfrühstück online</b> – Fortsetzung zum Mitmachen am eigenen Rechner</span></li>
+  <li><span class="evh-l-datum">10. März</span><span class="evh-l-text"><b>KI-Unternehmerfrühstück bei addON</b> – Familienunternehmer zu Gast bei addON solution, Jena</span></li>
+</ul>
+
+<h3 class="evh-jahr">2025</h3>
+<div class="evh-grid" data-sc-in data-sc-stagger="90">
   <a class="evh-karte" href="/ki-barcamp-jena-2025/">
-    <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">14.–15. November 2025 · Jena</p>
-    <h3>KI-Barcamp Jena 2025</h3>
+    <h4>KI-Barcamp Jena 2025</h4>
     <p>Das KI-Barcamp in Jena – entstanden gemeinsam mit der Community Jena Digital.</p>
     <span class="evh-mehr">Zum Beitrag →</span>
   </a>
   <a class="evh-karte" href="/event/ki-fruehstueck-familienunternehmer-2025/">
-    <span class="evh-tag live">Seite online</span>
     <p class="evh-datum">14. August 2025 · Jena</p>
-    <h3>KI-Unternehmerfrühstück der Familienunternehmer</h3>
+    <h4>KI-Unternehmerfrühstück der Familienunternehmer</h4>
     <p>Zwei Stunden KI-Automatisierung in der Praxis: Grundlagen, Beispiele aus Unternehmen und Austausch beim Frühstück bei constancy.</p>
     <span class="evh-mehr">Zum Rückblick →</span>
   </a>
