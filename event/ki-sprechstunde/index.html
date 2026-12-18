@@ -122,6 +122,100 @@ klasse: event-seite
 .ev-regeln{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){.ev-regeln{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.ev-regeln{grid-template-columns:1fr}}
+/* Schritt 244: Nutzen, Zeitleiste, Eisberg, Danach, Gastgeber, FAQ */
+.ev-nutzen,.ev-danach{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}
+.ev-nutzen li,.ev-danach li{background:#fff;border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.35rem}
+.ev-nutzen b,.ev-danach b{color:var(--teal);font-size:1.08rem}
+.ev-ikon{width:3rem;height:3rem;border-radius:14px;display:grid;place-items:center;background:var(--hero);color:var(--lime);margin:0 0 .45rem}
+.ev-danach{counter-reset:danach}
+.ev-danach li{position:relative}
+.ev-danach a{font-weight:700;color:var(--teal)}
+.ev-zeitleiste{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;align-items:center;margin:.4rem 0 1.4rem}
+.ev-zl-vor{font-weight:700;color:var(--muted);font-size:.9rem;line-height:1.15;text-align:right;border-right:2px dashed var(--line);padding-right:1rem}
+.ev-zl-vor small{font-weight:600;font-size:.78rem}
+.ev-zl-balken{display:flex;gap:4px;height:3.1rem}
+.ev-zl-balken span{flex:var(--m) 1 0;display:grid;place-items:center;background:var(--paper-2);border:1px solid var(--line);border-radius:10px;color:var(--teal);font-weight:900;font-size:1.05rem;min-width:0}
+.ev-zl-balken .ev-zl-bau{background:var(--lime);border-color:var(--lime)}
+.ev-zl-balken .ev-zl-anker{background:var(--hero);border-color:var(--hero);color:var(--lime)}
+.ev-zl-skala{grid-column:2;position:relative;height:1.1rem;font-size:.78rem;color:var(--muted);font-weight:700}
+.ev-zl-skala span{position:absolute;left:calc(var(--m) / 90 * 100%);transform:translateX(-50%);white-space:nowrap}
+.ev-zl-skala span:first-child{transform:none}
+.ev-zl-skala span:last-child{transform:translateX(-100%)}
+.ev-schritte{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.ev-schritte li{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--ev-radius);padding:1.05rem 1.15rem}
+.ev-schritte b{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;color:var(--teal);margin:0 0 .35rem}
+.ev-schritte i{font-style:normal;width:1.7rem;height:1.7rem;display:grid;place-items:center;border-radius:8px;background:#fff;border:1px solid var(--line);font-size:.85rem;font-weight:900}
+.ev-schritte em{font-style:normal;margin-left:auto;font-size:.8rem;font-weight:700;color:var(--muted)}
+.ev-schritte .ev-schritt-bau i{background:var(--lime);border-color:var(--lime)}
+.ev-schritte .ev-schritt-anker i{background:var(--hero);border-color:var(--hero);color:var(--lime)}
+.ev-spielregeln{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.ev-spielregeln li{display:flex;gap:.6rem;align-items:flex-start;padding:.2rem 0;color:var(--ink);font-size:.95rem}
+.ev-spielregeln svg{flex:0 0 auto;color:var(--teal);margin-top:.15rem}
+.ev-spielregeln b{color:var(--teal)}
+.ev-eisberg-abschnitt{display:grid;gap:1.4rem;align-items:center}
+@media(min-width:900px){.ev-eisberg-abschnitt{grid-template-columns:1fr 1.25fr}}
+.ev-eisberg{margin:0}
+.ev-eisberg svg{display:block;width:100%;height:auto;border-radius:var(--ev-radius);border:1px solid var(--line)}
+.ev-gastgeber{display:grid;gap:1.4rem;align-items:center;background:var(--paper-2);border:1px solid var(--line);border-radius:20px;padding:clamp(1.2rem,3vw,1.8rem)}
+@media(min-width:760px){.ev-gastgeber{grid-template-columns:220px 1fr}}
+.ev-gastgeber img{display:block;width:100%;max-width:220px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:50%;border:4px solid var(--lime)}
+.ev-gastgeber h2{margin:.2rem 0 .5rem}
+.ev-gastgeber p{margin:0;max-width:none}
+.ev-kicker-dunkel{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem;color:var(--muted)}
+.ev-faq{display:grid;gap:.6rem}
+.ev-faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.15rem}
+.ev-faq summary{cursor:pointer;font-weight:700;color:var(--teal);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.ev-faq summary::-webkit-details-marker{display:none}
+.ev-faq summary::after{content:"+";font-weight:900;font-size:1.2rem;line-height:1;color:var(--teal);transition:transform .18s ease}
+.ev-faq details[open] summary::after{transform:rotate(45deg)}
+.ev-faq details p{margin:.6rem 0 0;max-width:none}
+@media(max-width:900px){.ev-nutzen,.ev-danach,.ev-schritte,.ev-spielregeln{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.ev-nutzen,.ev-danach,.ev-schritte,.ev-spielregeln{grid-template-columns:1fr}.ev-zeitleiste{grid-template-columns:1fr}.ev-zl-vor{text-align:left;border-right:0;padding:0}.ev-zl-skala{grid-column:1}.ev-zl-balken span{font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){.ev-faq summary::after{transition:none}}
+/* Runde 2 Designer */
+.ev-meta li svg{color:var(--lime);flex:0 0 auto}
+.ev-hero-link{display:inline-block;margin:1.1rem 0 0;color:var(--lime);font-weight:700;text-underline-offset:.2em}
+.ev-hero-link:hover{color:#fff}
+.ev-fall{grid-template-columns:repeat(4,1fr)}
+.ev-fall li{display:flex;flex-direction:column;gap:.3rem}
+.ev-ikon--klein{width:2.6rem;height:2.6rem;border-radius:12px;margin:0 0 .35rem}
+.ev-danach{position:relative}
+.ev-danach li{position:relative;z-index:1}
+.ev-danach em{font-style:normal;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ev-faq details{padding:.75rem 1.1rem}
+@media(max-width:900px){.ev-fall{grid-template-columns:repeat(2,1fr)}.ev-danach li::after{display:none}}
+@media(max-width:560px){.ev-fall{grid-template-columns:1fr}}
+@media(max-width:600px){.ev-zl-balken{height:2.4rem;gap:3px}.ev-zl-balken span{font-size:.75rem;border-radius:7px}.ev-schritte li{padding:.75rem .9rem}.ev-schritte span{font-size:.92rem}.ev-zl-skala span:nth-child(5){display:none}}
+@media(max-width:700px){.ev-ausgabe{grid-template-columns:auto 1fr}.ev-cta .ev-hinweis-form{text-align:left}.ev-formular .ev-senden{align-items:stretch}.ev-formular button.btn-cta{width:100%;justify-content:center}}
+.ev-ausgabe:not(.ev-ausgabe--naechste){padding:.75rem 1.2rem}
+.ev-ausgabe:not(.ev-ausgabe--naechste) .ev-nr{width:2.6rem;height:2.6rem;font-size:1rem}
+/* Runde 3 Designer */
+.ev-danach{gap:2.2rem}
+.ev-danach li:not(:last-child)::after{content:"→";position:absolute;right:-1.7rem;top:2.4rem;color:var(--teal);font-weight:900;font-size:1.25rem}
+.ev-fall li{background:var(--paper-2)}
+.ev-fall .ev-ikon{background:var(--lime);color:var(--teal)}
+.ev-eisberg-text{align-self:start;padding-top:2.2rem}
+.ev-eisberg-mobil{display:none!important}
+@media(max-width:900px){.ev-danach{gap:.9rem}.ev-eisberg-text{padding-top:0}}
+@media(max-width:600px){
+ .ev-eisberg svg:not(.ev-eisberg-mobil){display:none}.ev-eisberg .ev-eisberg-mobil{display:block!important}
+ .ev-nutzen li,.ev-danach li,.ev-fall li{display:grid;grid-template-columns:2.6rem 1fr;column-gap:.85rem;row-gap:.2rem;align-items:start}
+ .ev-nutzen .ev-ikon,.ev-danach .ev-ikon,.ev-fall .ev-ikon{width:2.6rem;height:2.6rem;border-radius:12px;grid-row:span 3;margin:0}
+ .ev-nutzen .ev-ikon svg,.ev-danach .ev-ikon svg{width:22px;height:22px}
+ .ev-hero::after{width:140px;height:140px;right:-70px;top:-70px;opacity:.1}
+}
+/* Runde 4 Designer */
+.ev-gastgeber p{font-size:1.08rem;line-height:1.7}
+.ev-spielregeln{margin-bottom:.6rem}
+@media(max-width:760px){
+ .ev-gastgeber{grid-template-columns:120px 1fr;column-gap:1.1rem;row-gap:.9rem}
+ .ev-gastgeber>div{display:contents}
+ .ev-gastgeber img{max-width:120px;border-width:3px;grid-row:1/3;align-self:center}
+ .ev-gastgeber .ev-kicker-dunkel{grid-column:2;align-self:end}
+ .ev-gastgeber h2{grid-column:2;align-self:start;margin:0}
+ .ev-gastgeber p{grid-column:1/-1;font-size:1rem}
+ .ev-kicker-dunkel{white-space:nowrap;font-size:.7rem}
+}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 <script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
@@ -134,11 +228,12 @@ klasse: event-seite
   <span class="ev-kicker">Veranstaltungsreihe · Bring Your Own Use Case</span>
   <h1>KI-Sprechstunde</h1>
   <ul class="ev-meta">
-    <li>📅 Ausgabe 1: Pilot im Januar 2027 – Datum und Ort folgen</li>
-    <li>⏱ 2 Stunden vor Ort, danach Zeit für Austausch</li>
-    <li>👥 Kleine Runde, rund 20 bis 40 Gäste</li>
+    <li><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Ausgabe 1: Pilot im Januar 2027 – Datum und Ort folgen</li>
+    <li><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>90 Minuten vor Ort, Einlass 15 Minuten vorher</li>
+    <li><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/></svg>Kleine Runde, rund 20 bis 40 Gäste</li>
   </ul>
-  <p class="ev-lede">Ihr Arbeitsalltag. Unsere Lösung. Live gebaut. Sie kennen Ihren Arbeitsalltag, wir kennen die Werkzeuge. Fragen Sie am Montag Ihr Team, was es diese Woche am meisten Zeit kostet – und bringen Sie es mit. Wir zeigen live, wie KI diese Arbeit abnimmt.</p>
+  <p class="ev-lede">Ihr Arbeitsalltag. Unsere Lösung. Live gebaut. Bringen Sie eine Aufgabe mit, die Ihr Team Zeit kostet – der Saal wählt einen Fall, und wir zeigen live, wie KI diese Arbeit abnimmt.</p>
+  <a class="ev-hero-link" href="#fall">Fall einreichen ↓</a>
  </div>
  <figure class="ev-titelbild">
   <img src="/event/ki-sprechstunde/bild/titel.webp" width="1200" height="630" alt="KI-Sprechstunde – Bring Your Own Use Case: drei mitgebrachte Fälle, der Saal hat „Angebote vorbereiten“ gewählt, die Lösung wird live gebaut" fetchpriority="high" decoding="async">
@@ -162,39 +257,131 @@ klasse: event-seite
       <div>
         <span class="ev-status ev-status--leise">In Planung</span>
         <h3>Weitere Ausgaben</h3>
-        <p>Nach dem Pilot geht es weiter – mit wechselnden Gastgebern und Orten in der Region. Mit dem Kalender-Abo verpassen Sie keinen Termin.</p>
+        <p>Mit wechselnden Gastgebern und Orten in der Region.</p>
       </div>
     </li>
   </ol>
   <div class="ev-abo">
     <a class="ev-abo-knopf" href="webcal://www.melle.com.de/event/kalender/abo/ki-sprechstunde.ics"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 14v4M10 16h4"/></svg>Kalender abonnieren</a>
-    <small>Neue Termine erscheinen automatisch in Ihrem Kalender. Ohne Abo-Funktion: <a href="/event/kalender/abo/ki-sprechstunde.ics">Kalenderadresse</a> kopieren und dort hinzufügen.</small>
+    <small>Neue Termine kommen automatisch in Ihren Kalender (oder <a href="/event/kalender/abo/ki-sprechstunde.ics">Kalenderadresse</a> kopieren). Rückblicke erscheinen hier nach jedem Termin.</small>
   </div>
-  <p class="ev-quelle">Rückblicke auf die einzelnen Ausgaben erscheinen hier nach jedem Termin.</p>
 </section>
 
 <section class="ev-abschnitt">
-  <h2>So läuft die Sprechstunde</h2>
-  <p class="lede links">Kein Vortrag, sondern gemeinsame Arbeit an einem echten Fall aus dem Raum.</p>
-  <ul class="ev-regeln" data-sc-in data-sc-stagger="70">
-    <li><b>Fälle vorstellen</b><span>Gäste stellen ihre Aufgabe selbst kurz vor.</span></li>
-    <li><b>Der Saal stimmt ab</b><span>Welcher Fall heute gebaut wird, entscheidet das Publikum.</span></li>
-    <li><b>Den Fall verstehen</b><span>Wie läuft es heute, wo geht Zeit verloren, was wäre ein gutes Ergebnis?</span></li>
-    <li><b>Live gemeinsam bauen</b><span>Wir bauen, der Raum fragt nach, liefert Beispiele und entscheidet mit.</span></li>
-    <li><b>Vom Prototyp zum Prozess</b><span>Was fehlt noch bis zum Einsatz im Betrieb? Das sammeln wir gemeinsam.</span></li>
-    <li><b>Austausch</b><span>Danach bleibt Zeit für Gespräche unter den Gästen und mit uns.</span></li>
+  <h2>Was Sie mitnehmen</h2>
+  <ul class="ev-nutzen" data-sc-in data-sc-stagger="70">
+    <li><span class="ev-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Sehen, was heute geht</b><span>An einem echten Fall aus dem Saal sehen Sie, welche Arbeit KI Ihrem Team schon heute abnimmt.</span></li>
+    <li><span class="ev-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h18"/><path d="M12 4l3 6H9z"/><path d="M6 15l2 5h8l2-5"/></svg></span><b>Ehrlich, was es braucht</b><span>Sie erfahren, was zwischen einem schnellen Prototyp und dem Einsatz im Betrieb liegt.</span></li>
+    <li><span class="ev-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><b>Ideen für Ihren Betrieb</b><span>Im Gespräch mit anderen Unternehmen finden Sie die Stellen, an denen es sich bei Ihnen lohnt.</span></li>
   </ul>
+</section>
+
+<section class="ev-abschnitt" id="ablauf">
+  <h2>So läuft die Sprechstunde</h2>
+  <p class="lede links">90 Minuten, kein Vortrag: Wir arbeiten gemeinsam an einem echten Fall aus dem Saal.</p>
+  <div class="ev-zeitleiste" role="img" aria-label="Ablauf in 90 Minuten: 15 Minuten Fälle wählen, 10 Minuten Fall verstehen, 35 Minuten live bauen, 5 Minuten Austausch mit dem Nachbarn, 15 Minuten vom Prototyp zum Prozess, 10 Minuten Abschluss">
+    <span class="ev-zl-vor">Einlass<br><small>15 min vorher</small></span>
+    <div class="ev-zl-balken">
+      <span style="--m:15">1</span><span style="--m:10">2</span><span class="ev-zl-bau" style="--m:35">3</span><span style="--m:5">4</span><span class="ev-zl-anker" style="--m:15">5</span><span style="--m:10">6</span>
+    </div>
+    <div class="ev-zl-skala" aria-hidden="true"><span style="--m:0">0</span><span style="--m:15">15</span><span style="--m:25">25</span><span style="--m:60">60</span><span style="--m:80">80</span><span style="--m:90">90 min</span></div>
+  </div>
+  <ol class="ev-schritte" data-sc-in data-sc-stagger="60">
+    <li><b><i>1</i>Fälle wählen <em>15 min</em></b><span>Gäste stellen ihre Aufgabe in 90 Sekunden vor. Welcher Fall gebaut wird, entscheidet der Saal.</span></li>
+    <li><b><i>2</i>Den Fall verstehen <em>10 min</em></b><span>Wie läuft es heute, wo geht Zeit verloren? Gemeinsam halten wir fest, was am Ende funktionieren soll.</span></li>
+    <li class="ev-schritt-bau"><b><i>3</i>Live gemeinsam bauen <em>35 min</em></b><span>Erst eine erste Version, dann testen wir mit Ihren Beispielen und Sonderfällen. Sie entscheiden mit.</span></li>
+    <li><b><i>4</i>Bei Ihnen im Betrieb <em>5 min</em></b><span>Kurz mit dem Nachbarn: Wo gibt es so etwas bei Ihnen, und was würde fehlen?</span></li>
+    <li class="ev-schritt-anker"><b><i>5</i>Vom Prototyp zum Prozess <em>15 min</em></b><span>Was braucht es bis zum Einsatz im Alltag? Das tragen wir gemeinsam am Eisberg zusammen.</span></li>
+    <li><b><i>6</i>Fragen und Ausblick <em>10 min</em></b><span>Offene Fragen, der nächste Termin – danach bleibt Zeit für Gespräche.</span></li>
+  </ol>
+  <ul class="ev-spielregeln" aria-label="Spielregeln für den Abend">
+    <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11H10l-4.5 4v-4H4z"/></svg><span><b>Fragen jederzeit.</b> Reinrufen ist ausdrücklich erlaubt.</span></li>
+    <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span><b>Keine Frage geht verloren.</b> Was nicht zum Fall passt, beantworten wir am Ende oder per E-Mail.</span></li>
+    <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span><b>Ehrliches Live.</b> Hakt etwas, sehen Sie, wie wir es lösen.</span></li>
+  </ul>
+</section>
+
+<section class="ev-abschnitt ev-eisberg-abschnitt">
+  <div class="ev-eisberg-text">
+    <h2>Der Prototyp ist die Spitze</h2>
+    <p>In einer Stunde steht eine Lösung, die funktioniert. Damit sie im Alltag trägt, braucht es mehr – und genau darüber sprechen wir am Ende gemeinsam. Sie sammeln, was bei Ihnen fehlen würde, wir ordnen es ein.</p>
+  </div>
+  <figure class="ev-eisberg">
+    <svg viewBox="0 0 640 400" role="img" aria-label="Eisberg: Über Wasser der Prototyp, live in einer Stunde gebaut. Unter Wasser Daten, Datenschutz, Menschen und Rollen, Abläufe sowie Betrieb und Kosten.">
+      <rect x="0" y="0" width="640" height="130" fill="var(--paper-2)"/>
+      <rect x="0" y="130" width="640" height="270" fill="var(--hero)"/>
+      <path d="M0 130 Q40 122 80 130 T160 130 T240 130 T320 130 T400 130 T480 130 T560 130 T640 130" fill="none" stroke="var(--lime)" stroke-width="2.5"/>
+      <path d="M262 130 L300 52 L322 72 L342 38 L384 130 Z" fill="#fff" stroke="var(--teal)" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M300 52 L310 92 L322 72 M342 38 L350 84" fill="none" stroke="var(--teal)" stroke-width="1.6" opacity=".45"/>
+      <path d="M262 130 L384 130 L470 220 L438 318 L340 372 L222 340 L168 236 Z" fill="#fff" opacity=".1"/>
+      <text x="410" y="70" fill="var(--teal)" font-family="Nunito, sans-serif" font-weight="800" font-size="19">Prototyp</text>
+      <text x="410" y="94" fill="var(--teal)" font-family="Nunito, sans-serif" font-weight="600" font-size="15">live gebaut, in einer Stunde</text>
+      <g font-family="Nunito, sans-serif" font-weight="700" font-size="16" fill="#fff" text-anchor="middle">
+        <rect x="262" y="164" width="122" height="34" rx="17" fill="none" stroke="var(--lime)" stroke-width="1.8"/><text x="323" y="187">Daten</text>
+        <rect x="190" y="214" width="128" height="34" rx="17" fill="none" stroke="var(--lime)" stroke-width="1.8"/><text x="254" y="237">Datenschutz</text>
+        <rect x="330" y="214" width="122" height="34" rx="17" fill="none" stroke="var(--lime)" stroke-width="1.8"/><text x="391" y="237">Abläufe</text>
+        <rect x="212" y="264" width="214" height="34" rx="17" fill="none" stroke="var(--lime)" stroke-width="1.8"/><text x="319" y="287">Menschen und Rollen</text>
+        <rect x="244" y="314" width="150" height="34" rx="17" fill="none" stroke="var(--lime)" stroke-width="1.8"/><text x="319" y="337">Betrieb, Kosten</text>
+      </g>
+      <text x="40" y="378" fill="var(--lime)" font-family="Nunito, sans-serif" font-weight="800" font-size="13" letter-spacing="1.5">WAS BIS ZUM EINSATZ FEHLT</text>
+    </svg>
+    <svg class="ev-eisberg-mobil" viewBox="0 0 360 400" role="img" aria-label="Eisberg: Über Wasser der Prototyp, live in einer Stunde gebaut. Unter Wasser Daten, Datenschutz, Abläufe, Menschen und Rollen sowie Betrieb und Kosten.">
+      <rect x="0" y="0" width="360" height="122" fill="var(--paper-2)"/>
+      <rect x="0" y="122" width="360" height="278" fill="var(--hero)"/>
+      <path d="M128 122 L232 122 L342 214 L276 356 L84 356 L18 214 Z" fill="#fff" opacity=".1"/>
+      <path d="M0 122 Q30 114 60 122 T120 122 T180 122 T240 122 T300 122 T360 122" fill="none" stroke="var(--lime)" stroke-width="2.5"/>
+      <path d="M128 122 L158 54 L174 72 L192 40 L232 122 Z" fill="#fff" stroke="var(--teal)" stroke-width="2.5" stroke-linejoin="round"/>
+      <text x="246" y="68" fill="var(--teal)" font-family="Nunito, sans-serif" font-weight="800" font-size="17">Prototyp</text>
+      <text x="246" y="88" fill="var(--teal)" font-family="Nunito, sans-serif" font-weight="600" font-size="13">in einer Stunde</text>
+      <g font-family="Nunito, sans-serif" font-weight="700" font-size="16" fill="#fff" text-anchor="middle">
+        <rect x="110" y="142" width="140" height="36" rx="18" fill="none" stroke="var(--lime)" stroke-width="2"/><text x="180" y="166">Daten</text>
+        <rect x="44" y="190" width="132" height="36" rx="18" fill="none" stroke="var(--lime)" stroke-width="2"/><text x="110" y="214">Datenschutz</text>
+        <rect x="184" y="190" width="132" height="36" rx="18" fill="none" stroke="var(--lime)" stroke-width="2"/><text x="250" y="214">Abläufe</text>
+        <rect x="66" y="238" width="228" height="36" rx="18" fill="none" stroke="var(--lime)" stroke-width="2"/><text x="180" y="262">Menschen und Rollen</text>
+        <rect x="96" y="286" width="168" height="36" rx="18" fill="none" stroke="var(--lime)" stroke-width="2"/><text x="180" y="310">Betrieb, Kosten</text>
+      </g>
+      <text x="180" y="382" text-anchor="middle" fill="var(--lime)" font-family="Nunito, sans-serif" font-weight="800" font-size="12" letter-spacing="1.5">WAS BIS ZUM EINSATZ FEHLT</text>
+    </svg>
+  </figure>
 </section>
 
 <section class="ev-abschnitt">
   <h2>Ihr Fall</h2>
-  <p class="lede links">Gesucht sind Aufgaben aus dem Alltag, die Zeit kosten und sich ständig wiederholen.</p>
-  <ul class="ev-rollen" data-sc-in data-sc-stagger="70">
-    <li><b>Was passt</b><br>Angebote vorbereiten, Mails sortieren, Berichte zusammenstellen, Daten von A nach B übertragen.</li>
-    <li><b>Echte Daten, anonymisiert</b><br>Echte Beispiele machen die Lösung besser. Schicken Sie sie bis drei Arbeitstage vor dem Termin – schon anonymisiert, oder wir anonymisieren sie für Sie.</li>
-    <li><b>Jeder Fall bekommt eine Antwort</b><br>Auch wenn Ihr Fall an diesem Abend nicht gewählt wird.</li>
-    <li><b>Gern zu zweit</b><br>Bringen Sie jemanden mit, der die Aufgabe täglich erledigt.</li>
+  <p class="lede links">Gesucht sind Aufgaben aus dem Alltag, die Zeit kosten und sich ständig wiederholen. Kein Fall zur Hand? Fragen Sie am Montag Ihr Team, was es diese Woche am meisten Zeit kostet.</p>
+  <ul class="ev-rollen ev-fall" data-sc-in data-sc-stagger="70">
+    <li><span class="ev-ikon ev-ikon--klein" aria-hidden="true"><svg viewBox="0 0 24 24"  width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><b>Was passt</b><span>Angebote vorbereiten, Mails sortieren, Berichte zusammenstellen, Daten von A nach B übertragen.</span></li>
+    <li><span class="ev-ikon ev-ikon--klein" aria-hidden="true"><svg viewBox="0 0 24 24"  width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><b>Echte Daten, anonymisiert</b><span>Echte Beispiele, anonymisiert, bis drei Arbeitstage vorher. Beim Anonymisieren helfen wir.</span></li>
+    <li><span class="ev-ikon ev-ikon--klein" aria-hidden="true"><svg viewBox="0 0 24 24"  width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11H10l-4.5 4v-4H4z"/></svg></span><b>Jeder Fall bekommt eine Antwort</b><span>Auch wenn Ihr Fall an diesem Abend nicht gewählt wird.</span></li>
+    <li><span class="ev-ikon ev-ikon--klein" aria-hidden="true"><svg viewBox="0 0 24 24"  width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/></svg></span><b>Gern zu zweit</b><span>Bringen Sie jemanden mit, der die Aufgabe täglich erledigt.</span></li>
   </ul>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Nach dem Abend</h2>
+  <ol class="ev-danach" data-sc-in data-sc-stagger="70">
+    <li><span class="ev-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><em>Am Abend</em><b>Zusammenfassung</b><span>Alle Gäste erhalten das gebaute Ergebnis und die Antworten auf die Fragen aus dem Saal.</span></li>
+    <li><span class="ev-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H5.2L4 17.5z"/><path d="M8 9h8M8 12h5"/></svg></span><em>In 5 Arbeitstagen</em><b>Antwort auf Ihren Fall</b><span>Jeder eingereichte Fall bekommt innerhalb von fünf Arbeitstagen eine persönliche Antwort.</span></li>
+    <li><span class="ev-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M9 15l2 2 4-4"/></svg></span><em>Wenn Sie möchten</em><b>Gespräch zu Ihrem Fall</b><span>Wenn Sie weiterdenken möchten: ein kurzes Gespräch, kostenlos und unverbindlich. <a href="https://cal.melle.com.de">Termin wählen</a></span></li>
+  </ol>
+</section>
+
+<section class="ev-abschnitt ev-gastgeber">
+  <img src="/assets/mario-melle-640.webp" width="640" height="518" alt="Mario Melle" loading="lazy" decoding="async">
+  <div>
+    <span class="ev-kicker-dunkel">Durch den Abend führt</span>
+    <h2>Mario Melle</h2>
+    <p>Seit 1996 in der Softwareentwicklung, heute mit Melle Solutions für den Mittelstand unterwegs: herausfinden, wo KI Zeit spart, und die Lösung genau passend bauen. In der Sprechstunde führt er durch den Saal und sorgt dafür, dass jede Frage ihren Platz bekommt.</p>
+  </div>
+</section>
+
+<section class="ev-abschnitt">
+  <h2>Häufige Fragen</h2>
+  <div class="ev-faq">
+    <details><summary>Muss ich mich mit KI auskennen?</summary><p>Nein. Die Runde ist für jedes Vorwissen gemacht. Wer mehr wissen will, fragt nach – dafür ist der Abend da.</p></details>
+    <details><summary>Muss ich meinen Fall selbst vorstellen?</summary><p>Nur wenn Sie möchten. Bevor wir Ihren Fall zur Wahl stellen, fragen wir Sie.</p></details>
+    <details><summary>Was passiert mit meinen Daten?</summary><p>Wir arbeiten nur mit anonymisierten Beispielen. Auf Wunsch anonymisieren wir sie für Sie, wenn sie spätestens drei Arbeitstage vor dem Termin bei uns sind.</p></details>
+    <details><summary>Wird mir an dem Abend etwas verkauft?</summary><p>Nein. Sie bekommen einen ehrlichen Blick auf einen echten Fall. Ob Sie danach mit uns weiterarbeiten, entscheiden Sie.</p></details>
+  </div>
 </section>
 
 <section class="ev-cta" id="fall">
@@ -230,6 +417,7 @@ document.getElementById("fall-formular").addEventListener("submit",function(e){
   "@type":"BusinessEvent",
   "name":"KI-Sprechstunde – Bring Your Own Use Case (Pilot)",
   "startDate":"2027-01",
+  "duration":"PT1H30M",
   "eventStatus":"https://schema.org/EventScheduled",
   "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
   "location":{"@type":"Place","name":"Ort folgt","address":{"@type":"PostalAddress","addressLocality":"Jena","addressCountry":"DE"}},
