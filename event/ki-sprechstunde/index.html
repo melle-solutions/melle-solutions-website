@@ -220,6 +220,9 @@ klasse: event-seite
 .ev-meta li svg{display:none}
 .ev-qr{display:block;width:96px;height:96px;margin:.6rem 0 0;border-radius:8px;border:1px solid var(--line)}
 @media(max-width:600px){.ev-qr{display:none}}
+/* Schritt 246: fünf Schritte */
+@media(min-width:1000px){.ev-schritte{grid-template-columns:repeat(5,1fr)}.ev-schritte b{flex-wrap:nowrap;align-items:flex-start;line-height:1.3}.ev-schritte i{margin-top:-.1rem}.ev-schritte em{display:none}.ev-schritte li>span::before{content:attr(data-min);display:block;font-size:.78rem;font-weight:800;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin:0 0 .3rem}}
+@media(max-width:999px){.ev-schritte{grid-template-columns:1fr}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 <script defer src="/assets/vendor/scrollcraft/scrollcraft.js?v=182"></script>
@@ -284,20 +287,19 @@ klasse: event-seite
 <section class="ev-abschnitt" id="ablauf">
   <h2>So läuft die Sprechstunde</h2>
   <p class="lede links">90 Minuten, kein Vortrag: Wir arbeiten gemeinsam an einem echten Fall aus dem Saal.</p>
-  <div class="ev-zeitleiste" role="img" aria-label="Ablauf in 90 Minuten: 15 Minuten Fälle wählen, 10 Minuten Fall verstehen, 35 Minuten live bauen, 5 Minuten Austausch mit dem Nachbarn, 15 Minuten vom Prototyp zum Prozess, 10 Minuten Abschluss">
+  <div class="ev-zeitleiste" role="img" aria-label="Ablauf in 90 Minuten: 15 Minuten Fälle wählen, 10 Minuten Fall verstehen, 40 Minuten live bauen, 15 Minuten vom Prototyp zum Prozess, 10 Minuten Abschluss">
     <span class="ev-zl-vor">Einlass<br><small>15 min vorher</small></span>
     <div class="ev-zl-balken">
-      <span style="--m:15">1</span><span style="--m:10">2</span><span class="ev-zl-bau" style="--m:35">3</span><span style="--m:5">4</span><span class="ev-zl-anker" style="--m:15">5</span><span style="--m:10">6</span>
+      <span style="--m:15">1</span><span style="--m:10">2</span><span class="ev-zl-bau" style="--m:40">3</span><span class="ev-zl-anker" style="--m:15">4</span><span style="--m:10">5</span>
     </div>
-    <div class="ev-zl-skala" aria-hidden="true"><span style="--m:0">0</span><span style="--m:15">15</span><span style="--m:25">25</span><span style="--m:60">60</span><span style="--m:80">80</span><span style="--m:90">90 min</span></div>
+    <div class="ev-zl-skala" aria-hidden="true"><span style="--m:0">0</span><span style="--m:15">15</span><span style="--m:25">25</span><span style="--m:65">65</span><span style="--m:80">80</span><span style="--m:90">90 min</span></div>
   </div>
   <ol class="ev-schritte" data-sc-in data-sc-stagger="60">
-    <li><b><i>1</i>Fälle wählen <em>15 min</em></b><span>Gäste stellen ihre Aufgabe in 90 Sekunden vor. Welcher Fall gebaut wird, entscheidet der Saal.</span></li>
-    <li><b><i>2</i>Den Fall verstehen <em>10 min</em></b><span>Wie läuft es heute, wo geht Zeit verloren? Gemeinsam halten wir fest, was am Ende funktionieren soll.</span></li>
-    <li class="ev-schritt-bau"><b><i>3</i>Live gemeinsam bauen <em>35 min</em></b><span>Erst eine erste Version, dann testen wir mit Ihren Beispielen und Sonderfällen. Sie entscheiden mit.</span></li>
-    <li><b><i>4</i>Bei Ihnen im Betrieb <em>5 min</em></b><span>Kurz mit dem Nachbarn: Wo gibt es so etwas bei Ihnen, und was würde fehlen?</span></li>
-    <li class="ev-schritt-anker"><b><i>5</i>Vom Prototyp zum Prozess <em>15 min</em></b><span>Was braucht es bis zum Einsatz im Alltag? Das tragen wir gemeinsam am Eisberg zusammen.</span></li>
-    <li><b><i>6</i>Fragen und Ausblick <em>10 min</em></b><span>Offene Fragen, der nächste Termin – danach bleibt Zeit für Gespräche.</span></li>
+    <li><b><i>1</i>Fälle wählen <em>15 min</em></b><span data-min="15 Minuten">Gäste stellen ihre Aufgabe in 90 Sekunden vor. Welcher Fall gebaut wird, entscheidet der Saal.</span></li>
+    <li><b><i>2</i>Den Fall verstehen <em>10 min</em></b><span data-min="10 Minuten">Wie läuft es heute, wo geht Zeit verloren? Gemeinsam halten wir fest, was am Ende funktionieren soll.</span></li>
+    <li class="ev-schritt-bau"><b><i>3</i>Live gemeinsam bauen <em>40 min</em></b><span data-min="40 Minuten">Erst eine erste Version, dann testen wir mit Ihren Beispielen und Sonderfällen. Sie entscheiden mit – und tauschen sich dabei untereinander aus.</span></li>
+    <li class="ev-schritt-anker"><b><i>4</i>Vom Prototyp zum Prozess <em>15 min</em></b><span data-min="15 Minuten">Was braucht es bis zum Einsatz im Alltag? Das tragen wir gemeinsam am Eisberg zusammen.</span></li>
+    <li><b><i>5</i>Fragen und Ausblick <em>10 min</em></b><span data-min="10 Minuten">Offene Fragen, der nächste Termin – danach bleibt Zeit für Gespräche.</span></li>
   </ol>
   <ul class="ev-spielregeln" aria-label="Spielregeln für die Sprechstunde">
     <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11H10l-4.5 4v-4H4z"/></svg><span><b>Fragen jederzeit.</b> Reinrufen ist ausdrücklich erlaubt.</span></li>
