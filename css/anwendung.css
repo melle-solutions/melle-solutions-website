@@ -1,0 +1,105 @@
+/* Anwendungsfälle – Übersicht und Einzelseiten. Töne ausschließlich aus den Site-Tokens. */
+.af-seite{--af-space:clamp(1.9rem,4.5vw,2.6rem);--af-radius:16px}
+.af-seite .wrap{max-width:var(--maxw)}
+.af-seite p{max-width:none}
+.af-zurueck{display:inline-block;margin:0 0 1.1rem;color:var(--muted);text-decoration:none;font-weight:600}
+.af-zurueck:hover{color:var(--teal)}
+
+/* Hero */
+.af-hero{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) clamp(1.3rem,3.5vw,2.4rem);position:relative;overflow:hidden}
+.af-hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:var(--lime);opacity:.14;pointer-events:none}
+.af-kicker{display:inline-block;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--lime);margin:0 0 .6rem}
+.af-hero h1{color:#fff;margin:.1rem 0 1rem;max-width:22ch}
+.af-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem;padding:0;list-style:none;font-weight:600}
+.af-meta li{background:rgba(255,255,255,.1);border-radius:999px;padding:.34rem .85rem;font-size:.95rem}
+.af-lede{margin:0;color:#dfe9e4;text-wrap:pretty;max-width:none}
+
+/* Abschnitte */
+.af-abschnitt{margin:var(--af-space) 0 0;padding:0}
+.af-abschnitt h2{margin:0 0 1rem}
+.af-abschnitt>.lede{margin:0 0 1.2rem;text-wrap:pretty}
+
+/* Zahlenleiste */
+.af-zahlen{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.af-zahlen li{background:var(--paper-2);border-radius:var(--af-radius);padding:1.1rem 1.2rem;text-align:center}
+.af-zahlen b{display:block;font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--teal);line-height:1.1}
+.af-zahlen span{color:var(--muted);font-weight:600}
+
+/* Gruppen und Karten der Übersicht */
+.af-gruppe{margin:0 0 1.6rem}
+.af-gruppe h3{margin:0 0 .7rem;display:flex;align-items:center;gap:.5rem}
+.af-gruppe h3 span{font-size:1.2rem}
+.af-karten{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:.8rem}
+.af-karte{background:#fff;border:1px solid var(--line);border-radius:var(--af-radius);padding:1.05rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;position:relative}
+.af-karte b{color:var(--teal);font-size:1.05rem}
+.af-karte p{color:var(--ink);font-size:.95rem;text-wrap:pretty}
+.af-karte small{color:var(--muted);font-weight:600;margin-top:auto;padding-top:.3rem}
+.af-karte a{text-decoration:none;color:inherit}
+.af-karte a::after{content:"";position:absolute;inset:0;border-radius:var(--af-radius)}
+.af-karte.ist-link{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset}
+.af-karte.ist-link small{color:var(--accent)}
+.af-karte.ist-link:hover{background:var(--paper-2)}
+.af-karte a:focus-visible{outline:none}
+.af-karte:has(a:focus-visible){outline:3px solid var(--teal);outline-offset:2px}
+
+/* Ablaufkette */
+.af-kette{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;counter-reset:schritt}
+.af-kette li{background:#fff;border:1px solid var(--line);border-radius:var(--af-radius);padding:1.05rem 1.15rem;position:relative;counter-increment:schritt}
+.af-kette li::before{content:counter(schritt);display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--lime);color:var(--teal);font-weight:800;margin:0 0 .5rem}
+.af-kette li:not(:last-child)::after{content:"→";position:absolute;right:-.72rem;top:1.35rem;color:var(--teal);font-weight:900;background:var(--paper);padding:0 .1rem;z-index:1}
+.af-kette b{display:block;color:var(--teal)}
+.af-kette p{font-size:.95rem}
+.af-kette li.mensch{background:var(--paper-2)}
+
+/* Beispiele */
+.af-beispiele{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.af-beispiele li{background:#fff;border:1px solid var(--line);border-radius:var(--af-radius);padding:1.05rem 1.15rem;display:flex;flex-direction:column;gap:.35rem}
+.af-beispiele .wer{color:var(--muted);font-weight:700;font-size:.9rem}
+.af-beispiele b{color:var(--teal)}
+.af-stand{align-self:flex-start;font-size:.8rem;font-weight:800;border-radius:999px;padding:.15rem .6rem;margin-top:auto;background:var(--paper-2);color:var(--teal)}
+.af-stand.laeuft{background:var(--lime)}
+
+/* Zitat */
+.af-zitat{margin:var(--af-space) 0 0;background:var(--paper-2);border-left:6px solid var(--lime);border-radius:var(--af-radius);padding:1.2rem 1.4rem;text-align:center}
+.af-zitat p{font-size:clamp(19px,2vw,24px);font-weight:700;color:var(--teal)}
+.af-zitat blockquote{margin:0}
+.af-zitat figcaption{color:var(--muted);margin-top:.4rem}
+
+/* Worauf es ankommt */
+.af-punkte{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.af-punkte li{background:var(--paper-2);border-radius:var(--af-radius);padding:1rem 1.15rem}
+.af-punkte b{color:var(--teal)}
+
+/* Förderung */
+.af-foerderung{display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;border:2px solid var(--lime);border-radius:var(--af-radius);padding:1.2rem 1.4rem;background:#fff}
+.af-foerderung .zeichen{font-size:2rem}
+.af-foerderung h2{font-size:clamp(20px,2.2vw,26px);margin:0 0 .3rem}
+.af-foerderung p{max-width:none}
+
+/* FAQ */
+.af-faq{display:grid;gap:.6rem}
+.af-faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1.15rem}
+.af-faq summary{cursor:pointer;font-weight:700;color:var(--teal);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.af-faq summary::-webkit-details-marker{display:none}
+.af-faq summary::after{content:"+";font-weight:900;font-size:1.2rem;line-height:1;transition:transform .18s ease}
+.af-faq details[open] summary::after{transform:rotate(45deg)}
+.af-faq details p{margin:.6rem 0 0;max-width:none}
+@media(prefers-reduced-motion:reduce){.af-faq summary::after{transition:none}}
+
+/* Abschluss */
+.af-cta{background:var(--hero);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.4rem);margin:var(--af-space) 0 0;text-align:center}
+.af-cta h2{color:#fff}
+.af-cta p{color:#dfe9e4;max-width:none;margin:.6rem auto 1.2rem}
+.af-cta .btn-sec{background:transparent;border:1px solid rgba(255,255,255,.5);margin:0 0 0 .6rem}
+
+@media(max-width:900px){
+  .af-kette{grid-template-columns:1fr 1fr}
+  .af-kette li::after{display:none}
+}
+@media(max-width:640px){
+  .af-kette,.af-beispiele,.af-punkte{grid-template-columns:1fr}
+  .af-zahlen{grid-template-columns:1fr}
+  .af-foerderung{grid-template-columns:1fr;text-align:left}
+  .af-cta{text-align:left}
+  .af-cta .btn-sec{margin:.8rem 0 0}
+}
