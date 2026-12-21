@@ -29,7 +29,7 @@ section{padding-block:clamp(50px,6.5vw,88px)}
 /* Buttons */
 .btn-cta{background:var(--orange); color:var(--teal); font-weight:800; text-decoration:none;
   padding:15px 26px; border-radius:12px; font-size:16px; display:inline-flex; align-items:center; gap:9px;
-  box-shadow:0 6px 18px rgba(255,118,0,.28)}
+  box-shadow:0 2px 6px rgba(0,0,0,.15)}
 .btn-cta:hover{filter:brightness(1.05)}
 .btn-sec{display:inline-flex; align-items:center; gap:8px; background:var(--teal); color:#fff;
   text-decoration:none; font-weight:700; padding:11px 18px; border-radius:11px; margin-top:14px}
@@ -627,7 +627,7 @@ section.band{position:relative; overflow:hidden;
 section.band::before{content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,transparent,var(--lime) 50%,transparent)}
 .band .eyebrow{display:inline-block; border:1px solid rgba(150,255,56,.45); color:var(--lime); border-radius:999px; padding:5px 14px; font-weight:700; letter-spacing:.04em}
 .band .haltung-dunkel{font-size:clamp(19px,2vw,24px)}
-.band .btn-cta{box-shadow:0 10px 30px rgba(255,118,0,.35)}
+.band .btn-cta{box-shadow:0 4px 12px rgba(0,0,0,.3)}
 
 /* 97 · Fuß: drei Spalten (Marke, Kontakt, Angebote) und eine Rechtsleiste */
 footer{background:#0f2a26; color:#c7d6d2; font-size:14.5px; border-top:4px solid var(--lime)}
