@@ -52,6 +52,7 @@ Erster Schritt: kostenloses 15-Minuten-Gespräch, buchbar unter https://cal.mell
 
 - [Blog & Aktuelles](https://www.melle.com.de/posts/): Beiträge von Mario Melle zu KI im Mittelstand, Geschäftsmodellen und Leadership.
 - [Landen unsere Daten beim KI-Anbieter?](https://www.melle.com.de/landen-unsere-daten-beim-ki-anbieter/): Ratgeber zu Firmenzugang, Serverstandort und Kundendaten, mit fünf Fragen an jeden Anbieter.
+- [Sieht dann jeder alles? KI und Zugriffsrechte](https://www.melle.com.de/sieht-dann-jeder-alles/): Ratgeber zu Zugriffsrechten, Rollen und Postfächern, mit einem Test in zehn Minuten.
 
 ## Optional
 
