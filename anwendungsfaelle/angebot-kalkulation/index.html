@@ -5,10 +5,11 @@ description: "Aus Anfrage, Zeichnung und ähnlichen Altfällen wird ein Angebots
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Vertrieb und Kaufmännisches</span>
   <h1>Angebote, die auf Ihren früheren Fällen aufbauen</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Den Preis setzen Sie</li>
   </ul>
   <p class="af-lede">Viele Angebote entstehen heute aus Erfahrung und Suchen: Wer hat so etwas schon einmal gerechnet, und wo liegt die Kalkulation von damals? Die KI findet ähnliche frühere Fälle, übernimmt deren Kalkulationsbasis und schreibt einen Entwurf in Ihrer Form. Prüfen und freigeben tun Sie.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Anfrage einlesen</b><p>Die Anfrage kommt per Mail, als PDF oder mit Zeichnung. Die KI liest heraus, was gefragt ist.</p></li>
     <li><b>Ähnliches finden</b><p>Sie sucht in Ihren früheren Anfragen, Angeboten und Kalkulationen die Fälle, die der neuen am nächsten kommen, und sagt, warum.</p></li>
     <li><b>Entwurf erstellen</b><p>Aus den Altfällen entsteht eine Kalkulationsbasis und ein Angebotstext nach Ihrer Vorlage. Offene Punkte sind markiert.</p></li>

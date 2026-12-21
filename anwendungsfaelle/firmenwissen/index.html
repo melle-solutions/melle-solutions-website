@@ -5,10 +5,11 @@ description: "Fragen in normaler Sprache stellen und die Antwort aus den eigenen
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Menschen und Kommunikation</span>
   <h1>Fragen an das eigene Firmenwissen</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Sie bestimmen, was die KI lesen darf</li>
   </ul>
   <p class="af-lede">Das Wissen steckt in Ordnern, Handbüchern und in den Köpfen erfahrener Kolleginnen und Kollegen. Wer etwas sucht, fragt herum oder klickt sich durch Laufwerke. Die KI liest Ihre Unterlagen und beantwortet Fragen in normaler Sprache, mit Verweis auf das Dokument. Steht etwas nicht in Ihren Unterlagen, sagt sie das, statt zu raten.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Auswählen</b><p>Wir legen gemeinsam fest, welche Unterlagen die KI lesen darf: etwa Handbücher, Arbeitsanweisungen, Normen oder alte Projekte.</p></li>
     <li><b>Fragen</b><p>Sie stellen Ihre Frage so, wie Sie eine Kollegin fragen würden. Fachbegriffe aus Ihrem Haus sind erlaubt.</p></li>
     <li><b>Antworten mit Quelle</b><p>Die KI antwortet aus Ihren Unterlagen und nennt das Dokument und die Stelle. Findet sie nichts, sagt sie das.</p></li>

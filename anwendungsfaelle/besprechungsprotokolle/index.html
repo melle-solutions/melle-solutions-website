@@ -5,10 +5,11 @@ description: "Aus der Besprechung wird ein Protokoll mit Aufgaben, Zuständigen 
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Dokumente und Büro</span>
   <h1>Besprechungsprotokolle, die sich selbst schreiben</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Der Mensch prüft vor dem Versand</li>
   </ul>
   <p class="af-lede">Der häufigste Wunsch in meinen Workshops: Nach der Besprechung soll das Protokoll fertig sein, ohne dass jemand eine Stunde daran sitzt. Die KI hört mit, schreibt nach Ihrer Vorlage und sammelt die Aufgaben ein. Sie lesen gegen und geben frei.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Aufnehmen</b><p>Die Besprechung wird aufgezeichnet – mit dem Einverständnis aller, online oder mit einem Mikrofon im Raum.</p></li>
     <li><b>Abschreiben</b><p>Die KI macht daraus Text und erkennt, wer gerade spricht.</p></li>
     <li><b>Ordnen</b><p>Aus dem Text wird ein Protokoll nach Ihrer Vorlage: Themen, Beschlüsse, Aufgaben mit Zuständigen und Fristen.</p></li>

@@ -5,10 +5,11 @@ description: "Eine KI-Stimme nimmt Anrufe an, fragt das Anliegen ab und leitet w
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Menschen und Kommunikation</span>
   <h1>KI am Telefon: kein Anruf geht mehr verloren</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Anrufer wissen, dass es eine KI ist</li>
   </ul>
   <p class="af-lede">Abends ein Wasserschaden, am Wochenende eine dringende Frage, in der Mittagspause klingelt es ins Leere. Eine KI-Stimme nimmt den Anruf an, fragt in Ruhe ab, worum es geht, und sorgt dafür, dass der richtige Mensch davon erfährt. Wer anruft, hört gleich zu Beginn, dass er mit einer KI spricht.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Annehmen</b><p>Die KI geht ran und sagt offen, dass hier eine KI spricht. Wer lieber auf einen Menschen wartet, kann das.</p></li>
     <li><b>Anliegen abfragen</b><p>Sie stellt die Fragen, die Ihr Team auch stellen würde: Worum geht es, wo, wie dringend, unter welcher Nummer ist ein Rückruf möglich.</p></li>
     <li><b>Einordnen und weitergeben</b><p>Dringendes geht sofort an die Bereitschaft, alles andere als Notiz an die richtige Stelle. Einfache Fragen und Terminwünsche kann sie direkt erledigen.</p></li>

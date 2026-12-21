@@ -5,10 +5,11 @@ description: "Wiederkehrende Schreiben aus Stammdaten und Vorlagen, von Bescheid
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Dokumente und Büro</span>
   <h1>Briefe, die sich fast selbst schreiben</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Unterschrieben wird nach Prüfung</li>
   </ul>
   <p class="af-lede">Absagen, Zeugnisse, Anschreiben an Kunden oder Ämter: viele Schreiben ähneln sich, und trotzdem wird jedes neu getippt. Die KI nimmt Ihre Vorlagen und die Daten zum Fall und schreibt einen Entwurf im Ton Ihres Hauses. Sie lesen, ändern und unterschreiben.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Anlass</b><p>Ein Fall kommt herein: eine Einstellung, eine Bewerbung, ein Widerspruch, ein Klärfall.</p></li>
     <li><b>Daten holen</b><p>Die KI nimmt die Stammdaten zum Fall und ein paar Stichpunkte, auch gesprochen.</p></li>
     <li><b>Entwurf schreiben</b><p>Aus Ihrer Vorlage und Ihren Textbausteinen entsteht ein Schreiben, passend zum Empfänger.</p></li>

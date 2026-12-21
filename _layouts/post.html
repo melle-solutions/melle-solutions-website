@@ -8,11 +8,12 @@
 </head>
 <body>
 {% include kopf.html %}
+<div class="lesefortschritt" aria-hidden="true"></div>
 <section class="beitrag">
   <div class="wrap narrow">
-    <p class="beitrag-meta"><a href="/posts/">← Alle Beiträge</a> · {{ page.date | date: "%d.%m.%Y" }}</p>
+    <p class="beitrag-meta"><a href="/posts/">← Alle Beiträge</a> · {{ page.date | date: "%d.%m.%Y" }}{% assign woerter = content | strip_html | number_of_words %}{% if woerter > 200 %} · {{ woerter | divided_by: 200 | at_least: 1 }} Min. Lesezeit{% endif %}</p>
     <h1>{{ page.title }}</h1>
-    {% if page.image and page.kein_titelbild != true %}<img class="beitrag-bild" src="{{ page.image }}" alt="{{ page.title | escape }}">{% endif %}
+    {% if page.image and page.kein_titelbild != true %}<img class="beitrag-bild" src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}">{% endif %}
     <div class="beitrag-text">
 {{ content }}
     </div>
@@ -25,6 +26,11 @@
       <p><b>Wie wäre das bei Ihnen?</b> In 15 Minuten klären wir, wo KI Ihnen Zeit und Geld spart.</p>
       <a class="btn-cta" href="https://cal.melle.com.de" target="_blank" rel="noopener"><span class="chk">✓</span> 15-Min-Gespräch buchen</a>
     </div>
+    <nav class="mehr-lesen" aria-labelledby="mehr-lesen-h">
+      <h2 id="mehr-lesen-h">Weiterlesen</h2>
+      <ul>{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}
+        <li><a href="{{ p.url }}">{{ p.title }}</a><span>{{ p.date | date: "%d.%m.%Y" }}</span></li>{% endif %}{% endfor %}</ul>
+    </nav>
   </div>
 </section>
 {% include fuss.html %}

@@ -5,10 +5,11 @@ description: "Gescannte und eingehende Dokumente richtig benennen und in die pas
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Dokumente und Büro</span>
   <h1>Dokumente, die sich selbst einsortieren</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Unklares prüft der Mensch</li>
   </ul>
   <p class="af-lede">Scannen, umbenennen, den richtigen Ordner suchen: das kostet jeden Tag Minuten, die sich summieren. Die KI erkennt, was ein Dokument ist, benennt es nach Ihrem Schema und legt es dort ab, wo Sie es später suchen. Bei Zweifeln fragt sie nach.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Eingang</b><p>Das Dokument kommt an: als Scan, als Mail-Anhang oder als Datei aus einem anderen Programm.</p></li>
     <li><b>Erkennen</b><p>Die KI liest, worum es geht: Auftragsnummer, Kunde, Art des Dokuments, Datum.</p></li>
     <li><b>Benennen und ablegen</b><p>Sie gibt der Datei einen Namen nach Ihrem Schema und legt sie in den passenden Ordner oder ins Archiv.</p></li>

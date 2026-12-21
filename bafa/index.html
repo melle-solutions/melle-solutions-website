@@ -1,16 +1,16 @@
 ---
 layout: seite
-title: BAFA-Förderung – Anfrage
+title: "BAFA-Förderung für KI-Beratung: Antrag stellen"
 description: "BAFA-Förderung für Unternehmensberatung: Wir übernehmen Antrag und Abwicklung, damit Sie sich auf die Beratung zu KI und Digitalisierung konzentrieren."
 klasse: formular-seite bafa-seite
 ---
 <span class="kicker">Förderung für Unternehmensberatung</span>
 <h1>Wir übernehmen die Abwicklung der Förderung</h1>
 <p class="bafa-einleitung">Das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) fördert Unternehmensberatungen für kleine und mittlere Unternehmen und Freiberufler – auch eine Beratung zu KI. Den Antrag stellen wir für Sie: Sie erteilen uns eine Vollmacht und füllen dieses Formular einmal aus, um alles Weitere kümmern wir uns. Ob und in welcher Höhe gefördert wird, entscheidet das BAFA.</p>
-<ol class="bafa-ablauf">
+<ol class="bafa-ablauf" data-auf>
  <li><b>Vollmacht herunterladen</b>, ausfüllen und unterschreiben: <a href="/assets/bafa/Beratervollmacht.pdf" download>Beratervollmacht (PDF)</a></li>
  <li><b>Formular ausfüllen</b> und die unterschriebene Vollmacht hochladen.</li>
- <li>Wir legen die Anfrage beim BAFA an und melden uns bei Ihnen.</li>
+ <li><b>Wir legen die Anfrage</b> beim BAFA an und melden uns bei Ihnen.</li>
 </ol>
 <p class="hinweis">Ihre Angaben werden verschlüsselt an unseren Server übertragen und dort geschützt abgelegt – nicht per E-Mail verschickt.</p>
 <form class="formular" data-formular="bafa" action="https://go.melle.com.de/formular.php" method="post" enctype="multipart/form-data" data-hj-suppress data-danke="Danke! Ihre Anfrage und die Vollmacht sind angekommen. Wir melden uns, sobald die Anfrage beim BAFA angelegt ist.">
@@ -84,3 +84,40 @@ klasse: formular-seite bafa-seite
 <button class="btn-cta" type="submit">Anfrage absenden</button>
 <p class="status" role="status"></p>
 </form>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "name": "Abwicklung der BAFA-Förderung für Unternehmensberatung",
+   "serviceType": "Fördermittelabwicklung",
+   "description": "Melle Solutions stellt den Antrag auf BAFA-Förderung für Unternehmensberatung, auch zu KI, und übernimmt die Abwicklung. Über die Förderung entscheidet das BAFA.",
+   "url": "https://www.melle.com.de/bafa/",
+   "areaServed": "DE",
+   "provider": {
+    "@type": "Organization",
+    "name": "Melle Solutions GmbH",
+    "url": "https://www.melle.com.de"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Start",
+     "item": "https://www.melle.com.de/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "BAFA-Förderung",
+     "item": "https://www.melle.com.de/bafa/"
+    }
+   ]
+  }
+ ]
+}
+</script>

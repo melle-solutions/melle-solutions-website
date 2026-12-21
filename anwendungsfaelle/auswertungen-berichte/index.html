@@ -5,10 +5,11 @@ description: "Monatszahlen, Plan-Ist-Vergleiche und Prognosen automatisch erstel
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Vertrieb und Kaufmännisches</span>
   <h1>Monatszahlen, die sich selbst erklären</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Das Controlling prüft vor der Weitergabe</li>
   </ul>
   <p class="af-lede">Die BWA ist da, aber was steckt dahinter? Heute bauen viele den Monatsbericht von Hand in Excel zusammen. Die KI holt die Zahlen aus Buchhaltung und Planung, erstellt den Bericht nach Ihrem Schema und erklärt Abweichungen in ganzen Sätzen. Rückfragen wie „Wie steht der Standort im Vergleich zum Plan?“ beantwortet sie mit Quelle.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Zahlen zusammenführen</b><p>Exporte aus der Buchhaltung, Plandaten aus Excel und eine Legende Ihrer Konten und Kostenstellen kommen an einen Ort.</p></li>
     <li><b>Rechnen</b><p>Plan-Ist, Vorjahr, Prognose: Das rechnet ein fester Rechenweg, damit dieselbe Frage immer dasselbe Ergebnis bringt.</p></li>
     <li><b>Erklären</b><p>Die KI schreibt den Bericht nach Ihrem Schema und erklärt, woher die Abweichungen kommen. Rückfragen stellen Sie im Chat.</p></li>

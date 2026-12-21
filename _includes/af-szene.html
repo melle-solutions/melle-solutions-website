@@ -1,0 +1,9 @@
+{% assign k = page.url | split: '/' | last %}{% assign s = site.data.af_szenen[k] %}{% if s %}<figure class="af-szene" data-auf>
+    <div class="sz-rein"><span>{{ s.rein }}</span><p>{{ s.text }}</p></div>
+    <svg class="sz-pfeil" width="24" height="34" viewBox="0 0 24 34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v27M4 22l8 8 8-8"/></svg>
+    <div class="sz-raus"><b>{{ s.raus }}</b>
+      <dl>{% for z in s.zeilen %}<div{% if z[2] %} class="auffaellig"{% endif %} style="--i:{{ forloop.index }}"><dt>{{ z[0] }}</dt><dd>{{ z[1] }}</dd></div>{% endfor %}</dl>
+      <p class="sz-mensch"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="m5 12.5 4.5 4.5L19 7"/></svg>{{ s.mensch }}</p>
+    </div>
+    <figcaption>Beispiel mit erfundenen Daten</figcaption>
+  </figure>{% endif %}

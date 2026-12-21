@@ -5,10 +5,11 @@ description: "Messwerte aus Exporten, Scans oder Kameras landen ohne Abtippen in
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Qualität und Fertigung</span>
   <h1>Mess- und Prüfdaten, die niemand mehr abtippen muss</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Der Mensch prüft und gibt frei</li>
   </ul>
   <p class="af-lede">Messmaschinen, Zähler und Prüfbelege liefern Zahlen, die heute oft von Hand in eine Liste übertragen werden. Das kostet Zeit, und jeder Übertragungsfehler bleibt lange unbemerkt. Die KI liest die Werte aus, trägt sie in Ihre Vorlage ein und zeigt an, was nicht zusammenpasst. Sie prüfen die markierten Stellen und geben frei.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Einsammeln</b><p>Die Rohdaten kommen, wie sie heute kommen: als Export der Messmaschine, als Mail, als eingescannter Beleg oder als Foto einer Anzeige.</p></li>
     <li><b>Auslesen</b><p>Die KI erkennt Werte, Einheiten und Zuordnungen, etwa welches Maß zu welchem Merkmal gehört.</p></li>
     <li><b>Abgleichen</b><p>Die Werte werden gegen Sollwerte, Toleranzen oder frühere Messungen geprüft und in Ihre Liste übertragen. Was auffällt, wird markiert.</p></li>

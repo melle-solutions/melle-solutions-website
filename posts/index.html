@@ -11,6 +11,7 @@ permalink: /posts/
   <link rel="canonical" href="https://www.melle.com.de/posts/">
   <meta property="og:title" content="Blog & Aktuelles – Mario Melle">
   <meta property="og:image" content="https://www.melle.com.de/assets/teilen-melle.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type": "Blog", "name": "Blog von Mario Melle", "url": "https://www.melle.com.de/posts/", "inLanguage": "de", "publisher": {"@type": "Organization", "name": "Melle Solutions GmbH", "url": "https://www.melle.com.de"}},{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.melle.com.de/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.melle.com.de/posts/"}]}]}</script>
 </head>
 <body>
 {% include kopf.html %}
@@ -21,11 +22,11 @@ permalink: /posts/
     <p class="lede blog-lede">Zu KI, Geschäftsmodellen und Führung – von Mario Melle. <a href="/posts/feed.xml">RSS-Feed</a></p>
     <div class="cards cards-3 blog-liste">
       {% for post in site.posts %}
-      <a class="post" href="{{ post.url }}">
+      <a class="post{% if forloop.first %} neuester{% endif %}" href="{{ post.url }}">
         {% if post.image %}<img src="{{ post.image }}" alt="" loading="lazy">{% else %}<div class="post-thumb" aria-hidden="true"></div>{% endif %}
-        <span class="post-datum">{{ post.date | date: "%d.%m.%Y" }}</span>
-        <h3>{{ post.title }}</h3>
-        <p class="anriss">{{ post.excerpt | strip_html | strip_newlines | truncatewords: 22, " …" }}</p>
+        <span class="post-datum">{% if forloop.first %}Neuester Beitrag · {% endif %}{{ post.date | date: "%d.%m.%Y" }}</span>
+        <h2 class="post-titel">{{ post.title }}</h2>
+        <p class="anriss">{% if forloop.first %}{{ post.excerpt | strip_html | strip_newlines | truncatewords: 45, " …" }}{% else %}{{ post.excerpt | strip_html | strip_newlines | truncatewords: 22, " …" }}{% endif %}</p>
         <span class="more">Weiterlesen →</span>
       </a>
       {% endfor %}

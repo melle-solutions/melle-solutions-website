@@ -1203,3 +1203,85 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 #warum .zum-hoeren b{font-size:13px; letter-spacing:.08em; text-transform:uppercase; font-weight:800; color:var(--teal)}
 #warum .zum-hoeren a{font-weight:800; color:var(--teal); border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 14px; text-decoration:none}
 #warum .zum-hoeren a:hover,#warum .zum-hoeren a:focus-visible{border-color:var(--teal)}
+
+/* 256 · Designerrunde KI-Beirat, Blog, Artikel, BAFA, Netzwerk, Visitenkarte */
+.beirat-schritte.steps{position:relative; margin-top:28px}
+.beirat-schritte.steps .step{background:none; border:0; border-radius:0; padding:0}
+.beirat-schritte.steps .no{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; background:var(--lime); font-size:17px; margin-bottom:14px; padding:0; position:relative; box-shadow:0 0 0 8px var(--paper)}
+.beirat-schritte.steps::before{content:""; position:absolute; height:2px; background:var(--teal); top:22px; left:0; right:calc(20% - 40px); transform-origin:left}
+@media(min-width:901px){ .beirat-schritte.steps{grid-template-columns:repeat(5,minmax(0,1fr)); gap:26px} }
+@media(max-width:900px){
+  .beirat-schritte.steps{grid-template-columns:1fr; gap:24px}
+  .beirat-schritte.steps::before{width:2px; height:auto; top:20px; bottom:0; left:22px; right:auto; transform-origin:top}
+  .beirat-schritte.steps .step{position:relative; padding-left:66px}
+  .beirat-schritte.steps .no{position:absolute; left:0; top:0; box-shadow:0 0 0 5px var(--paper)}
+  .beirat-schritte.steps .step:last-child{background:var(--paper)}
+}
+.ki-beirat > .wrap > .lede.links,.ki-beirat .coach-haltung.beirat-haltung{max-width:none}
+.ki-beirat > .wrap > h2:not(:first-child){margin-top:clamp(40px,5vw,64px)}
+.cta-dunkel{background:var(--hero); border:0; border-radius:20px; color:#dfe9e4; text-align:center; padding:clamp(28px,4vw,44px) 24px; margin-top:clamp(40px,5vw,64px)}
+.cta-dunkel p{max-width:none; font-size:17px}
+.cta-dunkel p b{display:block; color:#fff; font-weight:800; font-size:clamp(22px,2.6vw,30px); line-height:1.25; margin-bottom:6px}
+
+.post-titel{padding:14px 20px 0; font-size:18px; line-height:1.3; letter-spacing:0}
+@media(min-width:861px){
+  .blog-liste .post.neuester{grid-column:1/-1; display:grid; grid-template-columns:1.15fr 1fr; grid-template-rows:1fr auto auto auto auto 1fr; column-gap:16px; background:var(--teal); border-color:var(--teal)}
+  .neuester img,.neuester .post-thumb{grid-row:1/-1; height:auto; aspect-ratio:1200/630; align-self:center}
+  .neuester .post-datum{grid-row:2; padding-top:0; color:var(--lime); font-size:14px}
+  .neuester .post-titel{grid-row:3; font-size:clamp(26px,2.8vw,36px); color:#fff; padding-top:8px}
+  .neuester .anriss{grid-row:4; color:#dfe9e4; font-size:16px; padding-right:28px}
+  .blog-liste .neuester .more{grid-row:5; margin-top:8px; padding-bottom:0; color:#fff}
+}
+
+.beitrag-text h2{font-size:clamp(23px,2.4vw,29px); margin:44px 0 12px}
+.beitrag-text h3{margin:32px 0 10px}
+.beitrag-text ol,.beitrag-text ul{padding-left:1.4em; margin:0 0 18px} .beitrag-text li{margin:0 0 8px; padding-left:.2em}
+.beitrag-text ol li::marker{font-weight:800; color:var(--accent)}
+.mehr-lesen{margin-top:44px} .mehr-lesen h2{font-size:clamp(21px,2vw,25px); margin:0 0 6px}
+.mehr-lesen ul{list-style:none; margin:0; padding:0}
+.mehr-lesen li{position:relative; display:flex; justify-content:space-between; align-items:baseline; gap:18px; padding:14px 0; border-top:1px solid var(--line)}
+.mehr-lesen a{font-weight:700; text-decoration:none} .mehr-lesen a::after{content:""; position:absolute; inset:0}
+.mehr-lesen a:hover{text-decoration:underline; text-decoration-color:var(--lime); text-decoration-thickness:3px; text-underline-offset:4px}
+.mehr-lesen span{flex:none; font-size:14px; color:var(--muted); font-variant-numeric:tabular-nums}
+.lesefortschritt{display:none}
+
+.bafa-seite .bafa-einleitung,.bafa-seite .formular,.bafa-seite .hinweis{max-width:none}
+.bafa-ablauf{list-style:none; counter-reset:b; padding:0; margin:30px 0; display:grid; grid-template-columns:repeat(3,1fr); gap:26px; position:relative}
+.bafa-ablauf::before{content:""; position:absolute; top:21px; left:0; right:calc(33% - 44px); height:2px; background:var(--teal); transform-origin:left}
+.bafa-ablauf li{counter-increment:b; margin:0} .bafa-ablauf li::before{content:counter(b); display:grid; place-items:center; width:44px; height:44px; border-radius:50%; background:var(--lime); color:var(--teal); font-weight:800; margin-bottom:12px; position:relative; box-shadow:0 0 0 8px var(--paper)}
+@media(max-width:700px){
+  .bafa-ablauf{grid-template-columns:1fr; gap:22px}
+  .bafa-ablauf li{position:relative; padding:8px 0 0 62px; min-height:44px} .bafa-ablauf li::before{position:absolute; left:0; top:0; box-shadow:0 0 0 5px var(--paper)}
+  .bafa-ablauf::before{width:2px; height:auto; left:21px; right:auto; top:20px; bottom:0; transform-origin:top}
+  .bafa-ablauf li:last-child{background:var(--paper)}
+}
+@media(min-width:961px){
+  .netz-seite > .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:clamp(40px,6vw,84px); align-items:start}
+  .netz-text{position:sticky; top:110px} .netz-seite .formular{margin-top:6px; max-width:none}
+}
+.netz-text p + p{margin-top:16px}
+.vcard-icons a{transition:background-color .14s ease-out} .vcard-icons a:hover{background:var(--lime)}
+.vcard-rolle{text-wrap:balance}
+
+@media (prefers-reduced-motion:no-preference){
+  .auf-bereit .beirat-schritte::before,.auf-bereit .bafa-ablauf::before{transform:scaleX(0)}
+  .auf-bereit .beirat-schritte.ist-da::before,.auf-bereit .bafa-ablauf.ist-da::before{transform:none; transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+  @supports (animation-timeline:scroll()){
+    .lesefortschritt{display:block; position:fixed; left:0; right:0; top:0; height:4px; z-index:30; background:var(--lime); transform-origin:left; animation:lesen linear both; animation-timeline:scroll(root)}
+    @keyframes lesen{from{transform:scaleX(0)} to{transform:scaleX(1)}}
+  }
+}
+@media (prefers-reduced-motion:no-preference) and (max-width:900px){ .auf-bereit .beirat-schritte::before{transform:scaleY(0)} }
+@media (prefers-reduced-motion:no-preference) and (max-width:700px){ .auf-bereit .bafa-ablauf::before{transform:scaleY(0)} }
+
+/* 256 · Runde 2 */
+.af-cta :focus-visible,.cta-dunkel :focus-visible{outline-color:var(--lime)}
+.post-datum{font-size:13px}
+.beirat-saeulen{gap:clamp(28px,4vw,48px); margin-top:30px}
+.beirat-saeulen .card{background:none; border:0; border-top:2px solid var(--teal); border-radius:0; box-shadow:none; padding:24px 0 0}
+.beirat-saeulen .card ul{list-style:none; padding:0; margin-top:12px}
+.beirat-saeulen .card li{margin:0; padding:10px 0; border-top:1px solid var(--line)}
+.beirat-saeulen .card li:first-child{border-top:0; padding-top:0}
+.bafa-seite .hinweis{border-left:0; border-radius:12px}
+.netz-text p + p{font-size:15px; color:var(--muted)}
+.vcard h2{margin-top:34px}

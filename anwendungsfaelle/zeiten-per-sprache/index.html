@@ -5,10 +5,11 @@ description: "Arbeitszeiten und Einsatzberichte einsprechen, die KI ordnet sie P
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Menschen und Kommunikation</span>
   <h1>Zeiten und Einsatzberichte per Sprache erfassen</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Gebucht wird erst nach Ihrer Prüfung</li>
   </ul>
   <p class="af-lede">Stunden aufschreiben gehört zu den unbeliebtesten Pflichten im Betrieb. Oft landet dieselbe Arbeit auf mehreren Listen: einmal für den Lohn, einmal für das Projekt, einmal für den Bericht. Hier sprechen Ihre Leute am Ende des Einsatzes kurz ein, was sie wo getan haben. Die KI macht daraus einen geordneten Eintrag, den Ihre Leute nur noch prüfen.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Einsprechen</b><p>Nach dem Einsatz oder am Tagesende ein paar Sätze ins Handy: wo, was, wie lange.</p></li>
     <li><b>Abschreiben</b><p>Die KI macht aus der Sprachnachricht Text, auch mit Fachbegriffen und Dialekt.</p></li>
     <li><b>Ordnen</b><p>Aus dem Text wird ein Eintrag nach Ihrer Vorlage: Tätigkeit, Zeit, Projekt oder Auftrag. Auf Wunsch entsteht daraus auch ein Tages- oder Wochenbericht.</p></li>

@@ -5,10 +5,11 @@ description: "Aus vorhandenen Dokumenten werden Schulungsvideos, Quizze und Unte
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Menschen und Kommunikation</span>
   <h1>Schulung und Unterweisung mit KI</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Fachleute prüfen vor dem Einsatz</li>
   </ul>
   <p class="af-lede">Brandschutz, Arbeitssicherheit, Hygiene: Unterweisungen sind Pflicht, und das Material dafür liegt meist schon als Dokument vor. Nur liest es kaum jemand gern. Die KI macht aus Ihren Unterlagen kurze Videos, Folien oder ein Quiz, auf Wunsch in mehreren Sprachen. Ihre Fachleute prüfen jede Fassung, bevor sie im Betrieb eingesetzt wird.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Unterlage einlesen</b><p>Ausgangspunkt ist Ihr vorhandenes Dokument, auch wenn es nur als Scan vorliegt.</p></li>
     <li><b>Inhalt aufbereiten</b><p>Die KI fasst das Wichtige zusammen und hält sich dabei an den Text. Hinzugedichtet wird nichts.</p></li>
     <li><b>Medien erzeugen</b><p>Daraus entstehen ein kurzes Video mit Untertiteln, Folien oder ein Quiz, auf Wunsch in mehreren Sprachen.</p></li>

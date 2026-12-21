@@ -4,6 +4,7 @@ title: "Landen unsere Daten beim KI-Anbieter?"
 date: 2026-12-21 09:00:00 +0100
 permalink: "/landen-unsere-daten-beim-ki-anbieter/"
 image: "/assets/blog/landen-unsere-daten-beim-ki-anbieter/titelbild.jpg"
+image_alt: "Schaubild: Aus vielen Abschnitten Ihrer Unterlagen gehen nur die drei zum KI-Modell, die zur Frage passen. Der Rest bleibt, wo er ist."
 excerpt: "Ja, ein Teil davon. Wie viel, hängt vom Zugang, vom Serverstandort und von Ihren Freigaben ab. Mit fünf Fragen, die Sie jedem Anbieter stellen können."
 ---
 Ja, ein Teil davon. Sobald ein KI-Modell auf fremden Servern läuft, geht jede Frage dorthin, und mit ihr der Text, den die KI zum Antworten braucht. Wie viel das ist und was danach damit passiert, können Sie aber weitgehend selbst bestimmen.

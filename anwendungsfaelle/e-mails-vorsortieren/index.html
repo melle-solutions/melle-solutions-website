@@ -5,10 +5,11 @@ description: "Eingehende Mails zuordnen, nach Dringlichkeit sortieren und Antwor
 breit: true
 klasse: af-seite
 ---
-<link rel="stylesheet" href="/css/anwendung.css?v=249">
+<link rel="stylesheet" href="/css/anwendung.css?v=256">
 
 <a class="af-zurueck" href="/anwendungsfaelle/">← Alle Anwendungsfälle</a>
-<div class="af-hero">
+<div class="af-hero af-hero-szene">
+  <div>
   <span class="af-kicker">Anwendungsfall · Dokumente und Büro</span>
   <h1>Ein Postfach, das sich selbst vorsortiert</h1>
   <ul class="af-meta">
@@ -17,11 +18,13 @@ klasse: af-seite
     <li>👤 Gesendet wird erst nach Prüfung</li>
   </ul>
   <p class="af-lede">Jeden Morgen dasselbe: ein voller Posteingang, und das Dringende steckt irgendwo dazwischen. Die KI ordnet die Mails dem richtigen Thema und der richtigen Person zu, hebt Eiliges hervor und legt für Standardfälle einen Antwortentwurf bereit. Abgeschickt wird erst, wenn Sie zugestimmt haben.</p>
+  </div>
+  {% include af-szene.html %}
 </div>
 
 <section class="af-abschnitt" id="ablauf">
   <h2>So läuft es ab</h2>
-  <ol class="af-kette">
+  <ol class="af-kette af-linie" data-auf>
     <li><b>Eingang lesen</b><p>Die KI liest neue Mails im Postfach, persönlich oder gemeinsam genutzt.</p></li>
     <li><b>Zuordnen</b><p>Sie erkennt Absender und Anliegen: Kunde, Dienstleister, Behörde, intern. Und sie sieht, wer im Team zuständig ist.</p></li>
     <li><b>Sortieren und vorbereiten</b><p>Dringendes wie ein Wasserschaden kommt nach oben. Für Routinefälle liegt ein Antwortentwurf im Entwurfsordner.</p></li>
