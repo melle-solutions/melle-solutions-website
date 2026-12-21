@@ -216,6 +216,12 @@ klasse: event-seite
  .ev-gastgeber p{grid-column:1/-1;font-size:1rem}
  .ev-kicker-dunkel{white-space:nowrap;font-size:.7rem}
 }
+/* Schritt 251: zwei Gastgeber */
+.ev-gastgeber-paar{display:grid;gap:1.2rem}
+@media(min-width:980px){.ev-gastgeber-paar{grid-template-columns:1fr 1fr}.ev-gastgeber-paar .ev-gastgeber{grid-template-columns:150px 1fr;align-items:start}.ev-gastgeber-paar .ev-gastgeber img{max-width:150px}}
+.ev-gastgeber h3{margin:.2rem 0 .5rem;font-size:1.35rem;color:var(--teal)}
+.ev-gastgeber-paar .ev-gastgeber p{font-size:1rem}
+@media(max-width:760px){.ev-gastgeber h3{grid-column:2;align-self:start;margin:0}}
 /* Schritt 245 */
 .ev-meta li svg{display:none}
 .ev-qr{display:block;width:96px;height:96px;margin:.6rem 0 0;border-radius:8px;border:1px solid var(--line)}
@@ -372,12 +378,25 @@ klasse: event-seite
   </ol>
 </section>
 
-<section class="ev-abschnitt ev-gastgeber">
-  <img src="/assets/mario-melle-640.webp" width="640" height="518" alt="Mario Melle" loading="lazy" decoding="async">
-  <div>
-    <span class="ev-kicker-dunkel">Durch die Sprechstunde führt</span>
-    <h2>Mario Melle</h2>
-    <p>Seit 1996 in der Softwareentwicklung, heute mit Melle Solutions für den Mittelstand unterwegs: herausfinden, wo KI Zeit spart, und die Lösung genau passend bauen. In der Sprechstunde moderiert er und führt durch den Raum, während live gebaut wird – und sorgt dafür, dass jede Frage ihren Platz bekommt.</p>
+<section class="ev-abschnitt">
+  <h2>Ihre Gastgeber</h2>
+  <div class="ev-gastgeber-paar">
+    <div class="ev-gastgeber">
+      <img src="/assets/mario-melle-640.webp" width="640" height="518" alt="Mario Melle" loading="lazy" decoding="async">
+      <div>
+        <span class="ev-kicker-dunkel">Moderiert</span>
+        <h3>Mario Melle</h3>
+        <p>Seit 1996 in der Softwareentwicklung, heute mit Melle Solutions für den Mittelstand unterwegs: herausfinden, wo KI Zeit spart, und die Lösung genau passend bauen. In der Sprechstunde führt er durch den Raum, während live gebaut wird – und sorgt dafür, dass jede Frage ihren Platz bekommt.</p>
+      </div>
+    </div>
+    <div class="ev-gastgeber">
+      <img src="/assets/team/sebastian-frisch-640.webp" width="640" height="960" alt="Sebastian Frisch" loading="lazy" decoding="async">
+      <div>
+        <span class="ev-kicker-dunkel">Baut live</span>
+        <h3>Sebastian Frisch</h3>
+        <p>KI-Berater und Forward Deployed Engineer bei Melle Solutions: Er baut KI-Lösungen direkt mit den Menschen, die damit arbeiten. In der Sprechstunde setzt er den gewählten Fall vor Ihren Augen um und erklärt dabei, was er tut.</p>
+      </div>
+    </div>
   </div>
 </section>
 
