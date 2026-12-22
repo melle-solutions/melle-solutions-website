@@ -1285,3 +1285,13 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 .bafa-seite .hinweis{border-left:0; border-radius:12px}
 .netz-text p + p{font-size:15px; color:var(--muted)}
 .vcard h2{margin-top:34px}
+
+/* 258 · Anmeldung zu den E-Mail-Listen */
+.listen-beispiele a{display:inline-block; padding:4px 0; color:var(--teal); font-weight:700; text-decoration-color:var(--lime); text-decoration-thickness:2px; text-underline-offset:3px}
+.listen-hinweis{margin:0; font-size:15px; line-height:1.55; color:var(--muted)}
+.listen-ablauf{margin:0} .listen-seite .status:empty{display:none}
+.beitrag-listen{margin:24px 0 0}
+.beitrag-listen a{color:var(--teal); font-weight:700; text-decoration-color:var(--lime); text-decoration-thickness:2px; text-underline-offset:3px; white-space:nowrap}
+@media(min-width:961px){ .listen-ablauf{grid-column:1/-1} .listen-seite .netz-text{position:static} }
+.ds-h3{font-size:17px; margin:22px 0 6px; color:var(--teal); scroll-margin-top:90px}
+@media(max-width:960px){ .listen-ablauf{margin-top:36px} } @media(max-width:700px){ .listen-ablauf::before{bottom:14px} }
