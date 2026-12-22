@@ -1295,3 +1295,9 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 @media(min-width:961px){ .listen-ablauf{grid-column:1/-1} .listen-seite .netz-text{position:static} }
 .ds-h3{font-size:17px; margin:22px 0 6px; color:var(--teal); scroll-margin-top:90px}
 @media(max-width:960px){ .listen-ablauf{margin-top:36px} } @media(max-width:700px){ .listen-ablauf::before{bottom:14px} }
+
+/* 259 · Ein Newsletter */
+.listen-inhalt{list-style:none; margin:22px 0 26px; padding:0}
+.listen-inhalt li{position:relative; margin:0; padding:11px 0 11px 34px; border-top:1px solid var(--line)}
+.listen-inhalt li:last-child{border-bottom:1px solid var(--line)}
+.listen-inhalt li::before{content:""; position:absolute; left:4px; top:17px; width:14px; height:8px; border-left:3px solid var(--teal); border-bottom:3px solid var(--teal); transform:rotate(-45deg)}
