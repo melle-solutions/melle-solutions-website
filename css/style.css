@@ -509,18 +509,6 @@ section.hero{padding-block:0}
 .bafa-ablauf{padding-left:20px} .bafa-ablauf li{margin:6px 0}
 .bafa-ablauf a,.formular a{color:var(--accent)}
 .hinweis{background:var(--paper-2); border-left:4px solid var(--lime); padding:10px 14px; border-radius:8px; font-size:14px}
-/* vcard */
-.vcard{max-width:440px; margin:0 auto; text-align:center}
-.vcard-foto{width:160px; height:160px; object-fit:cover; border-radius:50%; background:var(--hero)}
-.vcard h1{margin:12px 0 4px}
-.vcard-rolle{color:var(--muted); margin:0 auto 14px}
-.vcard h2{font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:26px 0 10px}
-.vcard-knopf{display:block; padding:13px 16px; margin:8px 0; border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--teal); font-weight:800; text-decoration:none}
-.vcard-knopf:hover{border-color:var(--teal)}
-.vcard-knopf.haupt{background:var(--orange); border-color:var(--orange); color:var(--teal)}
-.vcard-icons{display:flex; justify-content:center; gap:12px}
-.vcard-icons a{width:46px; height:46px; display:grid; place-items:center; border-radius:50%; background:var(--paper-2); font-size:20px; font-weight:900; color:var(--teal); text-decoration:none}
-.vcard-qr{margin:0 auto}
 /* Platzhalter: von Mario auszufüllen, fällt bewusst auf */
 .ph{background:#fff3c4; outline:1px dashed #d19a00; padding:0 4px; border-radius:4px; color:#7a5600; font-weight:700}
 
@@ -712,7 +700,6 @@ input[type=checkbox],input[type=radio]{width:18px; height:18px; padding:0; margi
 .miete-bausteine{grid-template-columns:repeat(2,1fr)}
 @media(max-width:760px){ .miete-bausteine{grid-template-columns:1fr} }
 .miete-app{border:2px solid var(--lime)}
-.vcard-foto,.vcard-qr{display:block; margin-inline:auto}
 
 /* Aufklapp-Menü „Leistungen“ */
 .menu-gruppe{position:relative; display:flex; align-items:center}
@@ -1260,8 +1247,6 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
   .netz-text{position:sticky; top:110px} .netz-seite .formular{margin-top:6px; max-width:none}
 }
 .netz-text p + p{margin-top:16px}
-.vcard-icons a{transition:background-color .14s ease-out} .vcard-icons a:hover{background:var(--lime)}
-.vcard-rolle{text-wrap:balance}
 
 @media (prefers-reduced-motion:no-preference){
   .auf-bereit .beirat-schritte::before,.auf-bereit .bafa-ablauf::before{transform:scaleX(0)}
@@ -1284,7 +1269,6 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 .beirat-saeulen .card li:first-child{border-top:0; padding-top:0}
 .bafa-seite .hinweis{border-left:0; border-radius:12px}
 .netz-text p + p{font-size:15px; color:var(--muted)}
-.vcard h2{margin-top:34px}
 
 /* 258 · Anmeldung zu den E-Mail-Listen */
 .listen-beispiele a{display:inline-block; padding:4px 0; color:var(--teal); font-weight:700; text-decoration-color:var(--lime); text-decoration-thickness:2px; text-underline-offset:3px}
@@ -1301,22 +1285,3 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 .listen-inhalt li{position:relative; margin:0; padding:11px 0 11px 34px; border-top:1px solid var(--line)}
 .listen-inhalt li:last-child{border-bottom:1px solid var(--line)}
 .listen-inhalt li::before{content:""; position:absolute; left:4px; top:17px; width:14px; height:8px; border-left:3px solid var(--teal); border-bottom:3px solid var(--teal); transform:rotate(-45deg)}
-
-/* vcard: ohne Kopf- und Fußbereich der Website (schlank: true) */
-.vcard-seite{padding-block:max(16px,env(safe-area-inset-top)) 28px}
-.vcard-wahl{display:inline-flex; gap:2px; margin:0 0 8px; padding:3px; border-radius:10px; background:var(--paper-2)}
-.vcard-wahl button{position:relative; min-height:32px; padding:0 16px; border:0; border-radius:8px; font-size:14px; background:none; color:var(--muted); font-family:inherit; font-weight:800; cursor:pointer}
-.vcard-wahl button::after{content:""; position:absolute; inset:-6px 0}
-.vcard-wahl button[aria-pressed="true"]{background:var(--teal); color:#fff}
-.vcard-wahl button:focus-visible{outline:2px solid var(--teal); outline-offset:2px}
-.vcard-karte .vcard-qr{width:min(76vw,280px); height:auto}
-.vcard-karte:not([hidden]){animation:vcard-an .2s ease-out}
-@keyframes vcard-an{from{opacity:0} to{opacity:1}}
-.vcard-inhalt{margin-top:6px; color:var(--teal); font-size:16px; line-height:1.5}
-.vcard-inhalt.gross{font-size:21px; line-height:1.35}
-button.vcard-knopf{display:inline-flex; align-items:center; min-height:44px; padding:0 18px; margin:14px 0 0; font:inherit; font-size:14px; font-weight:800; cursor:pointer}
-#scan{scroll-margin-top:16px}
-.vcard-meldung{font-size:14px; color:var(--muted)}
-.vcard-fuss{display:flex; justify-content:center; gap:20px; margin-top:28px; font-size:14px}
-.vcard-fuss a{padding-block:10px; color:var(--muted)}
-@media(prefers-reduced-motion:reduce){.vcard-karte:not([hidden]){animation:none}}
