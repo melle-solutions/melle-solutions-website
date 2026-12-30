@@ -1302,14 +1302,11 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 .listen-inhalt li:last-child{border-bottom:1px solid var(--line)}
 .listen-inhalt li::before{content:""; position:absolute; left:4px; top:17px; width:14px; height:8px; border-left:3px solid var(--teal); border-bottom:3px solid var(--teal); transform:rotate(-45deg)}
 
-/* vcard zum Hinhalten: Code groß oben, ohne Kopf- und Fußbereich der Website (schlank: true) */
+/* vcard: ohne Kopf- und Fußbereich der Website (schlank: true) */
 .vcard-seite{padding-block:max(16px,env(safe-area-inset-top)) 28px}
-.vcard-kopf{display:flex; align-items:center; justify-content:center; gap:14px; text-align:left}
-.vcard-kopf .vcard-foto{width:64px; height:64px; margin:0; flex-shrink:0}
-.vcard-kopf h1{margin:0; font-size:24px}
-.vcard-kopf .vcard-rolle{margin:2px 0 0; font-size:14px; line-height:1.4}
-.vcard-wahl{display:flex; gap:4px; margin:16px 0 10px; padding:4px; border-radius:12px; background:var(--paper-2)}
-.vcard-wahl button{flex:1; min-height:44px; border:0; border-radius:9px; background:none; color:var(--muted); font:inherit; font-weight:800; cursor:pointer}
+.vcard-wahl{display:inline-flex; gap:2px; margin:0 0 8px; padding:3px; border-radius:10px; background:var(--paper-2)}
+.vcard-wahl button{position:relative; min-height:32px; padding:0 16px; border:0; border-radius:8px; font-size:14px; background:none; color:var(--muted); font-family:inherit; font-weight:800; cursor:pointer}
+.vcard-wahl button::after{content:""; position:absolute; inset:-6px 0}
 .vcard-wahl button[aria-pressed="true"]{background:var(--teal); color:#fff}
 .vcard-wahl button:focus-visible{outline:2px solid var(--teal); outline-offset:2px}
 .vcard-karte .vcard-qr{width:min(76vw,280px); height:auto}
@@ -1317,9 +1314,9 @@ footer .fuss-netzwerk a:hover, footer .fuss-netzwerk a:focus-visible{color:var(-
 @keyframes vcard-an{from{opacity:0} to{opacity:1}}
 .vcard-inhalt{margin-top:6px; color:var(--teal); font-size:16px; line-height:1.5}
 .vcard-inhalt.gross{font-size:21px; line-height:1.35}
-button.vcard-knopf{width:100%; min-height:48px; margin-top:14px; font:inherit; font-weight:800; cursor:pointer}
+button.vcard-knopf{display:inline-flex; align-items:center; min-height:44px; padding:0 18px; margin:14px 0 0; font:inherit; font-size:14px; font-weight:800; cursor:pointer}
+#scan{scroll-margin-top:16px}
 .vcard-meldung{font-size:14px; color:var(--muted)}
-.vcard .vcard-icons{margin-top:20px}
 .vcard-fuss{display:flex; justify-content:center; gap:20px; margin-top:28px; font-size:14px}
 .vcard-fuss a{padding-block:10px; color:var(--muted)}
 @media(prefers-reduced-motion:reduce){.vcard-karte:not([hidden]){animation:none}}
