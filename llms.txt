@@ -56,7 +56,7 @@ Erster Schritt: kostenloses 15-Minuten-Gespräch, buchbar unter https://cal.mell
 
 ## Optional
 
-- [Kontakt / vCard](https://www.melle.com.de/vcard/)
+- [Kontakt / vCard](https://www.melle.com.de/vcard/): Kontaktdaten und Rechnungsadresse als QR-Code
 - [Unternehmernetzwerk Jena](https://www.melle.com.de/network/)
 - [Newsletter „Post von Mario Melle“](https://www.melle.com.de/lists/): etwa einmal im Monat Fragen von Kunden zu KI mit Antworten, Beispiele aus der Praxis, Einladungen zu Veranstaltungen und Neues zu den Angeboten
 - [Impressum](https://www.melle.com.de/impressum.html)
